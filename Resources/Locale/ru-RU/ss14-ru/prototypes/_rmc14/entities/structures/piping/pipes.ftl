@@ -1,0 +1,17 @@
+ent-RMCBasePipe = { "" }
+    .desc = { "" }
+ent-RMCGasPipeHalf = { ent-RMCBasePipe }
+    .suffix = RMC, Половина
+    .desc = { ent-RMCBasePipe.desc }
+ent-RMCGasPipeStraight = { ent-RMCBasePipe }
+    .suffix = RMC, Прямая
+    .desc = { ent-RMCBasePipe.desc }
+ent-RMCGasPipeBend = { ent-RMCBasePipe }
+    .suffix = RMC, Изгиб
+    .desc = { ent-RMCBasePipe.desc }
+ent-RMCGasPipeTJunction = { ent-RMCBasePipe }
+    .suffix = RMC, Т-образный узел
+    .desc = { ent-RMCBasePipe.desc }
+ent-RMCGasPipeFourway = { ent-RMCBasePipe }
+    .suffix = RMC, Четырёхходовой узел
+    .desc = { ent-RMCBasePipe.desc }

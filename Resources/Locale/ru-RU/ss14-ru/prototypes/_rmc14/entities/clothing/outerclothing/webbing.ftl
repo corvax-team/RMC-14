@@ -1,0 +1,13 @@
+ent-RMCAllowSuitStorageClothingExternalWebbing = { "" }
+    .desc = { "" }
+ent-RMCOuterClothingExternalWebbing = внешняя разгрузка
+    .desc = Специальная система подсумков, предназначенная для ношения поверх комбинезона в качестве отдельного элемента снаряжения.
+ent-RMCOuterClothingExternalWebbingBrown = { ent-RMCOuterClothingExternalWebbing }
+    .suffix = Коричневая
+    .desc = { ent-RMCOuterClothingExternalWebbing.desc }
+ent-RMCOuterClothingExternalWebbingBlack = { ent-RMCOuterClothingExternalWebbing }
+    .suffix = Чёрная
+    .desc = { ent-RMCOuterClothingExternalWebbing.desc }
+ent-RMCOuterClothingExternalWebbingSPPSurvivor = { ent-RMCOuterClothingExternalWebbing }
+    .suffix = СССП, Выживший, Заполненная
+    .desc = { ent-RMCOuterClothingExternalWebbing.desc }

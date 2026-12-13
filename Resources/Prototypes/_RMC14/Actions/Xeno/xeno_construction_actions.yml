@@ -3,7 +3,7 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: _RMC14/Actions/xeno_actions.rsi
+    sprite: _CCM14/Actions/xeno_actions.rsi
 
 - type: entity
   id: ActionXenoPlantWeeds
@@ -14,7 +14,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: plant_weeds
     useDelay: 1
   - type: InstantAction
@@ -32,8 +32,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: place_resin
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: retrieve_egg
   - type: InstantAction
     event: !type:XenoChooseStructureActionEvent
   - type: XenoChooseConstructionAction
@@ -56,7 +56,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: secrete_resin
   - type: TargetAction
     deselectOnMiss: false
@@ -87,7 +87,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: secrete_resin
   - type: TargetAction
     deselectOnMiss: false
@@ -134,7 +134,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: place_trap
     useDelay: 1
   - type: InstantAction
@@ -159,8 +159,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: gardener_plant_pick
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: blank
   - type: InstantAction
     event: !type:XenoFruitChooseActionEvent
   - type: XenoFruitChooseAction
@@ -175,7 +175,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: gardener_plant
     useDelay: 5
   - type: InstantAction
@@ -191,7 +191,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: plant_gardener_weeds
     useDelay: 120
   - type: InstantAction
@@ -220,7 +220,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: build_tunnel
     useDelay: 300
   - type: TargetAction
@@ -266,7 +266,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: plant_weeds
     useDelay: 0.5
   - type: TargetAction
@@ -285,8 +285,8 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    icon: { sprite: _RMC14/Actions/designer_actions.rsi, state: design_mark_wall }
-    iconOn: { sprite: _RMC14/Actions/designer_actions.rsi, state: design_mark_door }
+    icon: { sprite: _CCM14/Actions/xeno_actions.rsi, state: design_mark_1 }
+    iconOn: { sprite: _CCM14/Actions/xeno_actions.rsi, state: design_mark_2 }
     useDelay: 0.2
   - type: InstantAction
     event: !type:DesignerSelectedDesignToggleActionEvent
@@ -299,7 +299,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    icon: { sprite: _RMC14/Actions/designer_actions.rsi, state: greater_resin_surge }
+    icon: { sprite: _CCM14/Actions/xeno_actions.rsi, state: greater_resin_surge }
     useDelay: 30
   - type: InstantAction
     event: !type:DesignerGreaterResinSurgeActionEvent

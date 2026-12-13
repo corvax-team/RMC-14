@@ -12,7 +12,7 @@
   description: An alien with an armored crest.
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Defender/defender.rsi
+    sprite: _CCM14/Mobs/Xenonids/Defender/defender.rsi
   - type: MobState
     allowedStates:
     - Alive
@@ -148,7 +148,7 @@
   suffix: Steelcrest
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Defender/steelcrest_defender.rsi
+    sprite: _CCM14/Mobs/Xenonids/Defender/steelcrest_defender.rsi
   - type: Xeno
     actionIds:
     - ActionXenoRest

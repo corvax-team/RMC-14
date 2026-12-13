@@ -1,0 +1,12 @@
+ent-OrganVoxLungs = { ent-OrganHumanLungs }
+    .suffix = вокс
+    .desc = Синие, анаэробные лёгкие вокса, используют азот для дыхания. Любая форма газообразного кислорода смертельно токсична при вдыхании.
+ent-OrganVoxStomach = желудок
+    .desc = Желудок, пахнущий аммиаком.
+    .suffix = вокс
+ent-OrganVoxLiver = печень
+    .desc = Пахнет горючим.
+    .suffix = вокс
+ent-OrganVoxHeart = сердце
+    .desc = Странное серце вокса.
+    .suffix = вокс

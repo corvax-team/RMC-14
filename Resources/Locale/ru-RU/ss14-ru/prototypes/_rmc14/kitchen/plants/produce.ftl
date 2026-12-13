@@ -1,0 +1,12 @@
+ent-FoodMushroomPlump = пухлый шлем
+    .desc = Plumus Hellmus: Да ЗАТКНИТЕСЬ вы уже про эти чёртовы грибы! ШЕВЕЛИТЕСЬ, морпехи!
+ent-FoodPeanut = арахис
+    .desc = Орехи!
+ent-FoodWhiteBeet = белая свёкла
+    .desc = Белую свёклу ничем не перебить.
+ent-FoodSunflower = подсолнух
+    .desc = Красота! Кое-кто может забить тебя до смерти, если ты их растопчешь.
+ent-FoodGrass = пучок травы
+    .desc = Давай, потрогай траву.
+ent-RMCFoodMango = манго
+    .desc = МАНГО МАНГО МАНГО

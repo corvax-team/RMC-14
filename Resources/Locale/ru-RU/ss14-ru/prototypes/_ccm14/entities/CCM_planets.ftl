@@ -1,0 +1,10 @@
+ent-RMCPlanetChancesPolyphemus = Полифем
+    .desc = { "" }
+ent-RMCPlanetChancesNova = Форпост "Нова"
+    .desc = { "" }
+ent-RMCPlanetChancesWesternForest = Западный лес
+    .desc = { "" }
+ent-CCMPlanetNemezida = Немезида
+    .desc = { "" }
+ent-CCMPlanetErida = Эрида
+    .desc = { "" }

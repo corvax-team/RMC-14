@@ -1,0 +1,11 @@
+ent-CMWebbingPouch = подсумок сброса
+    .desc = Удобный подсумок для переноски различных предметов.
+ent-RMCToolWebbingSmallERT = { ent-RMCToolWebbingSmall }
+    .suffix = Заполненный
+    .desc = { ent-RMCToolWebbingSmall.desc }
+ent-RMCToolWebbingSmallERTFilled = { ent-RMCToolWebbingSmallERT }
+    .suffix = Заполненный
+    .desc = { ent-RMCToolWebbingSmallERT.desc }
+ent-CMWebbingPouchRoyal = { ent-CMWebbingPouch }
+    .suffix = Заполненный, Империя
+    .desc = { ent-CMWebbingPouch.desc }

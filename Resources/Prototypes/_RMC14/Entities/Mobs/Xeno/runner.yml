@@ -13,7 +13,7 @@
   description: A small red alien that looks like it could run fairly quickly...
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Runner/runner.rsi
+    sprite: _CCM14/Mobs/Xenonids/Runner/runner.rsi
   - type: Eye
     pvsScale: 1.5
   - type: MobState
@@ -176,7 +176,7 @@
   suffix: Acider
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Runner/acider_runner.rsi
+    sprite: _CCM14/Mobs/Xenonids/Runner/acider_runner.rsi
     layers:
     - map: [ "enum.XenoVisualLayers.Base", "enum.ForTheHiveVisualLayers.Base" ]
       state: alive

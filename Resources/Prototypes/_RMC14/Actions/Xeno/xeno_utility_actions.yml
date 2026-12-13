@@ -7,7 +7,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: transfer_plasma
   - type: TargetAction
     range: 2
@@ -36,7 +36,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: transfer_plasma
   - type: TargetAction
     range: 1.5
@@ -58,7 +58,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: transfer_plasma
   - type: TargetAction
     range: 7
@@ -80,7 +80,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: gardener_resin_surge
     useDelay: 10
   - type: TargetAction
@@ -107,7 +107,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: retrieve
   - type: TargetAction
     range: 7
@@ -143,7 +143,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: warden_heal
     useDelay: 10
   - type: TargetAction
@@ -174,7 +174,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: warden_rejuvenate
     useDelay: 10
   - type: TargetAction
@@ -206,10 +206,10 @@
 #    itemIconStyle: NoItem
 #    backgroundOn: null
 #    icon:
-#      sprite: _RMC14/Actions/xeno_actions.rsi
+#      sprite: _CCM14/Actions/xeno_actions.rsi
 #      state: warden_heal
 #    iconOn:
-#      sprite: _RMC14/Actions/xeno_actions.rsi
+#      sprite: _CCM14/Actions/xeno_actions.rsi
 #      state: warden_rejuvenate
 #    useDelay: 0.5
 #  - type: InstantAction
@@ -224,7 +224,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: xeno_lead
     useDelay: 1
   - type: InstantAction
@@ -240,7 +240,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: xeno_lead
     useDelay: 1
   - type: InstantAction
@@ -256,7 +256,7 @@
     itemIconStyle: NoItem
     backgroundOn: null
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: xeno_lead
     useDelay: 3
   - type: InstantAction
@@ -283,7 +283,7 @@
     itemIconStyle: NoItem
     backgroundOn: null
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: heal_xeno
     useDelay: 8
   - type: TargetAction
@@ -326,7 +326,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: apply_salve
     useDelay: 0.5
   - type: TargetAction
@@ -349,7 +349,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: screech
   - type: TargetAction
     range: 1.5
@@ -374,8 +374,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: prae_tail_fountain
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: tail_seize
     useDelay: 10
   - type: TargetAction
     range: 2
@@ -402,7 +402,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: warden_heal
     useDelay: 7
   - type: TargetAction
@@ -433,7 +433,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: screech
     useDelay: 45
   - type: InstantAction
@@ -461,7 +461,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: queen_eye
     useDelay: 0.25
   - type: InstantAction
@@ -476,7 +476,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: rav_shard_shield
     useDelay: 11.5
   - type: InstantAction
@@ -494,7 +494,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: soak
     useDelay: 60
   - type: InstantAction
@@ -510,7 +510,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: screech
     useDelay: 45
   - type: InstantAction
@@ -535,7 +535,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: headbite
   - type: TargetAction
     range: 2

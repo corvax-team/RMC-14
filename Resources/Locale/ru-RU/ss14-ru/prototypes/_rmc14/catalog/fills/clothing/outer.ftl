@@ -1,0 +1,9 @@
+ent-RMCOuterClothingExternalWebbingForeconSurvivorFill = { ent-RMCOuterClothingExternalWebbing }
+    .suffix = СОиС, Заполненный
+    .desc = { ent-RMCOuterClothingExternalWebbing.desc }
+ent-RMCArmorUDEPForeconFilled = { ent-RMCArmorUDEPForecon }
+    .suffix = СОиС, Заполненный
+    .desc = { ent-RMCArmorUDEPForecon.desc }
+ent-RMCJacketWindbreakerForeconFilled = { ent-RMCJacketWindbreaker }
+    .suffix = СОиС, Заполненный
+    .desc = { ent-RMCJacketWindbreaker.desc }

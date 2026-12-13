@@ -1,0 +1,12 @@
+ent-RMCCrateSupplyInternals = ящик кислородного снаряжения (x3 маска, x3 баллон)
+    .desc = { ent-RMCCrateSupply.desc }
+ent-RMCCrateSupplyEvacuation = ящик аварийного снаряжения (x2 ящик инструментов, x2 защитный жилет, x5 баллон кислорода, x5 маска)
+    .desc = { ent-RMCCrateSupply.desc }
+ent-RMCCrateSuppliesBoxes = листы картона (x50)
+    .desc = { ent-RMCCrateSupply.desc }
+ent-RMCCrateSupplyJanitor = ассортимент уборочных припасов
+    .desc = { ent-RMCCrateSupply.desc }
+ent-RMCCrateSuppliesCrayons = коробка мелков
+    .desc = { ent-RMCCrateSupply.desc }
+ent-RMCCrateAegisLobby = ящик оборудования отслеживания WarTech (x3 пинпоинтера, x1 буклет)
+    .desc = Ящик снабжения, содержащий оборудование для отслеживания ID WarTech и документацию.

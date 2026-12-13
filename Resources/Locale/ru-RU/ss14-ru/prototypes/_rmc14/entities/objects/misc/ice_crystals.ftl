@@ -1,0 +1,16 @@
+ent-RMCIceCrystal = ледяной кристалл
+    .desc = Гигантский ледяной кристалл. Учёные из научной группы ОПЗ изучают здесь, на Снежке, химический процесс, который позволяет кристаллу оставаться замороженным, несмотря на резкие сезонные перепады температур.
+ent-RMCIceCrystal2 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }
+ent-RMCIceCrystal3 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }
+ent-RMCIceCrystal4 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }
+ent-RMCIceCrystal5 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }
+ent-RMCIceCrystal6 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }
+ent-RMCIceCrystal7 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }
+ent-RMCIceCrystal8 = { ent-RMCIceCrystal }
+    .desc = { ent-RMCIceCrystal.desc }

@@ -1,0 +1,10 @@
+ent-VehicleTankArmorBallistic = баллистическая броня
+    .desc = Баллистическая броня для танка.
+ent-VehicleTankArmorConcussive = ударная броня
+    .desc = Ударная броня для танка.
+ent-VehicleTankArmorCaustic = коррозионная броня
+    .desc = Каустическая броня для танка.
+ent-VehicleTankArmorPaladin = броня «паладин»
+    .desc = Броня «паладин» для танка.
+ent-VehicleTankSnowplow = снегоочиститель танка
+    .desc = Усиленное навесное оборудование для расчистки дорог и преодоления препятствий.

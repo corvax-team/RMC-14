@@ -1,0 +1,16 @@
+ent-CMIDCardStaffOfficer = ID-карта офицера штаба
+    .desc = { ent-CMIDCardSilver.desc }
+ent-RMCIDCardPlatoonCommander = ID-карта командира взвода
+    .desc = { ent-CMIDCardSilver.desc }
+ent-CMIDCardCommandingOfficer = ID-карта командующего офицера
+    .desc = { ent-CMIDCardGold.desc }
+ent-RMCIDCardCommandingOfficerPlus = ID-карта командующего офицера
+    .desc = Лучшим из лучших. Выдаётся только самым преданным.
+ent-CMIDCardExecutiveOfficer = ID-карта исполнительного офицера
+    .desc = { ent-CMIDCardSilver.desc }
+ent-CMIDCardHighCommand = ID-карта офицера верховного командования
+    .desc = Позолоченный голо-значок, предназначенный исключительно для тех, кто выше вас по званию.
+    .suffix = Админ
+ent-CMIDCardProvostSectorMarshal = ID-карта секториального маршала военного приставолитета
+    .desc = Позолоченный голо-значок, предназначенный исключительно для тех, кто выше вас по званию. На этой карте красуется символ офиса маршала военного приставолитета.
+    .suffix = Админ

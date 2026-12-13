@@ -1,0 +1,144 @@
+- type: entity
+  parent: XenoAcidSprayWeak
+  id: CCMXenoAcidSprayRanger
+  name: weak splatter
+  description: It burns! It burns, but not as much!
+  components:
+  - type: Sprite
+    scale: 0.7, 0.7
+    layers:
+    - state: acid2-weak
+  - type: DamageOnCollide
+    paralyze: 0
+    damage:
+      types:
+        Heat: 15.5
+    chainDamage:
+      types:
+        Heat: 10
+  - type: TimedDespawn
+    lifetime: 0.6
+  - type: SprayExtinguishTileFire
+    extinguishAmount: 13
+
+- type: entity
+  parent: XenoAcidSprayWeak
+  id: CCMXenoAcidSprayScatterShotSpitter
+  name: splatter
+  description: It burns! It burns!
+  components:
+  - type: Sprite
+    layers:
+    - state: acid2
+  - type: DamageOnCollide
+    paralyze: 0
+    damage:
+      types:
+        Heat: 37.65
+    chainDamage:
+      types:
+        Heat: 20.45
+  - type: TimedDespawn
+    lifetime: 1.1
+  - type: SprayExtinguishTileFire
+    extinguishAmount: 45
+
+- type: entity
+  id: CCMXenoBurrowerImpalerSpike #technically, this shi is acid
+  name: spike
+  description: My leg!
+  components:
+  - type: Sprite
+    sprite: _CCM14/Objects/Xeno/xeno.rsi
+    state: acid2-weak #Shitcode my beloved
+  - type: DamageOverTime
+    damageEvery: 1.5
+    affectsDead: false
+    affectsInfectedNested: false
+    armorPiercingDamage:
+      types:
+        Heat: 60
+    damage:
+      types:
+        Heat: 60
+    barricadeDamage:
+      types:
+        Heat: 25
+    whitelist:
+      components:
+      - Barricade
+      - Vehicle
+  - type: DamageOnCollide
+    paralyze: 0
+    canRehit: false
+    armorPenetration: 25
+    damage:
+      types:
+        Piercing: 40
+        Structural: 100
+    whitelist:
+      components:
+      - Marine
+  - type: TimedDespawn
+    lifetime: 1.4
+  - type: Transform
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        hard: false
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.35,-0.35,0.35,0.35"
+        mask:
+        - FullTileLayer
+        layer:
+        - FullTileLayer
+  - type: IgnorePredictionHit
+  - type: AutoAssignHive
+
+- type: entity
+  id: CCMXenoBurrowerImpalerSpikeDeep #technically, this shi is acid
+  parent: CCMXenoBurrowerImpalerSpike
+  components:
+  - type: DamageOnCollide
+    paralyze: 0
+    canRehit: false
+    armorPenetration: 25
+    damage:
+      types:
+        Piercing: 25
+        Structural: 100
+    whitelist:
+      components:
+      - Marine
+  - type: DamageOverTime
+    damageEvery: 1.5
+    affectsDead: false
+    affectsInfectedNested: false
+    armorPiercingDamage:
+      types:
+        Heat: 22.5
+    damage:
+      types:
+        Heat: 22.5
+    barricadeDamage:
+      types:
+        Heat: 7
+    whitelist:
+      components:
+      - Barricade
+      - Vehicle
+      
+- type: entity
+  parent: RMCEffectXenoTelegraphGreen
+  id: RMCEffectXenoBurrowerDeepImpaleTelegraph
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 1.25
+  - type: Sprite
+    color: "#A50824"
+  - type: SpawnOnTerminate
+    spawn: CCMXenoBurrowerImpalerSpikeDeep

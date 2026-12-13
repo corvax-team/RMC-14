@@ -1,0 +1,17 @@
+ent-FactionHalcyon = «Халцион»
+    .desc = Корпорация «Халцион».
+ent-RMCIDSPP = жетон СОБ
+    .desc = Солдатский жетон Сил общественной безопасности.
+ent-RMCIDSPPCard = ID-карта СОБ
+    .desc = ID-карта офицера СОБ.
+ent-RMCIDSPPHidden = { ent-RMCIDCardStandardDogtagHidden }
+    .desc = { ent-RMCIDCardStandardDogtagHidden.desc }
+ent-RMCIDSPPRifleman = { ent-RMCIDSPP }
+    .desc = { ent-RMCIDSPP.desc }
+ent-RMCIDSPPRiflemanHidden = { ent-RMCIDCardStandardDogtagHidden }
+    .desc = { ent-RMCIDCardStandardDogtagHidden.desc }
+ent-RMCIDCardPaP = идентификационный голо-значок ВНП
+    .desc = Стандартный голо-значок для сотрудников Вооружённой народной полиции СОБ. На нём отображены ранг и принадлежность офицера.
+ent-RMCIDCardHalcyon = корпоративный голо-значок
+    .desc = Корпоративный голо-значок. Выполнен в уникальных цветах корпорации — оранжевом и чёрном.
+    .suffix = Халцион

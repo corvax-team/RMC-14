@@ -1,0 +1,12 @@
+ent-RMCSpawnerRandomSentry = спавнер случайной турели
+    .desc = Это случайная турель для выживших.
+    .suffix = Гарантированный
+ent-RMCSpawnerRandomSentryLowChance = { ent-RMCSpawnerRandomSentry }
+    .suffix = Низкий шанс
+    .desc = { ent-RMCSpawnerRandomSentry.desc }
+ent-RMCSpawnerRandomSentryMidChance = { ent-RMCSpawnerRandomSentry }
+    .suffix = Средний шанс
+    .desc = { ent-RMCSpawnerRandomSentry.desc }
+ent-RMCSpawnerRandomSentryHighChance = { ent-RMCSpawnerRandomSentry }
+    .suffix = Высокий шанс
+    .desc = { ent-RMCSpawnerRandomSentry.desc }

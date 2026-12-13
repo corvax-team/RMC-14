@@ -7,7 +7,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: resting
     useDelay: 1
   - type: InstantAction
@@ -32,7 +32,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: watch_xeno
   - type: InstantAction
     event: !type:XenoWatchActionEvent
@@ -56,7 +56,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: emit_pheromones
     useDelay: 0.33
   - type: InstantAction
@@ -82,7 +82,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: xenohide
     useDelay: 0.5
   - type: InstantAction
@@ -106,7 +106,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: crest_defense
     useDelay: 2
   - type: InstantAction
@@ -130,7 +130,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: fortify
     useDelay: 5
   - type: InstantAction
@@ -159,7 +159,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: toggle_speed
     useDelay: 0.25
   - type: InstantAction
@@ -182,7 +182,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: toggle_long_range
     useDelay: 0.2
   - type: InstantAction
@@ -207,7 +207,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: queen_word
     useDelay: 10
   - type: InstantAction
@@ -225,7 +225,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: psychic_whisper
     useDelay: 10
   - type: TargetAction
@@ -245,7 +245,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: grow_ovipositor
   - type: InstantAction
     event: !type:XenoGrowOvipositorActionEvent
@@ -271,7 +271,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: lurker_invisibility
   - type: InstantAction
     event: !type:XenoTurnInvisibleActionEvent
@@ -294,7 +294,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: empower
     useDelay: 26
   - type: InstantAction
@@ -311,8 +311,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: rav_empower
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: empower
     useDelay: 50
   - type: InstantAction
     event: !type:XenoDefensiveShieldActionEvent
@@ -334,7 +334,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: retrieve_egg
   - type: TargetAction
     checkCanAccess: false
@@ -361,8 +361,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: throw_parasite
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: throw_hugger
     useDelay: 0
   - type: TargetAction
     checkCanAccess: false
@@ -389,8 +389,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: reserve_parasite
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: xeno_banish
     useDelay: 1
   - type: InstantAction
     event: !type:XenoReserveParasiteActionEvent
@@ -412,7 +412,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: xeno_readmit
     useDelay: 0.5
   - type: InstantAction
@@ -429,7 +429,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: prae_dodge
     useDelay: 13
   - type: InstantAction
@@ -446,7 +446,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: burrow
     checkCanInteract: false
   - type: TargetAction
@@ -475,7 +475,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: soak
     useDelay: 17
   - type: InstantAction
@@ -493,8 +493,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: rav_empower
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: empower
   - type: InstantAction
     event: !type:XenoEmpowerActionEvent
   - type: ActionBlockIfResting
@@ -506,7 +506,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: rav_empower
+      state: empower
 
 - type: entity
   parent: ActionXenoBase
@@ -517,7 +517,7 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: lay_egg
   - type: InstantAction
     event: !type:XenoGenerateEggsActionEvent
@@ -540,8 +540,8 @@
   - type: Action
     itemIconStyle: NoItem
     icon:
-      sprite: _RMC14/Actions/xeno_actions.rsi
-      state: store_acid_0
+      sprite: _CCM14/Actions/xeno_actions.rsi
+      state: store_acid_base
     useDelay: 5
   - type: InstantAction
     event: !type:XenoDissolverStoreAcidActionEvent
@@ -557,7 +557,7 @@
   components:
   - type: Action
     icon:
-      sprite: _RMC14/Mobs/Xenonids/Despoiler/despoiler_ability_icons.rsi
+      sprite: _CCM14/Actions/xeno_actions.rsi
       state: catalyze
     useDelay: 20
   - type: InstantAction

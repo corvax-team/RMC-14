@@ -15,7 +15,7 @@
     guides:
     - RMCGuideRoleBoiler
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Boiler/boiler.rsi
+    sprite: _CCM14/Mobs/Xenonids/Boiler/boiler.rsi
   - type: Fixtures
     fixtures:
       fix1:
@@ -201,7 +201,7 @@
   suffix: Sapper
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Boiler/boiler_sapper.rsi
+    sprite: _CCM14/Mobs/Xenonids/Boiler/boiler_sapper.rsi
   - type: Xeno
     actionIds:
     - ActionXenoRest

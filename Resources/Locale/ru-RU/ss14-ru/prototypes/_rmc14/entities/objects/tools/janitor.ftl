@@ -1,0 +1,14 @@
+ent-CMMop = швабра
+    .desc = Мир санитарии был бы неполным без швабры.
+ent-CMWetSign = знак «Мокрый пол»
+    .desc = Осторожно! Мокрый пол!
+ent-CMWarningCone = предупредительный конус
+    .desc = Этот конус пытается вас о чём-то предупредить!
+ent-RMCLightReplacer = лампозаменитель
+    .desc = Устройство для автоматической замены ламп. Заправляется рабочими лампочками.
+ent-RMCLightReplacerEmpty = { ent-RMCLightReplacer }
+    .suffix = Пустой
+    .desc = { ent-RMCLightReplacer.desc }
+ent-RMCSprayBottleSpaceCleaner = { ent-SprayBottleSpaceCleaner }
+    .desc = { ent-SprayBottleSpaceCleaner.desc }
+    .suffix = RMC

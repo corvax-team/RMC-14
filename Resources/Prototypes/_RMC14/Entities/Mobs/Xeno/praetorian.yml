@@ -12,7 +12,7 @@
   description: A huge, looming beast of an alien.
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Praetorian/praetorian.rsi
+    sprite: _CCM14/Mobs/Xenonids/Praetorian/praetorian.rsi
   - type: MobState
     allowedStates:
     - Alive
@@ -158,7 +158,7 @@
     guides:
     - RMCGuideRoleValkyrie
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Praetorian/valkyrie_praetorian.rsi
+    sprite: _CCM14/Mobs/Xenonids/Praetorian/valkyrie_praetorian.rsi
   - type: Xeno
     actionIds:
     - ActionXenoRest
@@ -230,7 +230,7 @@
   suffix: Dancer
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Praetorian/dancer_praetorian.rsi
+    sprite: _CCM14/Mobs/Xenonids/Praetorian/dancer_praetorian.rsi
   - type: XenoRegen
     critHealMultiplier: 0.4455  # 35% increased regeneration
     standHealingMultiplier: 0.567
@@ -285,7 +285,7 @@
     guides:
     - RMCGuideRoleVanguard
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Praetorian/vanguard_praetorian.rsi
+    sprite: _CCM14/Mobs/Xenonids/Praetorian/vanguard_praetorian.rsi
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -340,7 +340,7 @@
     guides:
     - RMCGuideRoleOppressor
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Praetorian/oppressor_praetorian.rsi
+    sprite: _CCM14/Mobs/Xenonids/Praetorian/oppressor_praetorian.rsi
   - type: Xeno
     actionIds:
     - ActionXenoRest

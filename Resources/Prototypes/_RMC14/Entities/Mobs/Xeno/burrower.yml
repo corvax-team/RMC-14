@@ -16,7 +16,7 @@
     guides:
     - RMCGuideRoleBurrower
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Burrower/burrower.rsi
+    sprite: _CCM14/Mobs/Xenonids/Burrower/burrower.rsi
   - type: MobState
     allowedStates:
     - Alive

@@ -1,0 +1,106 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/58874a455444980e4170b2ec5538edb648048793/icons/mob/xenos/castes/tier_2/warrior.dmi",
+    "size": {
+        "x": 64,
+        "y": 64
+    },
+    "states": [
+        {
+            "name": "gibbed-a",
+            "delays": [
+                [
+                    0.15,
+                    0.15,
+                    0.2,
+                    0.05,
+                    0.05,
+                    0.05,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1
+                ]
+            ]
+        },
+        {
+            "name": "gibbed-a-corpse"
+        },
+        {
+            "name": "crit"
+        },
+        {
+            "name": "sleeping"
+        },
+        {
+            "name": "alive",
+            "directions": 4
+        },
+        {
+            "name": "dead"
+        },
+        {
+            "name": "wounds"
+        },
+        {
+            "name": "warrior_walk_3",
+            "directions": 4
+        },
+        {
+            "name": "warrior_walk_2",
+            "directions": 4
+        },
+        {
+            "name": "warrior_walk_1",
+            "directions": 4
+        },
+        {
+            "name": "warrior_walk_0",
+            "directions": 4
+        },
+        {
+            "name": "warrior_plates_3",
+            "directions": 4
+        },
+        {
+            "name": "warrior_plates_2",
+            "directions": 4
+        },
+        {
+            "name": "warrior_plates_1",
+            "directions": 4
+        },
+        {
+            "name": "warrior_plates_0",
+            "directions": 4
+        },
+        {
+            "name": "warrior_rest_3"
+        },
+        {
+            "name": "warrior_rest_2"
+        },
+        {
+            "name": "warrior_rest_1"
+        },
+        {
+            "name": "warrior_rest_0"
+        },
+        {
+            "name": "warrior_downed_3"
+        },
+        {
+            "name": "warrior_downed_2"
+        },
+        {
+            "name": "warrior_downed_1"
+        },
+        {
+            "name": "warrior_downed_0"
+        },
+        {
+            "name": "warrior_dissection"
+        }
+    ]
+}

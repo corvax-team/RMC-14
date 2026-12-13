@@ -14,7 +14,7 @@
     guides:
     - RMCGuideRoleWarrior
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Warrior/warrior.rsi
+    sprite: _CCM14/Mobs/Xenonids/Warrior/warrior.rsi
   - type: MobState
     allowedStates:
     - Alive

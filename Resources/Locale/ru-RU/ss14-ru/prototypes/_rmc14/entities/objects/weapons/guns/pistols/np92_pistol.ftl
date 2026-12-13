@@ -1,0 +1,15 @@
+ent-RMCWeaponPistolNP92 = пистолет NP92
+    .desc = Стандартное личное оружие СССП. NP92 — это небольшой, но мощный пистолет, который нравится большинству, хотя некоторые предпочитают модель Type 73, которую он должен был заменить. Магазин рассчитан на 12 патронов.
+ent-RMCWeaponPistolNPZ92 = пистолет NPZ92
+    .desc = NPZ92 — версия NP92 со встроенным глушителем, выпускаемая в ограниченном количестве для подразделений спецназа.
+ent-RMCWeaponPistolNP92Empty = { ent-RMCWeaponPistolNP92 }
+    .suffix = Пустой
+    .desc = { ent-RMCWeaponPistolNP92.desc }
+ent-RMCMagazinePistolNP92 = магазин NP92 (9 мм)
+    .desc = { ent-CMBaseMagazinePistol.desc }
+ent-RMCMagazinePistolNP92Extended = увеличенный магазин NP92 (9 мм)
+    .desc = { ent-CMBaseMagazinePistol.desc }
+ent-RMCBulletPistolNP92 = пуля (9 мм)
+    .desc = { ent-CMBulletBase.desc }
+ent-RMCCartridgePistolNP92 = патрон (9 мм)
+    .desc = { ent-CMCartridgePistolBase.desc }

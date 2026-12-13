@@ -1,0 +1,145 @@
+humanoid-profile-editor-randomize-everything-button = Случайный персонаж
+humanoid-profile-editor-name-label = Имя:
+humanoid-profile-editor-name-random-button = Сгенерировать
+humanoid-profile-editor-appearance-tab = Внешность
+humanoid-profile-editor-clothing = Отображать одежду
+humanoid-profile-editor-clothing-show = Переключить
+humanoid-profile-editor-sex-label = Пол:
+humanoid-profile-editor-sex-male-text = Мужской
+humanoid-profile-editor-sex-female-text = Женский
+humanoid-profile-editor-sex-unsexed-text = Отсутствует
+humanoid-profile-editor-age-label = Возраст:
+humanoid-profile-editor-skin-color-label = Цвет кожи:
+humanoid-profile-editor-species-label = Раса:
+humanoid-profile-editor-pronouns-label = Личное местоимение:
+humanoid-profile-editor-pronouns-male-text = Он / Его
+humanoid-profile-editor-pronouns-female-text = Она / Её
+humanoid-profile-editor-pronouns-epicene-text = Они / Их
+humanoid-profile-editor-pronouns-neuter-text = Оно / Его
+humanoid-profile-editor-import-button = Импорт
+humanoid-profile-editor-export-button = Экспорт
+humanoid-profile-editor-export-image-button = Экспорт изображения
+humanoid-profile-editor-open-image-button = Открыть изображения
+humanoid-profile-editor-save-button = Сохранить
+humanoid-profile-editor-reset-button = Сбросить
+humanoid-profile-editor-spawn-priority-label = Приоритет спавна:
+humanoid-profile-editor-preferred-squad-label = Приоритет отряда:
+humanoid-profile-editor-preferred-armor-label = Приоритет брони:
+humanoid-profile-editor-enable-playtime-perks = Включить перки по времени:
+humanoid-profile-editor-xeno-prefix = Ксено префикс:
+humanoid-profile-editor-xeno-prefix-tooltip = 2 буквы, или 3 если вы наиграли 124 часа на ксено ролях.
+humanoid-profile-editor-xeno-postfix = Ксено постфикс:
+humanoid-profile-editor-xeno-postfix-tooltip = 1 буква если вы наиграли 24 часа на ксено ролях. 2 буквы или 1 буква и 1 цифра если вы наиграли 300 часов на ксено ролях.
+
+humanoid-profile-editor-rank-auto = Авто
+
+humanoid-profile-editor-enable = Включить
+humanoid-profile-editor-disabled = Выключить
+humanoid-profile-editor-eyes-label = Цвет глаз:
+humanoid-profile-editor-jobs-tab = Должности
+humanoid-profile-editor-preference-unavailable-stay-in-lobby-button = Остаться в лобби, если должность недоступна.
+humanoid-profile-editor-preference-unavailable-spawn-as-overflow-button = Получить должность "{ $overflowJob }", если должность недоступна.
+humanoid-profile-editor-preference-jumpsuit = Комбинезон
+humanoid-profile-editor-preference-jumpskirt = Юбка-комбинезон
+humanoid-profile-editor-preference-backpack = Рюкзак
+humanoid-profile-editor-preference-satchel = Сумка
+humanoid-profile-editor-preference-duffelbag = Вещмешок
+humanoid-profile-editor-guidebook-button-tooltip = Кликните для получения дополнительной информации
+# Spawn priority
+humanoid-profile-editor-preference-spawn-priority-none = Нет
+humanoid-profile-editor-preference-spawn-priority-arrivals = Зал прибытия
+humanoid-profile-editor-preference-spawn-priority-cryosleep = Капсула криосна
+humanoid-profile-editor-jobs-amount-in-department-tooltip = { $departmentName }
+humanoid-profile-editor-department-jobs-label = { $departmentName }
+humanoid-profile-editor-antags-tab = Антагонисты
+humanoid-profile-editor-antag-preference-yes-button = Да
+humanoid-profile-editor-antag-preference-no-button = Нет
+humanoid-profile-editor-job-priority-first-button = Высший
+humanoid-profile-editor-job-priority-second-button = Низший
+humanoid-profile-editor-job-priority-never-button = Никогда
+humanoid-profile-editor-job-chance = Шанс: [u]{ $chance }%[/u]
+humanoid-profile-editor-job-chance-tooltip-title = [bold]Формула веса роли[/bold]
+humanoid-profile-editor-job-chance-tooltip-formula = [bold]Вес:[/bold] {$base} + {$missed} - {$recent} + {$session} = [bold]{$result}[/bold]
+humanoid-profile-editor-job-chance-tooltip-breakdown-title = [bold]Из чего он складывается[/bold]
+humanoid-profile-editor-job-chance-tooltip-base = Базовый вес: [color=#a4885c]+{$base}[/color]
+humanoid-profile-editor-job-chance-tooltip-missed = Пропущено раундов на этой роли: {$missedRounds} ([color=#a4885c]+{$missedWeight}[/color])
+humanoid-profile-editor-job-chance-tooltip-recent = Эта же роль в прошлом раунде: [color=#EB2D3A]-{$recent}[/color]
+humanoid-profile-editor-job-chance-tooltip-session = Текущая сессия: {$sessionHours} ч., {$steps} шаг(ов) бонуса ([color=#a4885c]+{$sessionBonus}[/color])
+humanoid-profile-editor-job-chance-tooltip-result = [bold]Шанс:[/bold] {$weight} / {$total} × 100 × {$slots} слот(а/ов) = [bold]{$chance}%[/bold]
+humanoid-profile-editor-job-chance-tooltip-guaranteed = [bold]Отображаемый шанс:[/bold] [bold]{$chance}%[/bold] для базовой роли этой стороны.
+humanoid-profile-editor-job-chance-tooltip-guidebook-hint = [italic][color=#9AA7B6]Нажмите на шанс, чтобы открыть статью в гайдбуке.[/color][/italic]
+humanoid-profile-editor-naming-rules-warning = Внимание: Оскорбительные или странные имена и описания могут повлечь за собой беседу с администрацией. Прочитайте \[Правила\].
+humanoid-profile-editor-markings-tab = Черты внешности
+humanoid-profile-editor-flavortext-tab = Описание
+humanoid-profile-editor-traits-tab = Черты персонажа
+humanoid-profile-editor-no-traits = Нет доступных черт
+humanoid-profile-editor-trait-count-hint = Доступно очков: [{ $current }/{ $max }]
+trait-category-disabilities = Ограничения
+trait-category-speech = Черты речи
+trait-category-quirks = Причуды
+
+# CCM priority rework
+humanoid-profile-editor-character-tab = Персонаж
+humanoid-profile-editor-roles-tab = Роли
+humanoid-profile-editor-marines-tab = Морпехи
+humanoid-profile-editor-xeno-tab = Ксено
+humanoid-profile-editor-roles-marines-section = Морпехи
+humanoid-profile-editor-roles-xeno-section = Ксено
+humanoid-profile-editor-other-tab = Прочее
+humanoid-profile-editor-character-name-title = Персонаж
+humanoid-profile-editor-appearance-title = Внешность
+humanoid-profile-editor-background-title = Бэкграунд
+humanoid-profile-editor-xeno-name-label = Имя ксеноморфа:
+humanoid-profile-editor-hair-style-button = Прическа
+humanoid-profile-editor-facial-hair-button = Лицевая растительность
+humanoid-profile-editor-eye-color-button = Цвет глаз
+humanoid-profile-editor-appearance-markings-button = Черты внешности
+humanoid-profile-editor-always-random-name = Всегда выбирать случайное имя
+humanoid-profile-editor-always-random-appearance = Всегда выбирать случайную внешность
+humanoid-profile-editor-origin-label = Происхождение:
+humanoid-profile-editor-origin-select = Выбрать
+humanoid-profile-editor-origin-title = Происхождение
+humanoid-profile-editor-origin-east-europe = Восточная Европа
+humanoid-profile-editor-origin-west-europe = Западная Европа
+humanoid-profile-editor-origin-north-africa = Северная Африка
+humanoid-profile-editor-origin-south-africa = Южная Африка
+humanoid-profile-editor-origin-north-america = Северная Америка
+humanoid-profile-editor-origin-south-america = Южная Америка
+humanoid-profile-editor-origin-united-states = Соединенные Штаты
+humanoid-profile-editor-origin-east-asia = Восточная Азия
+humanoid-profile-editor-origin-south-asia = Южная Азия
+humanoid-profile-editor-origin-oceania = Океания
+humanoid-profile-editor-religion-label = Религия:
+humanoid-profile-editor-religion-agnostic = Агностик
+humanoid-profile-editor-religion-christianity = Христианство
+humanoid-profile-editor-religion-islam = Ислам
+humanoid-profile-editor-religion-buddhism = Буддизм
+humanoid-profile-editor-religion-hinduism = Индуизм
+humanoid-profile-editor-religion-judaism = Иудаизм
+humanoid-profile-editor-religion-other = Другое
+humanoid-profile-editor-corporate-relation-label = Отношения к корпорации:
+humanoid-profile-editor-corporate-loyal = Лояльные
+humanoid-profile-editor-corporate-neutral = Нейтральные
+humanoid-profile-editor-corporate-distant = Отстраненные
+humanoid-profile-editor-corporate-hostile = Враждебные
+humanoid-profile-editor-background-info-label = Информация о персонаже:
+humanoid-profile-editor-background-info-open = Открыть
+humanoid-profile-editor-background-info-close = Скрыть
+humanoid-profile-editor-background-info-title = Информация о персонаже
+humanoid-profile-editor-bark-title = �����
+humanoid-profile-editor-bark-voice-label = ���:
+humanoid-profile-editor-bark-preview = ����������
+humanoid-profile-editor-bark-pitch-label = ���:
+humanoid-profile-editor-bark-speed-label = ����:
+humanoid-profile-editor-bark-type-normal = ���: �������
+humanoid-profile-editor-bark-type-robot = ���: �����
+humanoid-profile-editor-bark-type-alien = ���: �����
+humanoid-profile-editor-bark-type-creature = ���: ��������
+bark-voice-marine-male = ������ (���.)
+bark-voice-marine-female = ������ (���.)
+bark-voice-marine-robot = ��������
+bark-voice-marine-alien = �����
+humanoid-profile-editor-import-failed-title = Ошибка импорта
+humanoid-profile-editor-import-failed-message = Не удалось импортировать профиль персонажа. Файл содержит неподдерживаемые или некорректные данные для этого билда.
+
+humanoid-profile-editor-background-commendations-label = Ваши медали и заслуги:

@@ -119,7 +119,7 @@
     guides:
     - RMCGuideRoleDrone
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Drone/drone.rsi
+    sprite: _CCM14/Mobs/Xenonids/Drone/drone.rsi
   - type: Xeno
     actionIds:
     - ActionXenoRest
@@ -162,7 +162,7 @@
   suffix: Gardener
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Drone/gardener_drone.rsi
+    sprite: _CCM14/Mobs/Xenonids/Drone/gardener_drone.rsi
     layers:
     - map: [ "enum.XenoVisualLayers.Base" ]
       state: alive
@@ -228,7 +228,7 @@
   suffix: Healer
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/Drone/healer_drone.rsi
+    sprite: _CCM14/Mobs/Xenonids/Drone/healer_drone.rsi
     layers:
     - map: [ "enum.XenoVisualLayers.Base" ]
       state: alive

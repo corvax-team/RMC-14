@@ -1,0 +1,87 @@
+- type: entity
+  parent: RMCXenoRouny
+  id: CCMXenoRouny
+  suffix: CCM14
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      350: Critical
+      450: Dead
+  - type: Xeno
+    role: CCMXenoRouny
+    actionIds:
+    - ActionXenoRest
+    - ActionXenoRegurgitate
+    - ActionXenoWatch
+    - ActionXenoTailStab
+    - ActionXenoHide
+    - ActionXenoLeap
+    - ActionXenoBoneChips
+    - ActionXenoZoom
+    - ActionXenoDevolve
+    - ActionXenoRounyScreech
+    - ActionCCMXenoChargeLine
+    tier: 3
+    hudOffset: 0,0.63
+    unlockAt: 900 # 15 minutes
+  - type: XenoDevolve
+    devolvesTo:
+    - CMXenoLurker
+  - type: XenoEvolutionCapped
+    id: CCMXenoRouny
+    max: 1
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 6.25
+    baseSprintSpeed: 11
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: CCMXenoFootstepMedium
+  - type: XenoMaturing
+    critThreshold: 650
+    deadThreshold: 750
+    delay: 900 # 15 minutes
+  - type: RMCXenoDamageVisuals
+    prefix: rouny
+  - type: XenoRounyScreech
+  # - type: MCXenoPounceEmote
+  #   emote: XenoRoar
+  # - type: MCXenoPounceEffect
+    # entityId: MCEffectXenoCharge
+  # - type: MCXenoEndure
+  #   duration: 10
+  - type: CCMXenoChargeLine
+    damage:
+      types:
+        Blunt: 20
+    healPerHit: 20
+    speedMultiplier: 1.5
+    maxTiles: 10
+    hitSound:
+      path: /Audio/_MC/Effects/alien_tail_attack.ogg
+    attackEffect: RMCEffectExtraSlash
+    healEffect: RMCEffectHealFlurry
+    emote: XenoRoar
+    emoteDelay: 2
+  - type: XenoPlasma
+    plasma: 250
+    maxPlasma: 250
+    plasmaRegenOnWeeds: 11
+  - type: XenoLeap
+    moveDelayTime: 1.5
+  - type: XenoRegen
+    restHealMultiplier:  1.40
+  - type: SlowOnPull
+    slowdowns:
+    - multiplier: 0.3425
+      whitelist:
+        components:
+        - Marine
+    - multiplier: 0.425
+      whitelist:
+        components:
+        - XenoLight
+    - multiplier: 0.2475
+      whitelist:
+        components:
+        - XenoHeavy

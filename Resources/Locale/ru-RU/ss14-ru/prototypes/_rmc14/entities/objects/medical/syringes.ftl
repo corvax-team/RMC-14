@@ -1,0 +1,11 @@
+ent-CMSyringe = { ent-Syringe }
+    .suffix = RMC14
+    .desc = { ent-Syringe.desc }
+ent-RMCPrefilledSyringe = { ent-CMSyringe }
+    .suffix = RMC14, Заправленный
+    .desc = { ent-CMSyringe.desc }
+ent-RMCSyringeLethal = шприц для смертельной инъекции
+    .desc = Шприц, используемый для проведения смертельных инъекций.
+ent-RMCSyringeLethalPrefilled = { ent-RMCSyringeLethal }
+    .suffix = RMC14, Заполненный
+    .desc = { ent-RMCSyringeLethal.desc }

@@ -10,7 +10,7 @@
   description: The end of the line.
   components:
   - type: Sprite
-    sprite: _RMC14/Mobs/Xenonids/King/king.rsi
+    sprite: _CCM14/Mobs/Xenonids/King/king.rsi
   - type: MobState
     allowedStates:
     - Alive

@@ -1,0 +1,13 @@
+ent-RMCWeaponRevolverZHNK72 = ZHNK-72
+    .desc = ZHNK-72 — это револьвер, разработанный СССП. Используется вооружёнными силами СССП, а также в ограниченном количестве находится в распоряжении государственных органов.
+ent-RMCWeaponRevolverZHNK72Empty = { ent-RMCWeaponRevolverZHNK72 }
+    .suffix = Пустой
+    .desc = { ent-RMCWeaponRevolverZHNK72.desc }
+ent-RMCBaseSpeedLoaderZHNK72 = спидлоадер (7.62 мм)
+    .desc = { ent-BaseItem.desc }
+ent-RMCSpeedLoaderZHNK72 = спидлоадер ZHNK-72 (7.62 мм)
+    .desc = Револьверный спидлоадер.
+ent-RMCCartridgeRevolverZHNK72 = патрон (7.62 мм)
+    .desc = { ent-CMCartridgePistolBase.desc }
+ent-RMCBulletRevolverZHNK72 = пуля (7.62 мм)
+    .desc = { ent-CMBulletBase.desc }

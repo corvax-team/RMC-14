@@ -1,0 +1,11 @@
+ent-CMSurgicalCase = хирургический кейс
+    .desc = Это медицинский кейс для хранения базовых хирургических инструментов.
+ent-CMSurgicalCaseFilled = { ent-CMSurgicalCase }
+    .suffix = Заполненный
+    .desc = { ent-CMSurgicalCase.desc }
+ent-RMCSurgicalCaseRCM = хирургический кейс ККМП
+    .desc = Улучшенный хирургический кейс, используемый Королевской морской пехотой. Вмещает больше инструментов.
+    .suffix = ККМП
+ent-RMCSurgicalCaseRCMFilled = { ent-RMCSurgicalCaseRCM }
+    .suffix = Заполненный
+    .desc = { ent-RMCSurgicalCaseRCM.desc }

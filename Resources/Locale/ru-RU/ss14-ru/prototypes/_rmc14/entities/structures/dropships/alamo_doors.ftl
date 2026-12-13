@@ -1,0 +1,11 @@
+ent-CMAlamoDoor = люк экипажа Аламо
+    .desc = { ent-CMBaseDoor.desc }
+ent-CMAlamoCockpit = кабина
+    .suffix = Аламо
+    .desc = { ent-CMBaseDoor.desc }
+ent-CMAlamoDoorAft = кормовой грузовой люк Аламо
+    .desc = { ent-RMCDropshipDoorAftBase.desc }
+ent-CMAlamoDoorPort = люк экипажа Аламо
+    .desc = { ent-RMCDropshipDoorPortBase.desc }
+ent-CMAlamoDoorStarboard = люк экипажа Аламо
+    .desc = { ent-RMCDropshipDoorStarboardBase.desc }

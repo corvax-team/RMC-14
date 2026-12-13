@@ -1,0 +1,12 @@
+ent-PlumpSeeds = пакет пухлых спор
+    .desc = { ent-SeedBase.desc }
+ent-GrassSeeds = пакет семян травы
+    .desc = { ent-SeedBase.desc }
+ent-WhiteBeetSeeds = пакет семян белой свёклы
+    .desc = { ent-SeedBase.desc }
+ent-PeanutSeeds = пакет семян арахиса
+    .desc = { ent-SeedBase.desc }
+ent-SunflowerSeeds = пакет семян подсолнечника
+    .desc = { ent-SeedBase.desc }
+ent-RMCMangoSeeds = пакет семян манго
+    .desc = { ent-SeedBase.desc }

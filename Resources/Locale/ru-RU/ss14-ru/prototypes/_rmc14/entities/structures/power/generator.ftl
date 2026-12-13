@@ -1,0 +1,17 @@
+ent-RMCGeneratorFusionFake = безвозвратно уничтоженный антиматериальный реактор S-52
+    .desc = { "" }
+ent-RMCGeneratorFusion = антиматериальный реактор S-52
+    .desc = { "" }
+ent-RMCGeneratorFusionColony = геотермальный генератор G-11
+    .desc = Термоэлектрический генератор, расположенный поверх заполненной плазмой скважины.
+ent-RMCGeneratorFusionColonyNoMapIcon = { ent-RMCGeneratorFusionColony }
+    .suffix = Нет значка на карте
+    .desc = { ent-RMCGeneratorFusionColony.desc }
+ent-RMCGeneratorFusionCell = универсальный топливный элемент WL-6
+    .desc = Перезаряжаемый топливный элемент.
+ent-RMCPortableGeneratorBase = { ent-BaseMachine }
+    .desc = { ent-BaseMachine.desc }
+ent-RMCPortableGenerator = переносной генератор типа П.А.К.М.А.Н.
+    .desc = Переносной генератор для аварийного резервного питания.
+ent-RMCPortableGenerator2 = переносной генератор типа С.У.П.Е.Р.П.А.К.М.А.Н.
+    .desc = Переносной генератор для аварийного резервного питания.

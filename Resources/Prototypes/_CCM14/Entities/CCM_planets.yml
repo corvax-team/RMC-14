@@ -1,0 +1,115 @@
+- type: entity
+  id: RMCPlanetChancesPolyphemus
+  name: Polyphemus
+  components:
+  - type: RMCPlanetMapPrototype
+    map: /Maps/_CCM14/Planets/polyphemus.yml
+    camouflage: Classic
+    smallHostVariants:
+    - RMCMobSmallHostFarwa
+    - CMMobSmallHostMonkey
+    - CMMobSmallHostKobold
+    - RMCMobSmallHostNeaera
+    - RMCMobSmallHostStok
+    survivorJobs:
+    - CMSurvivor: -1
+    - CMSurvivorCorporate: 1
+    - CMSurvivorDoctor: 1
+    - CMSurvivorEngineer: 1
+    - CMSurvivorSecurity: 1
+    - CMSurvivorScientist: 1
+    announcement:
+    - text: ccm-announcement-planet-polyphemus
+
+- type: entity
+  id: RMCPlanetChancesNova
+  name: Nova Outpost
+  components:
+  - type: RMCPlanetMapPrototype
+    map: /Maps/_CCM14/Planets/nova.yml
+    camouflage: Desert
+    smallHostVariants:
+    - RMCMobSmallHostFarwa
+    - CMMobSmallHostMonkey
+    - CMMobSmallHostKobold
+    - RMCMobSmallHostNeaera
+    - RMCMobSmallHostStok
+    survivorJobs:
+    - CMSurvivor: -1
+    - CMSurvivorCorporate: 1
+    - CMSurvivorDoctor: 1
+    - CMSurvivorEngineer: 1
+    - CMSurvivorSecurity: 1
+    - CMSurvivorScientist: 1
+    announcement:
+    - text: ccm-announcement-planet-nova
+
+- type: entity
+  id: RMCPlanetChancesWesternForest
+  name: Western forest
+  components:
+  - type: RMCPlanetMapPrototype
+    map: /Maps/_CCM14/Planets/westernforest.yml
+    camouflage: Jungle
+    announcement:
+    - text: ccm-announcement-planet-western-forest
+    smallHostVariants:
+    - RMCMobSmallHostFarwa
+    - CMMobSmallHostMonkey
+    - CMMobSmallHostKobold
+    - RMCMobSmallHostNeaera
+    - RMCMobSmallHostStok
+    selectRandomSurvivorVariant: false
+    survivorJobs:
+    - CMSurvivor: -1
+    - CMSurvivorCorporate: 1
+    - CMSurvivorDoctor: 1
+    - CMSurvivorEngineer: 1
+    - CMSurvivorSecurity: 1
+    - CMSurvivorScientist: 1
+
+- type: entity
+  id: CCMPlanetErida
+  name: Erida
+  components:
+  - type: RMCPlanetMapPrototype
+    map: /Maps/_CCM14/Planets/erida.yml
+    camouflage: Classic
+    smallHostVariants:
+    - RMCMobSmallHostFarwa
+    - CMMobSmallHostMonkey
+    - CMMobSmallHostKobold
+    - RMCMobSmallHostNeaera
+    - RMCMobSmallHostStok
+    survivorJobs:
+    - CMSurvivor: -1
+    - CMSurvivorCorporate: 1
+    - CMSurvivorDoctor: 1
+    - CMSurvivorEngineer: 1
+    - CMSurvivorSecurity: 1
+    - CMSurvivorScientist: 1
+    announcement:
+    - text: ccm-announcement-planet-erida
+
+- type: entity
+  id: CCMPlanetNemezida
+  name: Nemezida
+  components:
+  - type: RMCPlanetMapPrototype
+    map: /Maps/_CCM14/Planets/nemezida.yml
+    camouflage: Classic
+    smallHostVariants:
+    - RMCMobSmallHostFarwa
+    - CMMobSmallHostMonkey
+    - CMMobSmallHostKobold
+    - RMCMobSmallHostNeaera
+    - RMCMobSmallHostStok
+    survivorJobs:
+    - CMSurvivor: -1
+    - CMSurvivorCorporate: 1
+    - CMSurvivorDoctor: 1
+    - CMSurvivorEngineer: 1
+    - CMSurvivorSecurity: 1
+    - CMSurvivorScientist: 1
+    announcement:
+    - text: ccm-announcement-planet-erida

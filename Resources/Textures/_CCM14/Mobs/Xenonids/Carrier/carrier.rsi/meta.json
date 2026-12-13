@@ -1,0 +1,130 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/7bbf11e74b055dd3e89aab6a8c906d919d1899f8/icons/mob/xenos/castes/tier_2/carrier.dmi",
+    "size": {
+        "x": 64,
+        "y": 64
+    },
+    "states": [
+        {
+            "name": "alive",
+            "directions": 4
+        },
+        {
+            "name": "sleeping"
+        },
+        {
+            "name": "crit"
+        },
+        {
+            "name": "dead"
+        },
+        {
+            "name": "gibbed-a",
+            "delays": [
+                [
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1
+                ]
+            ]
+        },
+        {
+            "name": "gibbed-a-corpse"
+        },
+        {
+            "name": "para_0",
+            "directions": 4
+        },
+        {
+            "name": "para_1",
+            "directions": 4
+        },
+        {
+            "name": "para_2",
+            "directions": 4
+        },
+        {
+            "name": "para_3",
+            "directions": 4
+        },
+        {
+            "name": "para_0_rest"
+        },
+        {
+            "name": "para_1_rest"
+        },
+        {
+            "name": "para_2_rest"
+        },
+        {
+            "name": "para_3_rest"
+        },
+        {
+            "name": "para_downed_0"
+        },
+        {
+            "name": "para_downed_1"
+        },
+        {
+            "name": "para_downed_2"
+        },
+        {
+            "name": "wounds"
+        },
+        {
+            "name": "carrier_walk_3",
+            "directions": 4
+        },
+        {
+            "name": "carrier_walk_2",
+            "directions": 4
+        },
+        {
+            "name": "carrier_walk_1",
+            "directions": 4
+        },
+        {
+            "name": "carrier_walk_0",
+            "directions": 4
+        },
+        {
+            "name": "carrier_rest_3"
+        },
+        {
+            "name": "carrier_rest_2"
+        },
+        {
+            "name": "carrier_rest_1"
+        },
+        {
+            "name": "carrier_rest_0"
+        },
+        {
+            "name": "carrier_downed_3"
+        },
+        {
+            "name": "carrier_downed_2"
+        },
+        {
+            "name": "carrier_downed_1"
+        },
+        {
+            "name": "carrier_downed_0"
+        },
+        {
+            "name": "carrier_dissection"
+        },
+        {
+            "name": "para_downed_3"
+        }
+    ]
+}

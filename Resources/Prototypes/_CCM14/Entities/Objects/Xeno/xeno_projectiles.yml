@@ -1,0 +1,240 @@
+- type: entity
+  id: CCMXenoGreatSlowingSpitProjectile
+  parent: XenoBaseProjectile
+  name: greater slowing spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    layers:
+    - state: neurotoxin
+      shader: unshaded
+  - type: XenoSlowingSpitProjectile
+    armorResistsKnockdown: true
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: true
+  - type: DrainOnHit
+  - type: ProjectileMaxRange
+    max: 8
+  - type: Projectile
+    impactEffect: XenoProjectileImpactEffect
+    damage:
+      types:
+        Heat: 8 # TODO RMC14 damage fall-off and higher at close range
+  - type: CMArmorPiercing
+    amount: 10
+
+- type: entity
+  id: CCMXenoGreatScatteredSpitProjectile
+  parent: XenoBaseProjectile
+  name: great scattered spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    layers:
+    - state: neurotoxin
+      shader: unshaded
+  - type: XenoSlowingSpitProjectile
+    slow: 0
+    paralyze: 1.25
+    armorResistsKnockdown: false
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: true
+  - type: ProjectileMaxRange
+    max: 6
+  - type: Projectile
+    impactEffect: XenoProjectileImpactEffect
+    damage:
+      types:
+        Heat: 4 # TODO RMC14 damage fall-off and higher at close range
+  - type: CMArmorPiercing
+    amount: 5
+
+- type: entity
+  id: CCMXenoSpitterScatterShotSpit
+  parent: XenoSpitProjectile
+  name: acidic scattered spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    layers:
+    - state: xeno_acid_weak
+      shader: unshaded
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: true
+  - type: ProjectileMaxRange
+    max: 3.79
+  - type: Projectile
+    impactEffect: XenoProjectileImpactEffect
+    damage:
+      types:
+        Heat: 17.5 # TODO RMC14 damage fall-off and higher at close range
+  - type: CMArmorPiercing
+    amount: 10
+
+- type: entity
+  id: CCMXenoSpitterScatterShotShrapnel
+  parent: XenoSpitProjectile
+  name: acidic shrapnel spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    layers:
+    - state: xeno_acid_weak
+      shader: unshaded
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: false
+  - type: ProjectileMaxRange
+    max: 8
+  - type: Projectile
+    impactEffect: XenoProjectileImpactEffect
+    damage:
+      types:
+        Heat: 20 # TODO RMC14 damage fall-off and higher at close range
+  - type: CMArmorPiercing
+    amount: 10
+  - type: AutoAssignHive
+
+- type: entity
+  parent: [ XenoSpitImpactSounds, XenoBaseProjectile ]
+  id: CCMXenoSpitProjectileSniper
+  name: spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    scale: 0.8,2
+    layers:
+    - state: xeno_acid_weak
+      shader: unshaded
+  - type: Projectile
+    impactEffect: null
+    damage:
+      types:
+        Heat: 50
+  - type: XenoSlowingSpitProjectile
+    slow: 0
+    paralyze: 0.75
+    armorResistsKnockdown: false
+  - type: CMArmorPiercing
+    amount: 25
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: false
+  - type: RMCProjectileAccuracy
+    accuracy: 999
+  - type: ProjectileMaxRange
+    max: 12
+  - type: Fixtures
+    fixtures:
+      fix1:
+        hard: false
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.2
+        mask:
+        - BarricadeImpassable
+        - BarbedBarricade
+        - Impassable
+        - BulletImpassable
+        - XenoProjectileImpassable
+  - type: TimedDespawn
+    lifetime: 3
+
+- type: entity
+  id: CCMXenoSpitProjectileSniperPain
+  parent: [ XenoSpitImpactSounds, XenoBaseProjectile ]
+  name: neurotoxic spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    layers:
+    - state: neurotoxin
+      shader: unshaded
+  - type: DrainOnHit
+    drainAmount: 20
+  - type: XenoSlowingSpitProjectile
+    armorResistsKnockdown: false
+    slow: 9
+    paralyze: 0
+  - type: Projectile
+    impactEffect: null
+    damage:
+      types:
+        Blunt: 10
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: false
+  - type: ProjectileMaxRange
+    max: 9
+  - type: RMCProjectileAccuracy
+    accuracy: 999
+  - type: TimedDespawn
+    lifetime: 3
+
+- type: entity
+  parent: [ XenoSpitImpactSounds, XenoBaseProjectile ]
+  id: CCMXenoSpitProjectileSniperStructural
+  name: spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    color: "#A52A2AFF"
+    layers:
+    - state: xeno_acid_weak
+      shader: unshaded
+  - type: Projectile
+    impactEffect: null
+    damage:
+      types:
+        Blunt: 15
+        Structural: 60
+  - type: CMArmorPiercing
+    amount: 10
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: false
+  - type: RMCProjectileAccuracy
+    accuracy: 999
+  - type: ProjectileMaxRange
+    max: 4.444
+  - type: Fixtures
+    fixtures:
+      fix1:
+        hard: false
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.2
+        mask:
+        - BarricadeImpassable
+        - BarbedBarricade
+        - Impassable
+        - BulletImpassable
+        - XenoProjectileImpassable
+  - type: TimedDespawn
+    lifetime: 3
+
+- type: entity
+  id: CCMXenoSwarmerSpitCloseRange
+  parent: XenoSpitProjectile
+  name: acidic close spit
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Xeno/xeno_projectiles.rsi
+    layers:
+    - state: xeno_acid_weak
+      shader: unshaded
+  - type: XenoProjectile
+    deleteOnFriendlyXeno: false
+  - type: ProjectileMaxRange
+    max: 3
+  - type: Projectile
+    impactEffect: XenoProjectileImpactEffect
+    damage:
+      types:
+        Heat: 15.7 # TODO RMC14 damage fall-off and higher at close range
+  - type: CMArmorPiercing
+    amount: 10
