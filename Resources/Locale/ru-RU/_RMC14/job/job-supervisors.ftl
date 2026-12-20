@@ -1,4 +1,4 @@
-cm-job-supervisors-we-ya = корпоративному офису компании Vitezstvi
+cm-job-supervisors-we-ya = корпоративному офису компании Weston-Yamada
 cm-job-supervisors-aso = офицеру флота
 cm-job-supervisors-co = командующему офицеру
 rmc-job-supervisors-commander = действующему Командиру

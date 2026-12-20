@@ -1,3 +1,3 @@
-ent-RMCRandomHumanoidSPPCommandoLeader = командир коммандос СССП роль призрака
+ent-RMCRandomHumanoidSPPCommandoLeader = командир коммандос СПН роль призрака
     .suffix = Спавнер, Игрок
     .desc = { "" }

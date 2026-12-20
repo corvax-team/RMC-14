@@ -1,8 +1,8 @@
 ent-RMCOverwatchConsoleSPP = { ent-RMCOverwatchConsole }
-    .suffix = СССП
+    .suffix = СПН
     .desc = { ent-RMCOverwatchConsole.desc }
 ent-RMCOverwatchConsoleSPPRotating = { ent-RMCOverwatchConsoleSPP }
-    .suffix = СССП, Вращаемый
+    .suffix = СПН, Вращаемый
     .desc = { ent-RMCOverwatchConsoleSPP.desc }
 ent-RMCOverwatchConsoleAdmin = { ent-RMCOverwatchConsole }
     .suffix = Админ

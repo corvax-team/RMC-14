@@ -1,6 +1,6 @@
 ent-RMCWallSPPReinforced = укреплённые стены
     .desc = Толстая и массивная металлическая стена. Поверхность пустая и внушительная.
-    .suffix = СССП
+    .suffix = СПН
 ent-RMCWallSPPGreyReinforced = { ent-RMCWallSPPReinforced }
     .suffix = Серые
     .desc = { ent-RMCWallSPPReinforced.desc }

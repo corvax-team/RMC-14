@@ -1,5 +1,5 @@
-ent-RMCRandomHumanoidPMCEngineer = техник отряда ЧВК Vitezstvi роль призрака
+ent-RMCRandomHumanoidPMCEngineer = техник отряда ЧВК Weston-Yamada роль призрака
     .suffix = Спаунер, игрок
     .desc = { "" }
-ent-RMCSpawnPointPMCEngineer = Точка спавна техник ЧВК Vitezstvi
+ent-RMCSpawnPointPMCEngineer = Точка спавна техник ЧВК Weston-Yamada
     .desc = { ent-CMSpawnPointJobBase.desc }

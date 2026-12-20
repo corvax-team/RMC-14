@@ -1,2 +1,2 @@
-ent-CMSpawnPointSPPCrashlandRifleman = точка появления спец. выжившего: стрелок после крушения СССП
+ent-CMSpawnPointSPPCrashlandRifleman = точка появления спец. выжившего: стрелок после крушения СПН
     .desc = { ent-CMSpawnPointJobBase.desc }

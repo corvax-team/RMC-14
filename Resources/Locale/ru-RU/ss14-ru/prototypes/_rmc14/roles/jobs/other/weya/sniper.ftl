@@ -1,5 +1,5 @@
-ent-RMCRandomHumanoidPMCSniper = снайпер отряда ЧВК Vitezstvi роль призрака
+ent-RMCRandomHumanoidPMCSniper = снайпер отряда ЧВК Weston-Yamada роль призрака
     .suffix = Спавнер, Игрок
     .desc = { "" }
-ent-RMCSpawnPointPMCSniper = Точка спавна Снайпера ЧВК Vitezstvi
+ent-RMCSpawnPointPMCSniper = Точка спавна Снайпера ЧВК Weston-Yamada
     .desc = { ent-CMSpawnPointJobBase.desc }

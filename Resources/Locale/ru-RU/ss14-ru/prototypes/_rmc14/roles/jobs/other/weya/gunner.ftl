@@ -1,5 +1,5 @@
-ent-RMCRandomHumanoidPMCGunner = смартганнер отряда ЧВК Vitezstvi роль призрака
+ent-RMCRandomHumanoidPMCGunner = смартганнер отряда ЧВК Weston-Yamada роль призрака
     .suffix = Спаунер, игрок
     .desc = { "" }
-ent-RMCSpawnPointPMCGunner = Точка спавна смартагенера отряда ЧВК Vitezstvi
+ent-RMCSpawnPointPMCGunner = Точка спавна смартагенера отряда ЧВК Weston-Yamada
     .desc = { ent-CMSpawnPointJobBase.desc }

@@ -38,6 +38,8 @@ rmc-job-name-xeno-king = Король
 RMCJobXenoKing = Король
 cm-job-name-xeno-warrior = Воин
 CMJobXenoWarrior = Воин
+rmc-job-name-xeno-despoiler = Разоритель
+RMCJobXenoDespoiler = Разоритель
 ccm-job-name-xeno-swarmer = Роевик
 CCMXenoSwarmer = Роевик
 # TODO RMC14

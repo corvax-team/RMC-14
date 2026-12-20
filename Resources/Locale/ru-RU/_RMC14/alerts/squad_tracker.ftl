@@ -31,14 +31,14 @@ rmc-human-alert-mp-tracker-desc = Указывает на Начальника �
 
 rmc-human-alert-lz-tracker-desc = Указывает в сторону основной зоны посадки.
 
-rmc-human-alert-corp-tracker-name = Целеуказатель Vitezstvi
+rmc-human-alert-corp-tracker-name = Целеуказатель Weston-Yamada
 rmc-human-alert-corp-tracker-desc = Указывает на Корпоративного Связаного.
 
 rmc-human-alert-teamleader-tracker-desc = Указывает на командира огневой группы.
 
 rmc-human-alert-para-tracker-desc = Указывает на лидера группы парадесанта.
 
-rmc-human-alert-corp-force-tracker-name = Целеуказатель Vitezstvi
+rmc-human-alert-corp-force-tracker-name = Целеуказатель Weston-Yamada
 rmc-human-alert-corp-force-tracker-desc = Указывает на лидера отряда.
 
 rmc-human-alert-rcm-lead-tracker-name = Целеуказатель Империи

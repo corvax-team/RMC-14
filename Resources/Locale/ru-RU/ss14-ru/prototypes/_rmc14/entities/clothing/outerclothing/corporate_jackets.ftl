@@ -42,5 +42,5 @@ ent-RMCFancySuitJacketLightBrown = светло-коричневый пиджа�
     .desc = { ent-RMCFancySuitJacketBlack.desc }
 ent-RMCJacketCorporateManager = куртка менеджера
     .desc = Куртка, которая принадлежит кому-то очень важному. Она изготовлена из теплоизоляционного материала и обеспечивает незначительную защиту от любых повреждений.
-ent-RMCJacketWindbreakerWEYA = ветровка Vitezstvi
-    .desc = Корпоративная ветровка, которую обычно одевают члены Административной Части Vitezstvi.
+ent-RMCJacketWindbreakerWEYA = ветровка Weston-Yamada
+    .desc = Корпоративная ветровка, которую обычно одевают члены Административной Части Weston-Yamada.

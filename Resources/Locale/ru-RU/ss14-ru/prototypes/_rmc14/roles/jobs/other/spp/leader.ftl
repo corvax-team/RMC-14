@@ -1,6 +1,6 @@
-ent-RMCRandomHumanoidSPPLeaderHostile = лидер отряда СССП роль призрака
+ent-RMCRandomHumanoidSPPLeaderHostile = лидер отряда СПН роль призрака
     .suffix = Спавнер, Игрок, Враждебный
     .desc = { "" }
-ent-RMCRandomHumanoidSPPLeaderFriendly = лидер отряда СССП роль призрака
+ent-RMCRandomHumanoidSPPLeaderFriendly = лидер отряда СПН роль призрака
     .suffix = Спавнер, Игрок, Дружелюбный
     .desc = { "" }

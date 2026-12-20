@@ -1,3 +1,3 @@
-ent-RMCSpawnPointSPPCorpsmanPVE = точка спавна Санитара СССП
+ent-RMCSpawnPointSPPCorpsmanPVE = точка спавна Санитара СПН
     .suffix = PVE
     .desc = { ent-CMSpawnPointJobBase.desc }

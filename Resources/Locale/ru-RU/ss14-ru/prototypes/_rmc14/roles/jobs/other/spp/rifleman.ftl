@@ -1,6 +1,6 @@
-ent-RMCRandomHumanoidSPPRiflemanHostile = стрелок СССП роль призрака
+ent-RMCRandomHumanoidSPPRiflemanHostile = стрелок СПН роль призрака
     .suffix = Спавнер, Игрок, Враждебный
     .desc = { "" }
-ent-RMCRandomHumanoidSPPRiflemanFriendly = стрелок СССП роль призрака
+ent-RMCRandomHumanoidSPPRiflemanFriendly = стрелок СПН роль призрака
     .suffix = Спавнер, Игрок, Дружелюбный
     .desc = { "" }

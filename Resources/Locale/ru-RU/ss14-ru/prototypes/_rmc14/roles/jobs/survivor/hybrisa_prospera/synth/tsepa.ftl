@@ -1,2 +1,2 @@
-ent-RMCSurvivorPresetHybrisaSynthTSEPA = пресет синтетика ПСОПЗ Гибриса
+ent-RMCSurvivorPresetHybrisaSynthTSEPA = пресет синтетика ДПИТС Гибриса
     .desc = { "" }

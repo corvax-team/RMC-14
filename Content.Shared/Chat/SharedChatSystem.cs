@@ -23,14 +23,14 @@ public abstract partial class SharedChatSystem : EntitySystem
     public const char LocalPrefix = '>';
     public const char ConsolePrefix = '/';
     public const char DeadPrefix = '\\';
-    public const char LOOCPrefix = '(';
+    public const char LOOCPrefix = '_'; // CCM-Localization
     public const char OOCPrefix = '[';
-    public const char EmotesPrefix = '@';
+    public const char EmotesPrefix = '%'; // CCM-Localization
     public const char EmotesAltPrefix = '*';
     public const char AdminPrefix = ']';
     public const char WhisperPrefix = ',';
     public const char MentorPrefix = '}';
-    public const char DefaultChannelKey = 'h';
+    public const char DefaultChannelKey = 'р'; // CCM-Localization
 
     public static readonly ProtoId<RadioChannelPrototype> CommonChannel = "MarineCommon";
     public static readonly ProtoId<RadioChannelPrototype> HivemindChannel = "Hivemind";

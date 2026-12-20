@@ -15,8 +15,8 @@ rmc-ghost-role-information-responder-rules =
 rmc-job-name-unmc-responder = Офицер-Связист ККМП
 rmc-job-description-unmc-responder = "Вы действуете от имени Оперативного Штаба ККМП и отвечаете на факсы, отправленные верховному командованию."
 #We-Ya fax responder
-rmc-job-name-weya-responder = Связист Vitezstvi
-rmc-job-description-weya-responder = "Вы действуете от имени Оперативной Базы Vitezstvi и отвечаете на факсы, предназначенные высшему командованию ЧВК."
+rmc-job-name-weya-responder = Связист Weston-Yamada
+rmc-job-description-weya-responder = "Вы действуете от имени Оперативной Базы Weston-Yamada и отвечаете на факсы, предназначенные высшему командованию ЧВК."
 #Provost fax responder
 rmc-job-name-provost-responder = Офицер-Связист Военного Приставолитета
 rmc-job-description-provost-responder = "Вы действуете от имени Секториального Приставолитета и отвечаете на факсы, предназначенные Секториальному Офису Военного Приставолитета."
@@ -28,8 +28,8 @@ rmc-job-name-clf-responder = Радиоинформатор КФО
 rmc-job-description-clf-responder = "Вы член подпольной региональной ячейки КФО. Информируйте и получайте информацию от местных ячеек."
 rmc-job-prefix-clf-responder = ИНФО
 #SPP fax responder
-rmc-job-name-spp-responder = Радист СССП
-rmc-job-description-spp-responder = "Вы дествуете от имени Секториального Командования СССП и отвечаете на факсы, предназначенные для высшего ешелона СССП."
+rmc-job-name-spp-responder = Радист СПН
+rmc-job-description-spp-responder = "Вы дествуете от имени Секториального Командования СПН и отвечаете на факсы, предназначенные для высшего ешелона СПН."
 #TSE fax responder
 rmc-job-name-tse-responder = Офицер Коммуникаций Империи Миртана
 rmc-job-description-tse-responder = "Вы действуете от имени Империи Миртана и отвечаете на факсы, отправленные вонному Атташе империи."

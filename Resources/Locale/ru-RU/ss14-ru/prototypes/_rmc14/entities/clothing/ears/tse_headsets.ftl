@@ -1,10 +1,10 @@
 ent-RMCEncryptionKeyTSE = ключ шифрования радио Империи
     .desc = { ent-CMEncryptionKey.desc }
-ent-RMCEncryptionKeyTSEPA = ключ шифрования радио ПСОПЗ
+ent-RMCEncryptionKeyTSEPA = ключ шифрования радио ДПИТС
     .desc = { ent-RMCEncryptionKeyTSE.desc }
 ent-RMCHeadsetTSEAbstract = { ent-RMCHeadsetIcons }
     .desc = { ent-RMCHeadsetIcons.desc }
 ent-RMCHeadsetTSE = радиогарнитура Империи
     .desc = { ent-RMCHeadsetTSEAbstract.desc }
-ent-RMCHeadsetTSEPA = радиогарнитура ПСОПЗ
+ent-RMCHeadsetTSEPA = радиогарнитура ДПИТС
     .desc = { ent-RMCHeadsetTSEAbstract.desc }

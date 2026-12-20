@@ -323,7 +323,7 @@ public sealed partial class RMCCVars : CVars
         CVarDef.Create("rmc.power_load_multiplier", 0.01f, CVar.REPLICATED | CVar.SERVER);
 
     public static readonly CVarDef<int> RMCMarinesPerSurvivor =
-        CVarDef.Create("rmc.marines_per_survivor", 16, CVar.REPLICATED | CVar.SERVER);
+        CVarDef.Create("rmc.marines_per_survivor", 8, CVar.REPLICATED | CVar.SERVER); // CCM
 
     public static readonly CVarDef<int> RMCSurvivorsMinimum =
         CVarDef.Create("rmc.survivors_minimum", 2, CVar.REPLICATED | CVar.SERVER);
@@ -417,7 +417,7 @@ public sealed partial class RMCCVars : CVars
         CVarDef.Create("rmc.playtime_xeno_postfix_two_time_hours", 300, CVar.REPLICATED | CVar.SERVER);
 
     public static readonly CVarDef<int> RMCDisconnectedXenoGhostRoleTimeSeconds =
-        CVarDef.Create("rmc.disconnected_xeno_ghost_role_time_seconds", 300, CVar.REPLICATED | CVar.SERVER);
+        CVarDef.Create("rmc.disconnected_xeno_ghost_role_time_seconds", 150, CVar.REPLICATED | CVar.SERVER); // CCM
 
     public static readonly CVarDef<float> RMCMarineScalingNormal =
         CVarDef.Create("rmc.marine_scaling_normal", 50f, CVar.REPLICATED | CVar.SERVER);
@@ -614,7 +614,7 @@ public sealed partial class RMCCVars : CVars
     CVarDef.Create("rmc.hijack_minimum_burrowed", 5, CVar.REPLICATED | CVar.SERVER);
 
     public static readonly CVarDef<int> RMCDistressXenosMinimum =
-        CVarDef.Create("rmc.distress_xenos_minimum", 4, CVar.REPLICATED | CVar.SERVER);
+        CVarDef.Create("rmc.distress_xenos_minimum", 1, CVar.REPLICATED | CVar.SERVER); // CCM
 
     public static readonly CVarDef<float> RMCERTConsoleAutoResolveDelaySeconds =
         CVarDef.Create("rmc.ert_console_auto_resolve_delay_seconds", 60f, CVar.SERVER | CVar.SERVERONLY);

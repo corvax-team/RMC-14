@@ -1,9 +1,9 @@
 ent-RMCMapInsertSorokyneBase = { ent-RMCMapInsertBase }
     .suffix = Вставка Сорокина
     .desc = { ent-RMCMapInsertBase.desc }
-ent-RMCMapInsertSorokyneSPPSOF = Дропшип ССО СССП
+ent-RMCMapInsertSorokyneSPPSOF = Дропшип ССО СПН
     .desc = { ent-RMCMapInsertSorokyneBase.desc }
-ent-RMCMapInsertSorokyneSPPSOFAlt = Судно снабжения ССО СССП
+ent-RMCMapInsertSorokyneSPPSOFAlt = Судно снабжения ССО СПН
     .desc = { ent-RMCMapInsertSorokyneBase.desc }
 ent-RMCMapInsertSorokyneMedbay = Лагерь КФО
     .desc = { ent-RMCMapInsertSorokyneBase.desc }

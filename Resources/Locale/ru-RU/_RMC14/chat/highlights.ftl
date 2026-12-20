@@ -35,7 +35,7 @@ highlights-combat-technician = Боевой техник, "БТ", "БоеТех"
 highlights-hospital-corpsman = Полевой санитар, "ПС", Санитар, "Медик", Ранен, Заражён, Hugged, "СЛ", Командование
 highlights-rifleman = Стрелок, "Стр", "СЛ", Командование
 # Other
-highlights-corporate-liaison = Корпоративный связной, "КС", Связной, Витезстви, Vitezstvi, "Ви", Vi
+highlights-corporate-liaison = Корпоративный связной, "КС", Связной, Витезстви, Weston-Yamada, "Ви", Vi
 highlights-correspondent = Корреспондент, "CC", Новости
 highlights-mess-technician = Техник камбуза, "ТК", Тех Обс, "Обслуживание", Кухня, Еда, Голоден
 # Xenonids

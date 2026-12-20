@@ -628,7 +628,7 @@
     itemIconStyle: NoItem
     icon:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: lurker_inject_neuro
+      state: para_slash
     useDelay: 12
   - type: InstantAction
     event: !type:XenoParalyzingSlashActionEvent
@@ -1783,7 +1783,7 @@
     itemIconStyle: NoItem
     icon:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: headbite
+      state: draining_bite
     useDelay: 12
   - type: TargetAction
     range: 1.5
@@ -1819,7 +1819,7 @@
     itemIconStyle: NoItem
     icon:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: prae_acid_ball
+      state: acid_glob
   - type: TargetAction
   - type: EntityTargetAction
   - type: WorldTargetAction
@@ -1840,7 +1840,7 @@
     itemIconStyle: NoItem
     icon:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: acid_shotgun
+      state: breath
   - type: TargetAction
   - type: EntityTargetAction
   - type: WorldTargetAction

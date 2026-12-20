@@ -1,2 +1,2 @@
-ent-RMCSkillPresetPMCCommando = Коммандос Vitezstvi
+ent-RMCSkillPresetPMCCommando = Коммандос Weston-Yamada
     .desc = { "" }

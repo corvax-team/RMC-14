@@ -1,2 +1,0 @@
-au14-emote-name-warcry = Боевой клич
-au14-chat-emote-msg-warcry = издаёт воодушевляющий боевой клич!

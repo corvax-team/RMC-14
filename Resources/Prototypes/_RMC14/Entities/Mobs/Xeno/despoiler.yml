@@ -8,7 +8,7 @@
   - RMCXenoMobCollision
   id: RMCXenoDespoiler
   name: Despoiler
-  description: An emaciated acidic terror, barely alive and constantly leaking acid.
+  description: Измождённое, источающее кислоту чудовище — едва живое, оно непрерывно сочится кислотой.
   components:
   - type: Sprite
     sprite: _CCM14/Mobs/Xenonids/Despoiler/despoiler.rsi

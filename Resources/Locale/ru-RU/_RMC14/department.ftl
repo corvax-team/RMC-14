@@ -9,7 +9,7 @@ department-CMRequisitions = Снабжение
 cm-department-Requisitions-description = Выдавайте припасы морским пехотинцам.
 # marines
 department-CMSquad = Морская пехота
-cm-department-Marine-description = Они представляют собой основную ударную силу ОПЗ, и высаживаются на планеты для борьбы со всевозможными опасностями по всему сектору Янгель.
+cm-department-Marine-description = Они представляют собой основную ударную силу ООН, и высаживаются на планеты для борьбы со всевозможными опасностями по всему сектору Янгель.
 # engineering
 department-CMEngineering = Инженерия
 cm-department-Engineering-description = Ваша работа заключается в поддержании силовой установки корабля в рабочем состоянии.

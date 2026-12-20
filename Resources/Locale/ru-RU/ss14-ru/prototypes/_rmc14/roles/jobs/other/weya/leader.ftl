@@ -1,5 +1,5 @@
-ent-RMCRandomHumanoidPMCLeader = оператор ЧВК VItezstvi (Лидер) роль призрака
+ent-RMCRandomHumanoidPMCLeader = оператор ЧВК Weston-Yamada (Лидер) роль призрака
     .suffix = Роль
     .desc = { "" }
-ent-RMCSpawnPointPMCLeader = Точка спавна лидера отряда ЧВК Vitezstvi
+ent-RMCSpawnPointPMCLeader = Точка спавна лидера отряда ЧВК Weston-Yamada
     .desc = { ent-CMSpawnPointJobBase.desc }

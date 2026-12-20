@@ -1,2 +1,2 @@
-ent-CMSpawnPointSPPSOFSpec = спавнер специалиста ССО СССП (специальный выживший)
+ent-CMSpawnPointSPPSOFSpec = спавнер специалиста ССО СПН (специальный выживший)
     .desc = { ent-CMSpawnPointJobBase.desc }

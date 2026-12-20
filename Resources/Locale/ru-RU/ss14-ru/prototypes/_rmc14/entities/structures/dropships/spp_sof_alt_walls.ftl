@@ -1,4 +1,4 @@
-ent-RMCBaseSPPSOFDropshipWallAlt = стена СССП-ДС-3 «Волк»
+ent-RMCBaseSPPSOFDropshipWallAlt = стена СПН-ДС-3 «Волк»
     .desc = { ent-CMBaseWallInvincible.desc }
 ent-RMCSPPSOFDropshipWallAlt1 = { ent-RMCBaseSPPSOFDropshipWallAlt }
     .desc = { ent-RMCBaseSPPSOFDropshipWallAlt.desc }
