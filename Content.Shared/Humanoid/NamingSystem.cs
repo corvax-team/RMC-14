@@ -33,14 +33,14 @@ namespace Content.Shared.Humanoid
                         ("first", GetFirstName(speciesProto, gender)));
                 case SpeciesNaming.TheFirstofLast:
                     return Loc.GetString("namepreset-thefirstoflast",
-                        ("first", GetFirstName(speciesProto, gender)), ("last", GetLastName(speciesProto, gender))); // Corvax-LastnameGender
+                        ("first", GetFirstName(speciesProto, gender)), ("last", GetLastName(speciesProto, gender))); // CCMLastnameGender
                 case SpeciesNaming.FirstDashFirst:
                     return Loc.GetString("namepreset-firstdashfirst",
                         ("first1", GetFirstName(speciesProto, gender)), ("first2", GetFirstName(speciesProto, gender)));
                 case SpeciesNaming.FirstLast:
                 default:
                     return Loc.GetString("namepreset-firstlast",
-                        ("first", GetFirstName(speciesProto, gender)), ("last", GetLastName(speciesProto, gender))); // Corvax-LastnameGender
+                        ("first", GetFirstName(speciesProto, gender)), ("last", GetLastName(speciesProto, gender))); // CCMLastnameGender
             }
         }
 
@@ -60,7 +60,7 @@ namespace Content.Shared.Humanoid
             }
         }
 
-        // Corvax-LastnameGender-Start: Added custom gender split logic
+        // CCMLastnameGender-Start
         public string GetLastName(SpeciesPrototype speciesProto, Gender? gender = null)
         {
             switch (gender)
@@ -76,6 +76,6 @@ namespace Content.Shared.Humanoid
                         return _random.Pick(ProtoMan.Index<LocalizedDatasetPrototype>(speciesProto.FemaleLastNames));
             }
         }
-        // CCMLastnameGender-End
+        // CCNLastnameGender-End
     }
 }

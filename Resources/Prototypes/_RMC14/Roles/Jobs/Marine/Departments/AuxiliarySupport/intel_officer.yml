@@ -1,4 +1,4 @@
-﻿- type: job
+- type: job
   parent: CMJobBase
   id: CMIntelOfficer
   name: cm-job-name-intel
@@ -7,7 +7,7 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: CMSquad
-    time: 36000 # 10 hours
+    time: 10800 # 3 hours CCM
   - !type:RoleTimeRequirement
     role: CMJobCombatTech
     time: 3600 # 1 hour

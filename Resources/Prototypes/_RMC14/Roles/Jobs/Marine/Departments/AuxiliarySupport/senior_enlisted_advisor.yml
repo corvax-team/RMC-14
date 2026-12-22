@@ -8,22 +8,22 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: CMSquad
-    time: 54000 # 15 hours
+    time: 10800 # 3 hours. CCM14 role timers. RMC: 54000 # 15 hours
   - !type:TotalJobsTimeRequirement
     group: CMJobsEngineering
-    time: 36000 # 10 hours
+    time: 10800 # 3 hours. CCM14 role timers. RMC: 36000 # 10 hours
   - !type:DepartmentTimeRequirement
     department: CMMilitaryPolice
-    time: 54000 # 15 hours
+    time: 10800 # 3 hours. CCM14 role timers. RMC: 54000 # 15 hours
   - !type:TotalJobsTimeRequirement
     group: CMJobsMedical
-    time: 54000 # 15 hours
+    time: 10800 # 3 hours. CCM14 role timers. RMC: 54000 # 15 hours
   - !type:DepartmentTimeRequirement
     department: CMCommand
-    time: 54000 # 15 hours
+    time: 10800 # 3 hours. CCM14 role timers. RMC: 54000 # 15 hours
   - !type:DepartmentTimeRequirement
     department: CMRequisitions
-    time: 36000 # 10 hours
+    time: 10800 # 3 hours. CCM14 role timers. RMC: 36000 # 10 hours
   ranks:
     RMCRankSergeantMajor:
     - !type:RoleTimeRequirement
@@ -49,7 +49,7 @@
     path: /Audio/_RMC14/Announcements/ARES/attention_jingle.ogg
   marineAuthorityLevel: 5
   supervisors: rmc-job-supervisors-commander
-  whitelisted: true
+  whitelisted: false # CCM
   accessGroups:
   - MarineMain
   roleWeight: 0.25

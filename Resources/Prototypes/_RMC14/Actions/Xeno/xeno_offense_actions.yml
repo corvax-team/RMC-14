@@ -168,7 +168,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: tail_attack_acid
+      state: tail_attack
 
 - type: entity
   id: ActionXenoTailStabLance
@@ -402,7 +402,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: xeno_spit_neuro
+      state: neurotoxin_spit
 
 - type: entity
   id: ActionXenoScatteredSpit
@@ -468,7 +468,7 @@
   - type: Action
     icon:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: shift_spit_xeno_acid
+      state: shift_spit_xeno_acid_normal
   - type: ActionSharedCooldown
     id: ActionXenoQueenSpitAcid
     ids:
@@ -1046,7 +1046,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: tremor
+      state: stomp
 
 - type: entity
   parent: ActionXenoBase
@@ -1436,7 +1436,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: dislocate
+      state: punch
 
 - type: entity
   parent: ActionXenoBase

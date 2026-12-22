@@ -1,12 +1,11 @@
 # Last match in file takes precedence.
 
 # Ping for all PRs
-* @DrSmugleaf
+* @JrInventor05Next
 
-Resources/Maps @RMC-14/mapping-maintainer
-Resources/Maps/_RMC14/PVE @RMC-14/pve-gamemaster @RMC-14/pve-maintainer
-Resources/Prototypes/_RMC14/Entities/Areas/PVE @RMC-14/pve-gamemaster @RMC-14/pve-maintainer
+/Resources/Locale/** @ZARSv
 
-/Resources/Lobby/ @RMC-14/sprite-maintainer @QuietlyWhisper
-/Resources/Audio/ @QuietlyWhisper
-/Resources/Textures/ @RMC-14/sprite-maintainer @QuietlyWhisper
+/Resources/Textures/** @wolfeeee19
+
+/Resources/Prototypes/Maps/** @KirDefuse
+/Resources/Maps/** @KirDefuse

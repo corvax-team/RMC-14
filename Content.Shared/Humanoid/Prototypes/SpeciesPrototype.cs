@@ -88,13 +88,13 @@ public sealed partial class SpeciesPrototype : IPrototype
     [DataField]
     public ProtoId<LocalizedDatasetPrototype> FemaleFirstNames { get; private set; } = "NamesFirstFemale";
 
-    // CCM-Localization-Start: Split lastname field by gender
+    // CCMLastnameGender-Start
     [DataField]
-    // public string LastNames { get; private set; } = "names_last";
-    public string MaleLastNames { get; private set; } = "names_last_male";
+    public ProtoId<LocalizedDatasetPrototype> MaleLastNames { get; private set; } = "NamesHumanLastMale";
+
     [DataField]
-    public string FemaleLastNames { get; private set; } = "names_last_female";
-    // CCM-Localization-End
+    public ProtoId<LocalizedDatasetPrototype> FemaleLastNames { get; private set; } = "NamesHumanLastFemale";
+    // CCMLastnameGender-End
 
     [DataField]
     public SpeciesNaming Naming { get; private set; } = SpeciesNaming.FirstLast;

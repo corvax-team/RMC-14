@@ -378,7 +378,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: throw_parasite
+      state: throw_hugger
 
 - type: entity
   id: ActionXenoParasiteReserve
@@ -402,7 +402,7 @@
   categories: [ HideSpawnMenu ]
   components:
     - type: Sprite
-      state: reserve_parasite
+      state: xeno_banish
 
 - type: entity
   parent: ActionXenoBase
@@ -541,7 +541,7 @@
     itemIconStyle: NoItem
     icon:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: store_acid_base
+      state: store_acid_0
     useDelay: 5
   - type: InstantAction
     event: !type:XenoDissolverStoreAcidActionEvent

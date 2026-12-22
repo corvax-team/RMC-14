@@ -98,6 +98,10 @@
     value: 0.2
   - type: RMCSurgeryXenoHeart
     item: RMCOrganXenoHeartT2
+  - type: XenoEvolution
+    max: 500
+    evolvesTo:
+    - CCMXenoSwarmer
 
 - type: entity
   parent: CMXenoHivelordBase

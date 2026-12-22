@@ -14,10 +14,10 @@
     time: 3600 # 1 hour
   - !type:RoleTimeRequirement
     role: CMJobFireteamLeader
-    time: 18000 # 5 hours
+    time: 3600 # 1 hour CCM
   - !type:DepartmentTimeRequirement
     department: CMSquad
-    time: 36000 # 10 hours
+    time: 32400 # 9 hours. CCM14 role timers. RMC: 36000 # 10 hours
   ranks:
     RMCRankGunnerySergeant:
     - !type:RoleTimeRequirement

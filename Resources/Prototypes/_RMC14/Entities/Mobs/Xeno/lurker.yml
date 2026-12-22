@@ -59,6 +59,7 @@
   - type: XenoEvolution
     max: 500
     evolvesTo:
+    - CCMXenoRouny
     - CMXenoRavager
   - type: XenoMeleeSlow
     requiresKnockDown: true

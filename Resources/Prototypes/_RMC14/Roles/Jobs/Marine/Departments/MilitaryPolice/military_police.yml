@@ -8,7 +8,7 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: CMSquad
-    time: 72000 # 20 hours
+    time: 36000 # 10 hours. CCM14 role timers.
   ranks:
     RMCRankStaffSergeant:
     - !type:RoleTimeRequirement

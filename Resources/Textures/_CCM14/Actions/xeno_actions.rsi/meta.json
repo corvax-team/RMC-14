@@ -8,6 +8,9 @@
     },
     "states": [
         {
+            "name": ""
+        },
+        {
             "name": "template"
         },
         {
@@ -545,7 +548,7 @@
             "name": "acid_glob"
         },
         {
-            "name": "store_acid_base"
+            "name": "store_acid_0"
         },
         {
             "name": "charge_1"
@@ -561,6 +564,21 @@
         },
         {
             "name": "charge_5"
+        },
+        {
+            "name": "store_acid_5"
+        },
+        {
+            "name": "store_acid_1"
+        },
+        {
+            "name": "store_acid_2"
+        },
+        {
+            "name": "store_acid_3"
+        },
+        {
+            "name": "store_acid_4"
         }
     ]
 }

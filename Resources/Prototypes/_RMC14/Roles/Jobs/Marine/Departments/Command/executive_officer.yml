@@ -1,4 +1,4 @@
-﻿- type: job
+- type: job
   parent: CMJobBase
   id: CMExecutiveOfficer
   name: cm-job-name-executive-officer
@@ -7,13 +7,13 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: CMCommand
-    time: 54000 # 15 hours
+    time: 10800 # 3 hours
   - !type:RoleTimeRequirement
     role: CMJobSquadLeader
-    time: 36000 # 10 hours
+    time: 10800 # 3 hours
   - !type:DepartmentTimeRequirement
     department: CMMilitaryPolice
-    time: 18000 # 5 hours
+    time: 10800 # 3 hours
   ranks:
     RMCRankCaptain: []
   weight: 5
