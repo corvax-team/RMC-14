@@ -1746,6 +1746,51 @@
         tags:
         - RMCMagazineRifleKP71Rubber
 
+# Type 71 Rubber
+- type: entity
+  parent: RMCBoxMagazineRifleBase
+  id: RMCBoxMagazineRifleType71RubberEmpty
+  name: magazine box (rubber Type 71 x 10)
+  components:
+  - type: Sprite
+    layers:
+    - state: rifle_box
+      color: "#962e23"
+    - state: rifle_ammo_full_mags_base
+      map: [ "enum.CMItemSlotsLayers.Fill" ]
+    - state: rifle_ammo_full_mags_color
+      map: [ "enum.CMItemSlotsLayers2.Fill" ]
+      color: "#ffc000"
+    - state: rifle_box_71
+      color: "#ffcb26"
+    - state: rifle_box_marking
+      color: "#0A00C8"
+    - state: rifle_lid
+      map: [ "lid" ]
+      color: "#962e23"
+    - state: rifle_lid_marking
+      map: [ "lid_marking" ]
+      color: "#0A00C8"
+  - type: CMItemSlots
+    count: 10
+    slot:
+      whitelist:
+        tags:
+        - RMCMagazineRifleType71Rubber
+
+- type: entity
+  parent: RMCBoxMagazineRifleType71RubberEmpty
+  id: RMCBoxMagazineRifleType71Rubber
+  suffix: Full
+  components:
+  - type: CMItemSlots
+    startingItem: RMCMagazineRifleType71Rubber
+    count: 10
+    slot:
+      whitelist:
+        tags:
+        - RMCMagazineRifleType71Rubber
+
 # Type 88
 - type: entity
   parent: RMCBoxMagazineRifleBase

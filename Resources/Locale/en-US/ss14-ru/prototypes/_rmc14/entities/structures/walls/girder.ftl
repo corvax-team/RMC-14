@@ -1,0 +1,9 @@
+ent-CMGirder = girder
+    .desc = { ent-BaseStructure.desc }
+ent-CMGirderReinforced = reinforced girder
+    .desc = { ent-CMGirder.desc }
+ent-RMCGirderDisplaced = displaced
+    .suffix = Girder
+    .desc = { ent-CMGirder.desc }
+ent-RMCGirderDamaged = damaged girder
+    .desc = A twisted girder that no longer blocks passage.

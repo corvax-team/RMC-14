@@ -23,7 +23,7 @@
         - CMOintment
         - Brutepack
         - CMBloodPack
-        # - TODO RMC14 splint
+        - CMUMedicalSplint # CCM\CMU Splint Tag
         - CMAutoInjector
         - RMCSyringeCase
         - CMSurgicalCase
@@ -57,7 +57,7 @@
       - CMOintment
       - Brutepack
       - CMBloodPack
-      #      - TODO RMC14 splint
+      - CMUMedicalSplint # CCM\CMU Splint Tag
       - CMAutoInjector
       - RMCSyringeCase
       - CMSurgicalCase
@@ -88,9 +88,11 @@
     contents:
     - id: CMTraumaKit10
     - id: CMBurnKit10
-    # splint
+    - id: CMUSplintItem # CCM-CMU ADD
     - id: CMBicaridineAutoInjector
     - id: CMKelotaneAutoInjector
+    - id: CCMTramadolAutoInjector # CCM-CMU ADD
+    - id: CMTricordrazineAutoInjector # CCM-CMU ADD
 
 - type: entity
   parent: RMCPouchMedkit
@@ -102,10 +104,11 @@
     - id: CMTricordrazineAutoInjector
     - id: CMTraumaKit10
     - id: CMTraumaKit10
-    - id: CMTraumaKit10
+ #   - id: CMTraumaKit10 CCM Change | For adding 1 Tramadol inj
     - id: CMBurnKit10
     - id: CMBurnKit10
-#    - id: CMSplints5 # TODO RMC14
+    - id: CMUSplintItem # CCM-CMU ADD
+    - id: CCMTramadolAutoInjector # CCM-CMU ADD
 
 - type: entity
   parent: RMCPouchMedkit
@@ -118,6 +121,8 @@
     - id: CMSynthGraft
     - id: CMHealthAnalyzer
     - id: CMHyposprayFilledTricord
+    - id: CCMOxycodoneAutoInjector #CMU-CCM ADD
+      amount: 3
 
 - type: entity
   parent: RMCPouchMedkit
@@ -139,8 +144,9 @@
     - id: CMRollerBedSpawnFolded
     - id: CMSurgicalCaseFilled
     - id: CMBloodPackFull
-    - id: CMBloodPackFull
-    # TODO RMC14: splint nano
+ #   - id: CMBloodPackFull CCM Change | For adding 1 Tramadol inj
+    - id: CMUSplintItem # CCM-CMU ADD
+    - id: CCMOxycodoneAutoInjector #CMU-CCM ADD
 
 - type: entity
   parent: RMCPouchMedkitPMC
@@ -152,10 +158,11 @@
     - id: CMTricordrazineAutoInjector
     - id: CMTraumaKit10
     - id: CMTraumaKit10
-    - id: CMTraumaKit10
+ #   - id: CMTraumaKit10 CCM Change | For adding 1 Tramadol inj
     - id: CMOintment10
     - id: CMOintment10
-    # TODO RMC14: splints
+    - id: CMUSplintItem # CCM-CMU ADD
+    - id: CCMTramadolAutoInjector # CCM-CMU ADD
 
 - type: entity
   parent: RMCPouchMedkit
@@ -164,10 +171,10 @@
   components:
   - type: StorageFill
     contents:
-    #    - id: CMSplints5 # TODO RMC14
+    - id: CMUSplintItem # CCM-CMU ADD
     - id: CMTraumaKit10
     - id: CMBurnKit10
-    #    - id: CMOxycodoneAutoInjector # TODO RMC14
+    - id: CCMTramadolAutoInjector #CMU-CCM ADD
     - id: CMBicaridineAutoInjector
     - id: CMKelotaneAutoInjector
     - id: CMHealthAnalyzer
@@ -180,9 +187,10 @@
   - type: StorageFill
     contents:
     - id: CMBloodPackFull
-    - id: CMBloodPackFull
+ #   - id: CMBloodPackFull CCM Change | For adding 1 Tramadol inj
     - id: CMTraumaKit10
     - id: CMTraumaKit10
     - id: CMBurnKit10
     - id: CMBurnKit10
-    #- id: RMCSplints5 # TODO RMC14
+    - id: CMUSplintItem # CCM-CMU ADD
+    - id: CCMOxycodoneAutoInjector #CMU-CCM ADD

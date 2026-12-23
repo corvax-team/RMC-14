@@ -65,6 +65,9 @@ public sealed partial class DropshipNavigationComputerComponent : Component
     public EntProtoId<IFFFactionComponent> Faction = "FactionMarine";
 
     [DataField, AutoNetworkedField]
+    public EntProtoId<IFFFactionComponent> Faction = "FactionMarine";
+
+    [DataField, AutoNetworkedField]
     public bool RemoteControl = false;
 
     /// <summary>

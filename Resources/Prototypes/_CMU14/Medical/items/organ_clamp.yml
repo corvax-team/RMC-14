@@ -1,0 +1,14 @@
+- type: entity
+  parent: BaseItem
+  id: CMUOrganClampItem
+  name: organ vessel clamp
+  description: A surgical clamp for sealing organ vessels mid-surgery.
+  components:
+  - type: Item
+    size: Small
+  - type: CMUOrganClamp
+  - type: CMSurgeryTool
+    skill: 2
+  - type: Sprite
+    sprite: _RMC14/Objects/Medical/Surgery/wound_clamp.rsi # Forge-Change : resprite
+    state: wound_clamp # Forge-Change : resprite

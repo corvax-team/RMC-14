@@ -6,6 +6,7 @@
     name: role-timer-xeno-roles
     color: "#8b36a6"
     jobs:
+    - CCMXenoSwarmer
     - CMXenoBoiler
     - CMXenoBurrower
     - CMXenoCarrier
@@ -49,8 +50,10 @@
     name: role-timer-xeno-tier-three
     color: "#8b36a6"
     jobs:
+    - CCMXenoSwarmer
     - CMXenoBoiler
     - CMXenoCrusher
     - RMCXenoDespoiler
     - CMXenoPraetorian
     - CMXenoRavager
+    - CCMXenoRouny

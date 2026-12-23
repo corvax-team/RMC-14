@@ -12,6 +12,9 @@ namespace Content.Shared._RMC14.Xenonids.Acid;
 [Access(typeof(SharedXenoAcidSystem), typeof(Content.Shared._RMC14.Weather.RMCWeatherSystem))]
 public sealed partial class TimedCorrodingComponent : Component
 {
+    [DataField]
+    public EntityUid? Source;
+
     [DataField, AutoNetworkedField]
     public EntityUid Acid;
 

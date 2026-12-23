@@ -66,6 +66,10 @@
     - CMXenoSpitter
     evolvesToWithoutPoints:
     - CMXenoQueen
+    - RMCXenoKing # CCM14 ADD
+    strains: #CCM Change
+    - CCMXenoMeleeSentinel #CCM Change
+    - CCMXenoRangerSentinel #CCM Change
   - type: XenoAcid
   - type: XenoSlowingSpit
     plasmaCost: 30

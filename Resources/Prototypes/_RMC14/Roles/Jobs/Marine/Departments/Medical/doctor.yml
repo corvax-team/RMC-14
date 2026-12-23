@@ -1,5 +1,5 @@
-﻿- type: job
-  parent: CMJobBase
+- type: job
+  parent: RMCJobMarineBase
   id: CMDoctor
   name: rmc-job-name-doctor
   description: rmc-job-description-doctor
@@ -10,7 +10,7 @@
     group: CMJobsMedical
     time: 3600 # 1 hour
   ranks:
-    RMCRankSecondLT: []
+    RMCRankNavyPettyOfficer3rdClass: [] #CCM14
   startingGear: CMGearDoctor
   icon: "CMJobIconDoctor"
   joinNotifyCrew: false
@@ -21,6 +21,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetMarine]
+    - type: TacticalMapLayerTracked
+      layers: [Marines]
     - type: Skills
       skills:
         RMCSkillEndurance: 1

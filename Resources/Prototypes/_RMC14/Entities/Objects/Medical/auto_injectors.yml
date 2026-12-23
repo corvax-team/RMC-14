@@ -88,12 +88,12 @@
   - type: Item
     sprite: null
   - type: Hypospray
-    transferAmount: 58 # TODO RMC14 77
+    transferAmount: 77 # TODO RMC14 77 | CCM 14 Remade, Base is 58
     injectSound: /Audio/_RMC14/Medical/air_release.ogg
   - type: SolutionContainerManager
     solutions:
       pen:
-        maxVol: 58 # TODO RMC14 77
+        maxVol: 77 # TODO RMC14 77 | CCM 14 Remade, Base is 58
         reagents:
         - ReagentId: CMBicaridine
           Quantity: 29
@@ -101,6 +101,8 @@
           Quantity: 29
 #        - ReagentId: CMOxycodone # TODO RMC14 oxycodone
 #          Quantity: 19
+        - ReagentId: CMUOxycodone # CMU-CCM Add
+          Quantity: 19 # CMU-CCM Add
   - type: SolutionContainerVisuals
     maxFillLevels: 1
   - type: MedicallyUnskilledDoAfter
@@ -144,9 +146,11 @@
   - type: SolutionContainerManager
     solutions:
       pen:
-        maxVol: 15
+        maxVol: 30
         reagents:
         - ReagentId: CMTricordrazine
+          Quantity: 15
+        - ReagentId: CMUParacetamol # CMU-CCM Add
           Quantity: 15
   - type: SolutionContainerVisuals
     maxFillLevels: 1
@@ -156,6 +160,7 @@
   - type: CMRefillableSolution
     reagents:
       CMTricordrazine: 15
+      CMUParacetamol: 15 # CMU-CCM Add
   - type: IconLabel
     labelTextLocId: rmc-first-aid-container-label-text
 

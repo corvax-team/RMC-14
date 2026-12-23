@@ -1,6 +1,10 @@
+﻿// CM14 rework: non-RMC edit marker.
+using System;
 using System.IO;
 using System.Linq;
 using System.Numerics;
+using Content.Shared._CCM.Barks;
+using Content.Shared._Forge.TTS;
 using Content.Shared.CCVar;
 using Content.Shared.Decals;
 using Content.Shared.Examine;
@@ -17,6 +21,9 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Serialization.Markdown;
+using Robust.Shared.Serialization.Markdown.Mapping;
+using Robust.Shared.Serialization.Markdown.Sequence;
+using Robust.Shared.Serialization.Markdown.Validation;
 using Robust.Shared.Utility;
 using YamlDotNet.RepresentationModel;
 using Content.Shared._RMC14.Humanoid;
@@ -70,17 +77,103 @@ public abstract partial class SharedHumanoidAppearanceSystem : EntitySystem
         var yamlStream = new YamlStream();
         yamlStream.Load(reader);
 
-        var root = yamlStream.Documents[0].RootNode;
-        var export = _serManager.Read<HumanoidProfileExport>(root.ToDataNode(), notNullableOverride: true);
+        if (yamlStream.Documents.Count == 0)
+            throw new InvalidDataException("Profile file is empty.");
 
-        /*
-         * Add custom handling here for forks / version numbers if you care.
-         */
-
-        var profile = export.Profile;
+        var profile = ReadImportedProfile(yamlStream.Documents[0].RootNode.ToDataNode());
         var collection = IoCManager.Instance;
         profile.EnsureValid(session, collection!);
         return profile;
+    }
+
+    private HumanoidCharacterProfile ReadImportedProfile(DataNode root)
+    {
+        if (root is not MappingDataNode mapping)
+            throw new InvalidDataException("Profile file must contain a YAML mapping.");
+
+        /*
+         * Older exports are raw HumanoidCharacterProfile YAML without the wrapper.
+         * Newer or foreign builds may also include unknown fields or values we don't support yet.
+         */
+        if (mapping.ContainsKey("profile"))
+            return ReadCompatibleNode<HumanoidProfileExport>(mapping).Profile;
+
+        return ReadCompatibleNode<HumanoidCharacterProfile>(mapping);
+    }
+
+    private T ReadCompatibleNode<T>(DataNode root)
+    {
+        var sanitized = root.Copy();
+
+        if (!SanitizeForImport<T>(sanitized))
+            throw new InvalidDataException($"Profile import contains unsupported data for {typeof(T).Name}.");
+
+        return _serManager.Read<T>(sanitized, notNullableOverride: true);
+    }
+
+    private bool SanitizeForImport<T>(DataNode root)
+    {
+        const int maxSanitizationPasses = 256;
+
+        for (var i = 0; i < maxSanitizationPasses; i++)
+        {
+            var errors = _serManager.ValidateNode<T>(root).GetErrors().ToArray();
+            if (errors.Length == 0)
+                return true;
+
+            var removedNode = false;
+
+            foreach (var error in errors)
+            {
+                if (!TryRemoveInvalidNode(root, error.Node))
+                    continue;
+
+                removedNode = true;
+                break;
+            }
+
+            if (!removedNode)
+                return false;
+        }
+
+        return false;
+    }
+
+    private bool TryRemoveInvalidNode(DataNode current, DataNode invalidNode)
+    {
+        switch (current)
+        {
+            case MappingDataNode mapping:
+                foreach (var key in mapping.Keys.ToArray())
+                {
+                    var value = mapping[key];
+                    if (ReferenceEquals(mapping.GetKeyNode(key), invalidNode) || ReferenceEquals(value, invalidNode))
+                        return mapping.Remove(key);
+
+                    if (TryRemoveInvalidNode(value, invalidNode))
+                        return true;
+                }
+
+                break;
+
+            case SequenceDataNode sequence:
+                for (var i = 0; i < sequence.Count; i++)
+                {
+                    var value = sequence[i];
+                    if (ReferenceEquals(value, invalidNode))
+                    {
+                        sequence.RemoveAt(i);
+                        return true;
+                    }
+
+                    if (TryRemoveInvalidNode(value, invalidNode))
+                        return true;
+                }
+
+                break;
+        }
+
+        return false;
     }
 
     private void OnInit(EntityUid uid, HumanoidAppearanceComponent humanoid, ComponentInit args)
@@ -455,6 +548,26 @@ public abstract partial class SharedHumanoidAppearanceSystem : EntitySystem
         }
 
         humanoid.Age = profile.Age;
+
+        // CCM barks - start
+        var synthesis = EnsureComp<SpeechSynthesisComponent>(uid);
+        synthesis.VoicePrototypeId = profile.BarkVoice;
+        synthesis.Pitch = profile.BarkPitch;
+        synthesis.PlaybackSpeed = profile.BarkSpeed;
+        synthesis.PitchPreset = profile.BarkPitch switch
+        {
+            <= 0.82f => VoicePitchPreset.Low,
+            >= 1.25f => VoicePitchPreset.High,
+            _ => VoicePitchPreset.Medium
+        };
+        Dirty(uid, synthesis);
+        // CCM barks - end
+
+        // Forge TTS - start
+        var tts = EnsureComp<TTSComponent>(uid);
+        tts.VoicePrototypeId = profile.Voice;
+        Dirty(uid, tts);
+        // Forge TTS - end
 
         Dirty(uid, humanoid);
     }

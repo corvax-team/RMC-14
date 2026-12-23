@@ -1,0 +1,106 @@
+- type: entity
+  parent: CMAutoInjector
+  id: CCMDoxarubixadoneAutoInjector
+  name: Doxarubixadone autoinjector
+  description: An autoinjector loaded with 3 uses of Doxarubixadone, a medicine for treating cellular/genetic damage.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 5
+        reagents:
+        - ReagentId: CCMDoxarubixadone
+          Quantity: 5
+  - type: CMRefillableSolution
+    reagents:
+      CCMDoxarubixadone: 5
+  - type: IconLabel
+    labelTextLocId: ccm-doxarubixadone-container-label-text
+
+- type: entity
+  parent: CMAutoInjector
+  id: CCMTramadolAutoInjector
+  name: Tramadol autoinjector
+  description: An autoinjector loaded with 3 uses of Tramadol, a medicine for moderate pain.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 45
+        reagents:
+        - ReagentId: CMUTramadol
+          Quantity: 45
+  - type: CMRefillableSolution
+    reagents:
+      CMUTramadol: 45
+  - type: IconLabel
+    labelTextLocId: pill-tramadol
+
+- type: entity
+  parent: CMAutoInjector
+  id: CCMParacetamolAutoInjector
+  name: Paracetamol autoinjector
+  description: An autoinjector loaded with 3 uses of Paracetamol, a medicine for light pain.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 75
+        reagents:
+        - ReagentId: CMUParacetamol
+          Quantity: 75
+  - type: CMRefillableSolution
+    reagents:
+      CMUParacetamol: 75
+  - type: IconLabel
+    labelTextLocId: pill-paracetamol
+
+- type: entity
+  parent: CMAutoInjector
+  id: CCMOxycodoneAutoInjector
+  name: Oxycodone autoinjector
+  description: An autoinjector loaded with 3 uses of Oxycodone, a medicine for heavy pain.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 30
+        reagents:
+        - ReagentId: CMUOxycodone
+          Quantity: 30
+  - type: CMRefillableSolution
+    reagents:
+      CMUOxycodone: 30
+  - type: IconLabel
+    labelTextLocId: pill-oxycodone
+
+- type: entity
+  parent: CMAutoInjector
+  id: CCMOrganMixAutoInjector
+  name: OrganMix autoinjector
+  description: An autoinjector loaded with 3 uses of Organ Mix (H.P.N.C.O.), a medicine for treating organs & bone damage.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      pen:
+        maxVol: 75
+        reagents:
+        - ReagentId: CMUHepatocytin
+          Quantity: 15
+        - ReagentId: CMUPulmovine
+          Quantity: 15
+        - ReagentId: CMUNephronate
+          Quantity: 15
+        - ReagentId: CMUCardiocaine
+          Quantity: 15
+        - ReagentId: CMUOsteoCalc
+          Quantity: 15
+  - type: CMRefillableSolution
+    reagents:
+      CMUHepatocytin: 15
+      CMUPulmovine: 15
+      CMUNephronate: 15
+      CMUCardiocaine: 15
+      CMUOsteoCalc: 15
+  - type: IconLabel
+    labelTextLocId: pill-organs-mix

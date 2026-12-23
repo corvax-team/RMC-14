@@ -1,0 +1,10 @@
+ent-VehicleTankFlamer = tank flamer
+    .desc = A tank-mounted flamethrower hardpoint.
+ent-VehicleTankGrenadeLauncher = tank grenade launcher
+    .desc = A tank-mounted grenade launcher hardpoint.
+ent-VehicleTankTowLauncher = tank TOW launcher
+    .desc = A tank-mounted TOW launcher hardpoint.
+ent-VehicleTankM56Cupola = M56 cupola
+    .desc = A cupola-mounted weapon hardpoint.
+ent-VehicleTankRERE700 = RE-RE700 cupola
+    .desc = A dual-barrel cupola-mounted weapon hardpoint with integrated IFF.

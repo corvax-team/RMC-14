@@ -1,5 +1,5 @@
-﻿- type: job
-  parent: CMJobBase
+- type: job
+  parent: RMCJobMarineBase
   id: CMNurse
   name: rmc-job-name-nurse
   description: rmc-job-description-nurse
@@ -10,11 +10,11 @@
     group: CMDepartmentsHuman
     time: 3600 # 1 hour
   ranks:
-    RMCRankSergeant:
+    RMCRankNavySeaman: #CCM14
     - !type:RoleTimeRequirement
       role: CMJobNurse
       time: 36000 # 10 hours
-    RMCRankCorporal: []
+    RMCRankNavySeamanApprentice: [] #CCM14
   startingGear: CMGearNurse
   icon: "CMJobIconNurse"
   joinNotifyCrew: false
@@ -25,6 +25,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetMarine]
+    - type: TacticalMapLayerTracked
+      layers: [Marines]
     - type: Skills
       skills:
         RMCSkillEndurance: 1

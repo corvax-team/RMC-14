@@ -11,7 +11,7 @@ namespace Content.Client.Administration.UI.Tabs.AtmosTab
 {
     [GenerateTypedNameReferences]
     [UsedImplicitly]
-    public sealed partial class AddAtmosWindow : DefaultWindow
+    public sealed partial class AddAtmosWindow : DefaultCMWindow
     {
         [Dependency] private IPlayerManager _players = default!;
         [Dependency] private IEntityManager _entities = default!;
@@ -50,3 +50,4 @@ namespace Content.Client.Administration.UI.Tabs.AtmosTab
         }
     }
 }
+

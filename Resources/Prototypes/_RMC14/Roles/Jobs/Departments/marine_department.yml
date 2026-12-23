@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMSquad
   firstDeploymentAssignment: rmc-announcement-first-deployment-assignment-combat
@@ -13,6 +13,7 @@
   - CMSmartGunOperator
   - CMHospitalCorpsman
   - CMCombatTech
+  - CMVehicleCrewman # CCM14
   - CMPVERifleman # PVE UNMC
   - CMPVEHospitalCorpsman
   - CMPVESquadLeader

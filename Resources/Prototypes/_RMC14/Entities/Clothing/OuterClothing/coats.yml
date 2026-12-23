@@ -121,6 +121,7 @@
       - RMCGeneralRevolverHolster
       - RMCMatebaHolster
       - RMCBeltHolsterM13
+      - CCMGuitarBag # CCM14
 
 - type: entity
   id: RMCAllowSuitStorageClothingHazardVest
@@ -160,6 +161,7 @@
       - RMCMacheteScabbard
       - RMCScabbardKatana
       - RMCDetector
+      - CCMGuitarBag # CCM14
 
 
 - type: entity
@@ -195,6 +197,7 @@
       - RMCMacheteScabbard
       - RMCScabbardKatana
       - RMCDetector
+      - CCMGuitarBag # CCM14
 
 - type: entity
   id: RMCAllowSuitStorageClothingLabcoat
@@ -239,6 +242,7 @@
       - Pen
       - Radio
       - RMCDetector
+      - CCMGuitarBag # CCM14
 
 - type: entity
   abstract: true
@@ -255,6 +259,7 @@
       - GasTank
       - DiscreteHealthAnalyzer
       - Flashlight
+      - CCMGuitarBag # CCM14
 
 
 

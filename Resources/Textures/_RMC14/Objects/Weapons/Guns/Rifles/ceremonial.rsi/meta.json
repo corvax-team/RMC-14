@@ -1,13 +1,33 @@
 {
   "version": 1,
   "license": "CC-BY-SA-4.0",
+<<<<<<<< HEAD:Resources/Textures/_RMC14/Objects/Weapons/Guns/Rifles/ceremonial.rsi/meta.json
   "copyright": "By Phynexa (Github)",
+========
+  "copyright": "Sprites by github noctyrnal & phoenix",
+>>>>>>>> origin/master:Resources/Textures/_CCM14/Objects/Weapons/Guns/Smartguns/ml99a.rsi/meta.json
   "size": {
-    "x": 32,
+    "x": 64,
     "y": 32
   },
   "states": [
     {
+<<<<<<<< HEAD:Resources/Textures/_RMC14/Objects/Weapons/Guns/Rifles/ceremonial.rsi/meta.json
+========
+      "name": "base"
+    },
+    {
+      "name": "icon"
+    },
+    {
+      "name": "mag-0"
+    },
+    {
+      "name": "wielded-inhand-right",
+      "directions": 4
+    },
+    {
+>>>>>>>> origin/master:Resources/Textures/_CCM14/Objects/Weapons/Guns/Smartguns/ml99a.rsi/meta.json
       "name": "inhand-left",
       "directions": 4
     },
@@ -23,10 +43,11 @@
       "directions": 4
     },
     {
-      "name": "wielded-inhand-right",
+      "name": "equipped-BACKPACK",
       "directions": 4
     },
     {
+<<<<<<<< HEAD:Resources/Textures/_RMC14/Objects/Weapons/Guns/Rifles/ceremonial.rsi/meta.json
       "name": "equipped-BACKPACK",
       "directions": 4
     },
@@ -42,6 +63,10 @@
     },
     {
       "name": "base"
+========
+      "name": "equipped-SUITSTORAGE",
+      "directions": 4
+>>>>>>>> origin/master:Resources/Textures/_CCM14/Objects/Weapons/Guns/Smartguns/ml99a.rsi/meta.json
     }
   ]
 }

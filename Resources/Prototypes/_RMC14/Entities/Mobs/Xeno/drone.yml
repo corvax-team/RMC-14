@@ -64,6 +64,7 @@
       - XenoParasite
       - XenoEgg
       - XenoFruit
+      - CCMXenoRoyalParasite # CCM add
   - type: TunnelRenamer
   - type: EggPlantTime
     plantTime: 2.5
@@ -100,6 +101,7 @@
     - CMXenoWarrior
     evolvesToWithoutPoints:
     - CMXenoQueen
+    - RMCXenoKing #CCM14 ADD
   - type: Evasion
     evasion: 15
   - type: XenoInhands

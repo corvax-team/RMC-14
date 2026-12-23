@@ -1,4 +1,4 @@
-﻿- type: job
+- type: job
   parent: CMSurvivorDoctor
   id: RMCSurvivorKutjevoDoctor
   name: rmc-job-name-survivor-kutjevo-doctor
@@ -7,6 +7,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetSurvivor]
+    - type: TacticalMapLayerTracked
+      layers: [FactionSurvivor]
     - type: Skills
       preset: RMCSkillPresetSurvivorDoctor
     - type: RMCSurvivor
@@ -47,3 +52,5 @@
   id: RMCGearSurvivorPresetKutjevoDoctor
   name: kutjevo doctor colonist preset
   categories: [ HideSpawnMenu ]
+
+

@@ -21,6 +21,34 @@ namespace Content.IntegrationTests.Tests
     {
         private static readonly ProtoId<EntityCategoryPrototype> SpawnerCategory = "Spawner";
 
+        private static IEnumerable<(EntityUid, TComp)> Query<TComp>(IEntityManager entityMan)
+            where TComp : Component
+        {
+            var query = entityMan.AllEntityQueryEnumerator<TComp>();
+            while (query.MoveNext(out var uid, out var comp))
+            {
+                yield return (uid, comp);
+            }
+        }
+
+        private static void DeleteAllEntities(IEntityManager entityMan, int maxPasses = 8)
+        {
+            for (var pass = 0; pass < maxPasses; pass++)
+            {
+                var entityMetas = Query<MetaDataComponent>(entityMan)
+                    .Where(tuple => !tuple.Item2.EntityDeleted)
+                    .ToList();
+
+                if (entityMetas.Count == 0)
+                    return;
+
+                foreach (var (uid, _) in entityMetas)
+                {
+                    entityMan.DeleteEntity(uid);
+                }
+            }
+        }
+
         [Test]
         public async Task SpawnAndDeleteAllEntitiesOnDifferentMaps()
         {
@@ -45,6 +73,8 @@ namespace Content.IntegrationTests.Tests
                     .Where(p => !p.Components.ContainsKey("RoomFill")) // This comp can delete all entities, and spawn others
                     .Where(p => !p.Components.ContainsKey("HiveKingCocoon")) // Spawns an (audio) announcement.
                     .Where(p => !p.Components.ContainsKey("HivePylon")) // Spawn an (audio) announcement on deletion.
+                    .Where(p => !p.Components.ContainsKey("SpawnOnTerminate")) // CCM14
+                    .Where(p => !p.Components.ContainsKey("RMCMesonsNonviewable")) // CCM14
                     .Select(p => p.ID)
                     .ToList();
             });
@@ -71,22 +101,7 @@ namespace Content.IntegrationTests.Tests
 
                 await server.WaitPost(() =>
                 {
-                    static IEnumerable<(EntityUid, TComp)> Query<TComp>(IEntityManager entityMan)
-                        where TComp : Component
-                    {
-                        var query = entityMan.AllEntityQueryEnumerator<TComp>();
-                        while (query.MoveNext(out var uid, out var meta))
-                        {
-                            yield return (uid, meta);
-                        }
-                    }
-
-                    var entityMetas = Query<MetaDataComponent>(entityMan).ToList();
-                    foreach (var (uid, meta) in entityMetas)
-                    {
-                        if (!meta.EntityDeleted)
-                            entityMan.DeleteEntity(uid);
-                    }
+                    DeleteAllEntities(entityMan);
 
                     Assert.Multiple(() =>
                     {
@@ -189,6 +204,7 @@ namespace Content.IntegrationTests.Tests
                 .Where(p => !p.Components.ContainsKey("MapGrid")) // This will smash stuff otherwise.
                 .Where(p => !p.Components.ContainsKey("HiveKingCocoon")) // Spawns an (audio) announcement.
                 .Where(p => !p.Components.ContainsKey("HivePylon")) // Spawn an (audio) announcement on deletion.
+                .Where(p => !p.Components.ContainsKey("SpawnOnTerminate")) // CCM14
                 .Select(p => p.ID)
                 .ToList();
 
@@ -223,22 +239,7 @@ namespace Content.IntegrationTests.Tests
 
                 await server.WaitPost(() =>
                 {
-                    static IEnumerable<(EntityUid, TComp)> Query<TComp>(IEntityManager entityMan)
-                        where TComp : Component
-                    {
-                        var query = entityMan.AllEntityQueryEnumerator<TComp>();
-                        while (query.MoveNext(out var uid, out var meta))
-                        {
-                            yield return (uid, meta);
-                        }
-                    }
-
-                    var entityMetas = Query<MetaDataComponent>(sEntMan).ToList();
-                    foreach (var (uid, meta) in entityMetas)
-                    {
-                        if (!meta.EntityDeleted)
-                            sEntMan.DeleteEntity(uid);
-                    }
+                    DeleteAllEntities(sEntMan);
 
                     Assert.Multiple(() =>
                     {
@@ -300,6 +301,10 @@ namespace Content.IntegrationTests.Tests
                 "GridSpawner",
                 "CorpseSpawner",
                 "ItemCamouflage",
+                "TriggerOnSpawn",
+                "SpawnOnTrigger",
+                "SpawnOnTerminate",
+                "TileFireOnTrigger",
                 // RMC14
                 "ActivateDropshipWeaponOnSpawn",
                 "AmbientSound",

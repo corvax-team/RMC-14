@@ -11,6 +11,9 @@ namespace Content.Shared._RMC14.Xenonids.Projectile.Spit.Charge;
 [Access(typeof(XenoSpitSystem), typeof(XenoAcidBlastSystem))]
 public sealed partial class UserAcidedComponent : Component
 {
+    public EntityUid? Source;
+    public EntityUid? Tool;
+
     [DataField, AutoNetworkedField]
     public DamageSpecifier Damage = new();
 

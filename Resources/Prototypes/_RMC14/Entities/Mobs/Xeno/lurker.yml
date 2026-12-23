@@ -38,6 +38,7 @@
     - ActionXenoTurnInvisible
     - ActionXenoCripplingStrike
     - ActionXenoDevolve
+    - CCMActionXenoMirrorClones # Corvax-CM Mirror actions
     tier: 2
     hudOffset: -0.15,0.05
     hudRankIconScale: 0.9
@@ -50,6 +51,10 @@
     devolvesTo:
     - CMXenoRunner
   - type: XenoDevour
+# Corvax-CM Mirror actions - start
+  - type: MirrorClones
+  - type: MirrorClone
+# Corvax-CM Mirror actions - end
   - type: XenoPlasma
     plasma: 400
     maxPlasma: 400
@@ -61,6 +66,7 @@
     evolvesTo:
     - CCMXenoRouny
     - CMXenoRavager
+    - CCMXenoRouny # CCM
   - type: XenoMeleeSlow
     requiresKnockDown: true
     higherOnXenos: true
@@ -134,6 +140,7 @@
   - type: XenoEvolution
     strains:
     - RMCXenoLurkerVampire
+    - CCMXenoLurkerScorpion
   - type: VentCrawler
     ventCrawlIcon: lurker
   - type: RMCActionOrder

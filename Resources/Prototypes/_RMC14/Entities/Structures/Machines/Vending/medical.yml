@@ -60,9 +60,16 @@
     - CMTricordrazine
     - CMEpinephrine
     - CMInaprovaline
-#    - CMOxycodone # TODO RMC14
-#    - CMTramadol # TODO RMC14
-#    - CMPeridaxon # TODO RMC14
+# CMU ADD
+    - CMUTramadol
+    - CMUParacetamol
+    - CMUOxycodone
+    - CMUHepatocytin
+    - CMUPulmovine
+    - CMUNephronate
+    - CMUCardiocaine
+    - CMUOsteoCalc
+# CMU END
     whitelist:
       components:
       - Hypospray
@@ -76,7 +83,7 @@
     randomUnstockAmount: -1 # -1 is between 1 and the original amount
     randomEmptyChance: 0.25 # 25% chance
     sections:
-    - name: Field supplies
+    - name: Полевые медикаменты # CCM14
       entries:
       - id: CMBurnKit10
         amount: 10
@@ -86,9 +93,11 @@
         amount: 10
       - id: CMGauze10
         amount: 10
-#      - id: CMSplints10 # TODO RMC14
-#        amount: 10
-    - name: Autoinjectors
+# CMU ADD
+      - id: CMUSplintItem
+        amount: 5
+# CMU END
+    - name: Автоинъекторы # CCM14
       entries:
       - id: CMBicaridineAutoInjector
         amount: 5
@@ -101,16 +110,22 @@
       - id: CMInaprovalineAutoInjector
         amount: 5
       - id: CMKelotaneAutoInjector
+        amount: 3
+# CMU-CCM ADD
+      - id: CCMDoxarubixadoneAutoInjector # CCM-14
         amount: 5
-#      - id: CMOxycodoneAutoinjector # TODO RMC14
-#        amount: 5
-#      - id: CMPeridaxonAutoinjector # TODO RMC14
-#        amount: 5
-#      - id: CMTramadolAutoinjector # TODO RMC14
-#        amount: 5
+      - id: CCMTramadolAutoInjector
+        amount: 5
+      - id: CCMParacetamolAutoInjector
+        amount: 5
+      - id: CCMOxycodoneAutoInjector
+        amount: 3
+      - id: CCMOrganMixAutoInjector
+        amount: 5
+# CMU-CCM END
       - id: CMTricordrazineAutoInjector
         amount: 5
-    - name: Liquid bottles
+    - name: Растворы # CCM14
       entries:
       - id: CMBottleBicaridine
         amount: 3
@@ -122,13 +137,19 @@
         amount: 3
       - id: CMBottleKelotane
         amount: 3
-#      - id: CMBottleOxycodone # TODO RMC14
-#        amount: 3
-#      - id: CMBottlePeridaxon # TODO RMC14
-#        amount: 3
-#      - id: CMBottleTramadol # TODO RMC14
-#        amount: 3
-    - name: Pill bottles
+# CMU-CCM ADD
+      - id: CMULimbPrinterMatrixBeaker
+        amount: 3
+      - id: CCMBottleTramadol
+        amount: 3
+      - id: CCMBottleParacetamol
+        amount: 3
+      - id: CCMBottleOxycodone
+        amount: 2
+      - id: CCMBottleOrganMix
+        amount: 2
+# CMU-CCM END
+    - name: Таблетки # CCM14
       entries:
       - id: CMPillCanisterBicaridine
         amount: 4
@@ -140,13 +161,17 @@
         amount: 4
       - id: CMPillCanisterKelotane
         amount: 4
-#      - id: CMPillCanisterOxycodone # TODO RMC14
-#        amount: 3
-#      - id: CMPillCanisterPeridaxon # TODO RMC14
-#        amount: 3
-#      - id: CMPillCanisterTramadol # TODO RMC14
-#        amount: 4
-    - name: Medical utilities
+# CMU-CCM ADD
+      - id: CCMPillCanisterTramadol
+        amount: 3
+      - id: CCMPillCanisterOxycodone
+        amount: 2
+      - id: CCMPillCanisterParacetamolNoSkill
+        amount: 2
+      - id: CCMPillCanisterOrgansMix
+        amount: 3
+# CMU-CCM EMD
+    - name: Мединструменты # CCM14
       entries:
       - id: CMDefibrillator
         amount: 3
@@ -168,6 +193,16 @@
         amount: 3
       - id: CMSyringe
         amount: 7
+# CMU-CCM ADD
+      - id: CMUBoneGraftItem
+        amount: 3
+      - id: CMUCastItem
+        amount: 3
+      - id: CMUOrganClampItem
+        amount: 3
+      - id: CCMMedicalSprayBottle
+        amount: 2
+# CMU-CCM  END
 
 - type: entity
   parent: CMVendorMedicalAllAccess
@@ -184,7 +219,7 @@
   components:
   - type: CMAutomatedVendor # TODO RMC14 different ui style
     sections:
-    - name: Field supplies
+    - name: Полевые медикаменты # CCM14
       entries:
       - id: CMBurnKit10
         amount: 10
@@ -194,9 +229,11 @@
         amount: 10
       - id: CMGauze10
         amount: 10
-#      - id: CMSplints10 # TODO RMC14
-#        amount: 10
-    - name: Autoinjectors
+# CMU ADD
+      - id: CMUSplintItem
+        amount: 5
+# CMU END
+    - name: Автоинъекторы # CCM14
       entries:
       - id: CMBicaridineAutoInjector
         amount: 5
@@ -209,16 +246,22 @@
       - id: CMInaprovalineAutoInjector
         amount: 5
       - id: CMKelotaneAutoInjector
+        amount: 3
+# CMU-CCM ADD
+      - id: CCMDoxarubixadoneAutoInjector # CCM-14
         amount: 5
-#      - id: CMOxycodoneAutoinjector # TODO RMC14
-#        amount: 5
-#      - id: CMPeridaxonAutoinjector # TODO RMC14
-#        amount: 5
-#      - id: CMTramadolAutoinjector # TODO RMC14
-#        amount: 5
+      - id: CCMTramadolAutoInjector
+        amount: 5
+      - id: CCMParacetamolAutoInjector
+        amount: 5
+      - id: CCMOxycodoneAutoInjector
+        amount: 3
+      - id: CCMOrganMixAutoInjector
+        amount: 5
+# CMU-CCM END
       - id: CMTricordrazineAutoInjector
         amount: 5
-    - name: Liquid bottles
+    - name: Растворы # CCM14
       entries:
       - id: CMBottleBicaridine
         amount: 3
@@ -230,20 +273,20 @@
         amount: 3
       - id: CMBottleKelotane
         amount: 3
-#      - id: CMBottleOxycodone # TODO RMC14
-#        amount: 3
-#      - id: CMBottlePeridaxon # TODO RMC14
-#        amount: 3
-#      - id: CMBottleTramadol # TODO RMC14
-#        amount: 3
-    - name: Pill bottles
+# CMU-CCM ADD
+      - id: CMULimbPrinterMatrixBeaker
+        amount: 3
+      - id: CCMBottleTramadol
+        amount: 3
+      - id: CCMBottleParacetamol
+        amount: 3
+      - id: CCMBottleOxycodone
+        amount: 2
+      - id: CCMBottleOrganMix
+        amount: 2
+# CMU-CCM END
+    - name: Таблетки # CCM14
       entries:
-      - id: RMCPillCanisterMeralyneBicaridine
-        amount: 4
-      - id: CMPillCanisterKelotaneDermaline
-        amount: 4
-      - id: CMPillCanisterTricordrazine
-        amount: 4
       - id: CMPillCanisterBicaridine
         amount: 4
       - id: CMPillCanisterDexalin
@@ -254,19 +297,27 @@
         amount: 4
       - id: CMPillCanisterKelotane
         amount: 4
-#      - id: CMPillCanisterOxycodone # TODO RMC14
-#        amount: 3
-#      - id: CMPillCanisterPeridaxon # TODO RMC14
-#        amount: 3
-#      - id: CMPillCanisterTramadol # TODO RMC14
-#        amount: 4
-    - name: Medical utilities
+# CMU-CCM ADD
+      - id: CCMPillCanisterTramadol
+        amount: 3
+      - id: CCMPillCanisterOxycodone
+        amount: 2
+      - id: CCMPillCanisterParacetamolNoSkill
+        amount: 2
+      - id: CCMPillCanisterOrgansMix
+        amount: 3
+# CMU-CCM EMD
+    - name: Мединструменты # CCM14
       entries:
+      - id: CMDefibrillator
+        amount: 3
       - id: CMSurgicalLine
         amount: 2
       - id: CMSynthGraft
         amount: 2
-      - id: CMHyposprayFilledTricord
+      - id: CMHyposprayWithVial
+        amount: 3
+      - id: RMCVialTricordrazine
         amount: 3
       - id: CMHealthAnalyzer
         amount: 5
@@ -278,6 +329,16 @@
         amount: 3
       - id: CMSyringe
         amount: 7
+# CMU-CCM ADD
+      - id: CMUBoneGraftItem
+        amount: 3
+      - id: CMUCastItem
+        amount: 3
+      - id: CMUOrganClampItem
+        amount: 3
+      - id: CCMMedicalSprayBottle
+        amount: 2
+# CMU-CCM  END
 
 - type: entity
   parent: CMVendorMedical
@@ -300,7 +361,7 @@
       - Bottle
   - type: CMAutomatedVendor # TODO RMC14 different ui style
     sections:
-    - name: Liquid bottles
+    - name: Растворы # CCM14
       entries:
       - id: CMBottleBicaridine
         amount: 6
@@ -312,19 +373,23 @@
         amount: 6
       - id: CMBottleKelotane
         amount: 6
-#      - id: CMBottleOxycodone # TODO RMC14
-#        amount: 6
-#      - id: CMBottlePeridaxon # TODO RMC14
-#        amount: 6
-#      - id: CMBottleTramadol # TODO RMC14
-#        amount: 6
-    - name: Miscellaneous
+# CMU-CCM ADD
+      - id: CCMBottleTramadol
+        amount: 5
+      - id: CCMBottleParacetamol
+        amount: 3
+      - id: CCMBottleOxycodone
+        amount: 2
+      - id: CCMBottleOrganMix
+        amount: 4
+# CMU-CCM END
+    - name: Разное # CCM14
       entries:
       - id: CMBeaker
-        name: Beaker (60 units)
+        name: мензурка (60u)
         amount: 3
       - id: CMBeakerLarge
-        name: Beaker, Large (120 units)
+        name: большая мензурка (120u)
         amount: 3
       - id: RMCBoxPillCanister
         amount: 2
@@ -332,7 +397,6 @@
         amount: 3
       - id: CMSyringe
         amount: 7
-
 
 - type: entity
   parent: ColMarTechBaseAnchorable
@@ -365,7 +429,10 @@
     rechargeCooldown: 4
     reagents:
     - CMTricordrazine
-#    - CMTramadol # TODO RMC14
+# CMU ADD
+    - CMUTramadol
+    - CMUParacetamol
+# CMU END
     whitelist:
       components:
       - Hypospray
@@ -373,17 +440,17 @@
   - type: CMAutomatedVendor
     canManualRestock: true
     sections:
-    - name: Autoinjectors
+    - name: Автоинъекторы # CCM14
       entries:
       - id: CMTricordrazineAutoInjectorNoSkill
         amount: 5
-#      - id: CMPainStopAutoinjector
-#        amount: 5
-    - name: Devices
+      - id: CCMTramadolAutoInjector #CMU-CCM ADD
+        amount: 5
+    - name: Мединструменты # CCM14
       entries:
       - id: CMHealthAnalyzer
         amount: 3
-    - name: Field Supplies
+    - name: Полевые медикаменты # CCM14
       entries:
       - id: CMFireExtinguisherPortable
         amount: 5
@@ -391,8 +458,10 @@
         amount: 8
       - id: CMGauze10
         amount: 8
-#      - id: CMMedicalSplints5
-#        amount: 8
+# CMU ADD
+      - id: CMUSplintItem
+        amount: 5
+# CMU END
 
 - type: entity
   parent: ColMarTechMarineMedical
@@ -435,8 +504,10 @@
     recharge: 125
     rechargeCooldown: 4
     reagents:
-    - CMTricordrazine
-#    - CMTramadol # TODO RMC14
+# CMU ADD
+    - CMUTramadol
+    - CMUParacetamol
+# CMU END
     whitelist:
       components:
       - Hypospray
@@ -446,19 +517,21 @@
     canManualRestock: true
     hackable: true
     sections:
-    - name: Supplies
+    - name: Медикаменты # CCM14
       entries:
       - id: CMTricordrazineAutoInjectorNoSkill
         amount: 2
-#      - id: CMPainStopAutoinjector
-#        amount: 2
+      - id: CCMTramadolAutoInjector #CMU-CCM ADD
+        amount: 2
       - id: CMGauze10
         amount: 4
       - id: CMOintment10
         amount: 4
-#      - id: CMMedicalSplints5
-#        amount: 4
-    - name: Utility
+# CMU ADD
+      - id: CMUSplintItem
+        amount: 2
+# CMU END
+    - name: Утилиты # CCM14
       entries:
       - id: CMHealthAnalyzer
         amount: 2
@@ -479,7 +552,10 @@
     rechargeCooldown: 4
     reagents:
     - CMTricordrazine
-    #- CMTramadol TODO RMC14
+# CMU ADD
+    - CMUTramadol
+    - CMUParacetamol
+# CMU END
     whitelist:
       components:
       - Hypospray
@@ -499,44 +575,44 @@
     - name: Supplies
       entries:
       - id: CMTricordrazineAutoInjectorNoSkill
-        name: First-Aid Autoinjector
+        name: автоинъектор первой помощи # CCM14
         amount: 2
-#      - id: CMPainStopAutoinjector
-#        name: Pain-Stop Autoinjector
-#        amount: 2
+      - id: CCMTramadolAutoInjector #CMU-CCM ADD
+        amount: 2
       - id: CMGauze10
-        name: Roll of Gauze
+        name: рулон бинта # CCM14
         amount: 4
       - id: CMOintment10
-        name: Ointment
+        name: мазь # CCM14
         amount: 4
-      #- id: CMMedicalSplints5
-      #  name: Medical Splints
-      #  amount: 4
-    - name: Utility
+# CMU ADD
+      - id: CMUSplintItem
+        amount: 3
+# CMU END
+    - name: Утилиты # CCM14
       entries:
       - id: CMHealthAnalyzer
-        name: HF2 Health Analyzer
+#        name: HF2 Health Analyzer
         amount: 2
-    - name: Bobda
+    - name: Бобда
       entries:
       - id: CMDrinkCanBobdaClassic
-        name: Bobda Classic
+        name: Бобда классик # CCM14
         amount: 1
       - id: CMDrinkCanBobdaClassicDiet
-        name: Diet Bobda Classic
+        name: диетическая Бобда Классик # CCM14
         amount: 1
       - id: CMDrinkCanBobdaCranberry
-        name: Bobda Cranberry
+        name: Бобда Клюква # CCM14
         amount: 1
       - id: CMDrinkCanBobdaCranberryDiet
-        name: Diet Bobda Cranberry
+        name: диетическая Бобда Клюква # CCM14
         amount: 1
       - id: CMDrinkCanBobdaGrape
-        name: Bobda Grape
+        name: Бобда Виноград # CCM14
         amount: 1
       - id: CMDrinkCanBobdaGrapeDiet
-        name: Diet Bobda Grape
+        name: диетическая Бобда Виноград # CCM14
         amount: 1
 
 - type: entity
@@ -572,8 +648,8 @@
       entries:
       - id: CMBloodPackFull
         amount: 30 # 6 blood types, 5 each
-    - name: Miscellaneous
+    - name: Разное # CCM14
       entries:
       - id: CMBloodPack
         amount: 5
-        name: empty blood pack
+        name: пустой пакет крови # CCM14

@@ -1,0 +1,16 @@
+- type: entity
+  parent: BaseItem
+  id: CMUCastItem
+  name: medical cast
+  description: A rigid cast that immobilises and slowly heals fractures up to Simple severity.
+  components:
+  - type: CMSurgeryTool
+  - type: Item
+    size: Small
+  - type: CMUCastItem
+    applyDelay: 6
+    uses: 4
+    maxSuppressed: Simple
+  - type: Sprite
+    sprite: _CCM14/Objects/Medical/Surgery/medical_cast.rsi # Forge-Change : resprite
+    state: medical-cast # Forge-Change : resprite

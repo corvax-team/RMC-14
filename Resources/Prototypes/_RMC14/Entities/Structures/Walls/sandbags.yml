@@ -130,6 +130,7 @@
   - type: Stack
     stackType: CMSandbagEmpty
     count: 1
+  - type: Corrodible
 
 - type: entity
   parent: CMSandbagEmpty
@@ -185,6 +186,7 @@
     blacklist:
       components:
       - Xeno
+  - type: Corrodible
 
 - type: entity
   parent: CMSandbagFull
@@ -216,12 +218,14 @@
 - type: stack
   id: CMSandbagEmpty
   name: empty sandbags
+  icon: { sprite: _RMC14/Objects/Misc/sandbags.rsi, state: sandbag_stack } # CCM add
   spawn: CMSandbagEmpty
   maxCount: 50
 
 - type: stack
   id: CMSandbagFull
-  name: empty sandbags
+  name: sandbags # CCM edit
+  icon: { sprite: _RMC14/Objects/Misc/sandbags.rsi, state: sandbag_pile } # CCM add
   spawn: CMSandbagFull
   maxCount: 50
 

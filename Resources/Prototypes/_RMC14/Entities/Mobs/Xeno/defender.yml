@@ -44,8 +44,10 @@
     max: 200
     evolvesTo:
     - CMXenoWarrior
+    - MCXenoBull
     evolvesToWithoutPoints:
     - CMXenoQueen
+    - RMCXenoKing # CCM14 ADD 
   - type: XenoPlasma
     plasma: 100
     maxPlasma: 100
@@ -139,6 +141,7 @@
   - type: XenoEvolution
     strains:
     - CMXenoDefenderSteelcrest
+    - CCMXenoDefenderBodyguard #CCM14 Add
   - type: RMCActionOrder
     id: CMXenoDefender
 

@@ -726,6 +726,14 @@ public abstract partial class SharedRMCTelephoneSystem : EntitySystem
                 continue;
             }
 
+            if (ShouldReturnPickedUpPhone(uid, pickedUp, rotary))
+            {
+                if (ReturnPickedUpPhone(rotary, uid, null))
+                    _popup.PopupEntity($"The {Name(uid)} snaps back to the {Name(rotary)}!", uid, PopupType.MediumCaution);
+
+                continue;
+            }
+
             void PhoneSnapBackPopup()
             {
                 _popup.PopupEntity($"The {Name(uid)} snaps back to the {Name(rotary)}!", uid, PopupType.MediumCaution);

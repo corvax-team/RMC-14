@@ -30,7 +30,7 @@
       - id: RMCPVEArmorCaseRoyalPointman
       - id: CMHandsBlackInsulated
       - id: RMCBackpackRCMTechnician
-    - name: Belt
+    - name: Пояса # CCM14
       choices: { CMBelt: 1 }
       entries:
       - id: RMCBeltRCM
@@ -148,7 +148,7 @@
     - CMRoyalMarinesBombSpecPVE
     pointsType: Specialist
     sections:
-    - name: Fire Support Set (Mandatory)
+    - name: Набор огневой поддержки (Обязательно) # CCM14
       takeOne: CMPrimary
       entries:
       - id: RMCVendorBundleRCMPVEMGL
@@ -203,7 +203,7 @@
       #  points: 10
       #- id: RMCMortarShellWhitePhosphorus
       #  points: 25
-    - name: Grenade Packets # TODO RMC14 20mm grenades (other than HE and incendiary)
+    - name: Упаковки гранат # CCM14 # TODO RMC14 20mm grenades (other than HE and incendiary)
       entries:
       - id: RMCPacketGrenade20mmHEFilled
         points: 20
@@ -231,11 +231,11 @@
     - CMRoyalMarinesScoutSniperPVE
     pointsType: Specialist
     sections:
-    - name: Precision Weapon Set (Mandatory)
+    - name: Набор высокоточного оружия (Обязательно) # CCM14
       takeOne: CMPrimary
       entries:
       - id: RMCScoutSniperSniperEquipmentCase
-        name: Sniper Equipment Kit
+        name: снаряжение снайпера # CCM14
       - id: RMCScoutSniperMarksmanEquipmentCase
         name: Marksman Equipment Kit
     - name: Specialist Equipment (Mandatory)
@@ -250,14 +250,14 @@
         recommended: true
       - id: RMCBackpackRCMSmall
       - id: RMCBackpackRCMLarge
-    - name: Belt
+    - name: Пояса # CCM14
       choices: { CMBelt: 1 }
       entries:
       - id: RMCBeltRCM
         recommended: true
       - id: RMCBeltHolsterPistolRCM
       - id: RMCBeltUtilityGeneralRCMPVE
-    - name: Armor Webbing
+    - name: Нагрудные крепления # CCM14
       choices: { RMCArmorWebbing: 1 }
       entries:
       - id: RMCArmorWebbingMagRCM
@@ -365,7 +365,7 @@
         amount: 15
       - id: RMCBeltUtilityGeneralRCMPVE
         amount: 5
-    - name: Pouches
+    - name: Подсумки # CCM14
       entries:
       - id: RMCPouchFirstResponder
         recommended: true
@@ -386,12 +386,12 @@
         amount: 10
       - id: RMCPouchSling
         amount: 10
-    - name: Mask
+    - name: Маски # CCM14
       entries:
       - id: RMCMaskGasRCM
         recommended: true
         amount: 15
-    - name: Miscellaneous
+    - name: Разное # CCM14
       entries:
       - id: RMCGogglesBallisticRCM
         name: ballistic goggles
@@ -403,7 +403,7 @@
         name: tinted ballistic goggles
         amount: 10
       - id: RMCHelmetGarbGunOil
-        name: firearm lubricant
+        name: оружейная смазка # CCM14
         amount: 15
       - id: RMCPatchTSEMarines
         name: RCM patch
@@ -433,7 +433,7 @@
     - "CMAccessMarinePrep"
     hackable: true
     sections:
-    - name: Food
+    - name: Рационы # CCM14
       entries:
       - id: RMCMRETSE
         name: ORP
@@ -441,7 +441,7 @@
       - id: RMCBoxMRETSE
         name: ORP box
         amount: 1
-    - name: Medical
+    - name: Медикаменты # CCM14
       entries:
       - id: CMGauze10
         amount: 10
@@ -470,7 +470,7 @@
         amount: 10
       - id: RMCPackFlareL96
         amount: 10
-    - name: Sidearms
+    - name: Пистолеты # CCM14
       entries:
       - id: RMCWeaponPistolL14
         amount: 2
@@ -479,7 +479,7 @@
       - id: RMCWeaponRevolverWarwickMkVIIAlt
         name: L187 service revolver
         amount: 2
-    - name: Attachments
+    - name: Обвесы # CCM14
       entries:
       - id: RMCAttachmentTwoPointSling
         amount: 10
@@ -508,7 +508,7 @@
     - name: Miscellaneous
       entries:
       - id: CMFireExtinguisherPortable
-        name: Fire Extinguisher (Portable)
+#        name: Fire Extinguisher (Portable)
         amount: 2
       - id: CMRollerBedSpawnFolded
         amount: 2

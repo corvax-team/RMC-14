@@ -1,0 +1,14 @@
+- type: entity
+  parent: BaseItem
+  id: CMUBoneGraftItem
+  name: bone graft
+  description: A vial of synthetic bone material for grafting comminuted fractures.
+  components:
+  - type: Item
+    size: Small
+  - type: CMUBoneGraft
+  - type: CMSurgeryTool
+    skill: 1
+  - type: Sprite
+    sprite: _CCM14/Objects/Medical/Surgery/bone_graft.rsi # Forge-Change : resprite
+    state: bone-graft # Forge-Change : resprite

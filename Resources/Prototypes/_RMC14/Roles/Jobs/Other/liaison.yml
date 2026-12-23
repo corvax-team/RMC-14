@@ -1,4 +1,4 @@
-﻿- type: job
+- type: job
   parent: RMCJobNametagBase
   id: CMLiaison
   firstDeploymentAssignment: rmc-announcement-first-deployment-assignment-liaison
@@ -39,6 +39,15 @@
       factions:
       - WeYa
       - UNMC
+    - type: Language # CCM14
+      spokenLanguages: # CCM14
+      - English # CCM14
+      - Scandinavian # CCM14
+      understoodLanguages:
+      - English # CCM14
+      - Scandinavian # CCM14
+      currentLanguage: English # CCM14
+      defaultLanguage: English # CCM14
     - type: Skills
       skills:
         RMCSkillFirearms: 0

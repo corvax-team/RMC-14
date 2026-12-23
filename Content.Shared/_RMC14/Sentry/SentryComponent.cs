@@ -1,4 +1,4 @@
-﻿using Content.Shared._RMC14.Marines.Skills;
+using Content.Shared._RMC14.Marines.Skills;
 using Content.Shared._RMC14.Sentry.Laptop;
 using Content.Shared.Tag;
 using Content.Shared.Weapons.Ranged.Components;
@@ -90,3 +90,4 @@ public enum SentryLayers
 {
     Layer,
 }
+

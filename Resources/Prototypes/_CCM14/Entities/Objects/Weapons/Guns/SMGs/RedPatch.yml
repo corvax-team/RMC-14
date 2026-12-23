@@ -1,0 +1,32 @@
+- type: entity
+  parent: WeaponSMGM63
+  name: M63-RP submachine gun
+  id: CCMWeaponSMGM63RP
+  description: Literally just a UEG's M63 SMG, but with white stripes and GIOR logo engraved on it.
+  components:
+  - type: Sprite
+    sprite: _CCM14/Objects/Weapons/Guns/SMGs/m63_rp.rsi
+    layers:
+    - state: bolt-open
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: mag-0
+      map: [ "enum.GunVisualLayers.Mag" ]
+  - type: Clothing
+    sprite: _CCM14/Objects/Weapons/Guns/SMGs/m63_rp.rsi
+  - type: ItemCamouflage
+    camouflageVariations: { }
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        insertSound: /Audio/_RMC14/Weapons/Guns/Reload/smg_reload.ogg
+        ejectSound: /Audio/_RMC14/Weapons/Guns/Reload/smg_unload.ogg
+        priority: 2
+        startingItem: CMMagazineSMGM63AP
+        whitelist:
+          tags:
+          - CMMagazineSMGM63
+          - CMMagazineSMGM63AP
+          - CMMagazineSMGM63Ext
+          - RMCMagazineSMGM63Rubber
+          - RMCMagazineSMGM63HEAP

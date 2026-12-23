@@ -41,13 +41,13 @@ public sealed partial class DecalPlacerUIController : UIController, IOnStateExit
 
     public void OnSystemLoaded(SandboxSystem system)
     {
-        _sandbox.SandboxDisabled += CloseWindow;
+        system.SandboxDisabled += CloseWindow;
         _prototypes.PrototypesReloaded += OnPrototypesReloaded;
     }
 
     public void OnSystemUnloaded(SandboxSystem system)
     {
-        _sandbox.SandboxDisabled -= CloseWindow;
+        system.SandboxDisabled -= CloseWindow;
         _prototypes.PrototypesReloaded -= OnPrototypesReloaded;
     }
 

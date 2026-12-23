@@ -1,5 +1,5 @@
 - type: job
-  parent: CMJobBase
+  parent: RMCJobMarineBase
   id: CMChiefEngineer
   name: cm-job-name-chief-engineer
   description: cm-job-description-chief-engineer
@@ -9,11 +9,11 @@
     group: CMJobsEngineering
     time: 32400 # 9 hours. CCM14 role timers. RMC: 72000 # 20 hours
   ranks:
-    RMCRankFirstLT:
+    RMCRankNavyLieutenantJuniorGrade: #CCM14
     - !type:RoleTimeRequirement
       role: CMJobChiefEngineer
       time: 252000 # 70 hours
-    RMCRankSecondLT: []
+    RMCRankNavyEnsign: [] #CCM14
   weight: 5
   startingGear: CMGearChiefEngineer
   icon: "CMJobIconChiefEngineer"
@@ -27,6 +27,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetMarine]
+    - type: TacticalMapLayerTracked
+      layers: [Marines]
     - type: Skills
       skills:
         RMCSkillConstruction: 3
@@ -41,7 +46,7 @@
         RMCSkillOverwatch: 1
         RMCSkillPolice: 1
         RMCSkillPowerLoader: 2
-        RMCSkillVehicles: 1
+        RMCSkillVehicles: 2 # CCM14 Rework | Base is 1
     - type: CMVendorUser
       id: CMChiefEngineer
       points: 45

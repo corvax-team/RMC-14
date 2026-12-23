@@ -13,7 +13,7 @@ namespace Content.Client.Administration.UI.ManageSolutions
     ///     cref="EditSolutionsWindow"/>
     /// </summary>
     [GenerateTypedNameReferences]
-    public sealed partial class AddReagentWindow : DefaultWindow
+    public sealed partial class AddReagentWindow : DefaultCMWindow
     {
         [Dependency] private IPrototypeManager _prototypeManager = default!;
         [Dependency] private IClientConsoleHost _consoleHost = default!;
@@ -130,3 +130,4 @@ namespace Content.Client.Administration.UI.ManageSolutions
         }
     }
 }
+

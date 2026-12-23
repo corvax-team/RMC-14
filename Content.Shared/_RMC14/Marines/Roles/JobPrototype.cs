@@ -46,6 +46,12 @@ public sealed partial class JobPrototype : IInheritingPrototype, ICMSpecific
     [DataField]
     public bool SetRankPreference { get; private set; } = false;
 
+    /// <summary>
+    /// Should this job have rank preferences appear in the preferences menu?
+    /// </summary>
+    [DataField]
+    public bool SetRankPreference { get; private set; } = false;
+
     [DataField]
     public string? SpawnMenuRoleName;
 

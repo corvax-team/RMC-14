@@ -7,6 +7,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetSurvivor]
+    - type: TacticalMapLayerTracked
+      layers: [FactionSurvivor]
     - type: Skills
       preset: RMCSkillPresetSurvivorEngineer
     - type: RMCSurvivor
@@ -46,3 +51,5 @@
   parent: RMCSurvivorPresetEngineer
   id: RMCGearSurvivorPresetLV624Engineer
   name: LV624Engineer colonist preset
+
+

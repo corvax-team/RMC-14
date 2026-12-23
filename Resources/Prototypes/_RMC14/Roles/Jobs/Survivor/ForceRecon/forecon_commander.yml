@@ -5,7 +5,7 @@
   description: rmc-job-description-survivor-co
   playTimeTracker: RMCJobSurvivorCO
   ranks:
-    RMCRankMajor: []
+    RMCRankSecondLT: []
   accessGroups:
   - ColonistEngi
   startingGear: RMCGearForeconCommander

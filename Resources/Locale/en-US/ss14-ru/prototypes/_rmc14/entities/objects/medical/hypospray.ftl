@@ -1,0 +1,11 @@
+ent-CMHypospray = hypospray
+    .desc = The DeForest Medical Corporation hypospray is a sterile, air-needle auto-injector for rapid administration of drugs to patients.
+ent-CMHyposprayWithVial = { ent-CMHypospray }
+    .suffix = Vial
+    .desc = { ent-CMHypospray.desc }
+ent-CMHyposprayFilledTricord = { ent-CMHyposprayWithVial }
+    .suffix = Filled, Tricordrazine
+    .desc = { ent-CMHyposprayWithVial.desc }
+ent-RMCHyposprayFilledEpi = { ent-CMHypospray }
+    .suffix = Filled, Epinephrine
+    .desc = { ent-CMHypospray.desc }

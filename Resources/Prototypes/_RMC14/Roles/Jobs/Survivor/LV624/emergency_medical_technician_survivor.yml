@@ -7,6 +7,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetSurvivor]
+    - type: TacticalMapLayerTracked
+      layers: [FactionSurvivor]
     - type: Skills
       preset: RMCSkillPresetSurvivorParamedic
     - type: RMCSurvivor
@@ -48,3 +53,5 @@
   id: RMCGearSurvivorPresetLV624MedicalTechnician
   categories: [ HideSpawnMenu ]
   name: lv624 medical technician colonist preset
+
+

@@ -1,4 +1,5 @@
-using Content.Shared._RMC14.Tracker.SquadLeader;
+﻿using Content.Shared._RMC14.Tracker.SquadLeader;
+using Content.Shared._RMC14.TacticalMap;
 using Content.Shared.Access;
 using Content.Shared.Radio;
 using Content.Shared.Roles;
@@ -68,6 +69,9 @@ public sealed partial class SquadTeamComponent : Component
 
     [DataField(customTypeSerializer: typeof(TimeOffsetSerializer)), AutoPausedField]
     public TimeSpan NextAnnouncement;
+
+    [DataField]
+    public ProtoId<TacticalMapLayerPrototype>? TacticalMapLayer;
 
     /// <summary>
     /// Squad objectives assigned to this squad. Key is the objective type, value is the objective text.

@@ -7,6 +7,11 @@
   special:
   - !type:AddComponentSpecial
     components:
+    - type: TacticalMapUser
+      actionId: RMCActionOpenTacticalMapMarine
+      layerSets: [TacticalMapSetSurvivor]
+    - type: TacticalMapLayerTracked
+      layers: [FactionSurvivor]
     - type: Skills
       preset: RMCSkillPresetSurvivorResearcher
     - type: RMCSurvivor
@@ -51,3 +56,5 @@
   id: RMCGearSurvivorPresetLV624Archeologist
   categories: [ HideSpawnMenu ]
   name: lv624 archeologist colonist preset # TODO RMC14 random research notes
+
+

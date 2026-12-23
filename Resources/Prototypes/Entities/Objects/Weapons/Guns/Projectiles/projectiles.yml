@@ -53,6 +53,8 @@
   description: If you can see this you're probably dead!
   abstract: true
   components:
+  - type: CEZPhysics # mc-changes [z-levels]
+    bounciness: 0
   - type: Reflective
   - type: Clickable
   - type: Sprite
@@ -203,6 +205,9 @@
           - Impassable
           - BulletImpassable
   - type: Ammo
+  - type: Tag
+    tags:
+    - Taser
   - type: Projectile
     damage:
       types:
@@ -733,7 +738,6 @@
   - type: AnomalousParticle
     particleType: Sigma
 
-# Launcher projectiles (grenade / rocket)
 - type: entity
   id: BulletRocket
   name: rocket

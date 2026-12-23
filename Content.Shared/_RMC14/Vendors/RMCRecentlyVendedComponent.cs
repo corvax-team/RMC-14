@@ -2,10 +2,10 @@
 
 namespace Content.Shared._RMC14.Vendors;
 
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[RegisterComponent, UnsavedComponent, NetworkedComponent]
 [Access(typeof(SharedCMAutomatedVendorSystem))]
 public sealed partial class RMCRecentlyVendedComponent : Component
 {
-    [DataField, AutoNetworkedField]
+    [DataField]
     public HashSet<EntityUid> PreventCollide = new();
 }

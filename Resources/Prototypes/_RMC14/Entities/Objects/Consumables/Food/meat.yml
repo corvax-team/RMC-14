@@ -170,7 +170,7 @@
   - type: Food
     transferAmount: 5
   - type: Sprite
-    sprite: _RMC14/Objects/Consumable/Food/misc.rsi
+    sprite: Objects/Consumable/Food/meals.rsi
     state: fishandchips
   - type: SolutionContainerManager
     solutions:

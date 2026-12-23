@@ -243,6 +243,7 @@ public sealed partial class CMDistressSignalRuleSystem
 
         RaiseLocalEvent(survivorMob, new PlayerSpawnCompleteEvent(survivorMob, player, spawnAsJob, false, true, 0, default, profile), true);
 
+        comp.SurvivorsSpawned++; // CCM14
         spawnedId = playerId;
         return true;
     }

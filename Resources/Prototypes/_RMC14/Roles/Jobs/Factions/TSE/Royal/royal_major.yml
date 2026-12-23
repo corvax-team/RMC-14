@@ -17,6 +17,15 @@
       factions:
       - RoyalMarines
       - TSE
+    - type: Language # CCM14
+      spokenLanguages: # CCM14
+      - Japanese # CCM14
+      - English # CCM14
+      understoodLanguages: # CCM14
+      - Japanese # CCM14
+      - English # CCM14
+      currentLanguage: Japanese # CCM14
+      defaultLanguage: Japanese # CCM14
     - type: Skills
       preset: RMCSkillPresetRoyalMajor
     - type: MarineOrders
@@ -42,7 +51,7 @@
 - type: startingGear
   id: RMCGearRoyalMajor
   equipment:
-    head: RMCHeadRoyalBeretLead
+    head: CCMHeadMirtanVenok #CCM14
     eyes: RMCGlassesMedicalHUDGlasses
     ears: RMCHeadsetRoyalMarineOfficer
     jumpsuit: RMCJumpsuitMarineRoyalTeamlead
@@ -52,7 +61,8 @@
     suitstorage: RMCWeaponRifleL24
     id: RMCIDRoyalMarines
     belt: RMCMatebaBeltLuxuriousFilled
-    back: RMCBackpackRCMSmallPVPMajor
+    # back: RMCBackpackRCMSmallPVPMajor CCM14
+    neck: CCMMirtanOficcerCloakLarge #CCM14
     pocket1: RMCPouchToolsFilledRCM
     pocket2: RMCPouchMedkitFillRoyal
 

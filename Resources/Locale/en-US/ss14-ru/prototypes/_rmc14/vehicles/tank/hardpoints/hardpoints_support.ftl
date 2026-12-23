@@ -1,0 +1,10 @@
+ent-VehicleTankWarningArray = integrated weapons sensor array
+    .desc = An integrated sensor array that improves accuracy and fire rate of onboard weapons.
+ent-VehicleTankOverdriveEnhancer = overdrive enhancer
+    .desc = An overdrive enhancer support attachment for a tank.
+ent-VehicleTankRocketLauncher = smoke launcher
+    .desc = A smoke launcher support attachment for a tank.
+ent-VehicleTankFlareModule = flare module
+    .desc = A flare launcher support attachment for a tank.
+ent-VehicleTankArtilleryModule = artillery module
+    .desc = An artillery support module for a tank.

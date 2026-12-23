@@ -9,7 +9,7 @@
   - type: Storage
     maxItemSize: Large
     grid:
-    - 0,0,7,1 #4 slots
+    - 0,0,11,1 #6 (4) slots | CCM-CMU Added +2 slots
     whitelist:
       tags:
       - DiscreteHealthAnalyzer
@@ -23,7 +23,7 @@
       - CMOintment
       - Brutepack
       - CMBloodPack
-      #      - TODO RMC14 splint
+      - CMUMedicalSplint # CCM\CMU Splint Tag
       - RMCPenlight
       - CMAutoInjector
       - CMFireExtinguisherPortable
@@ -47,9 +47,11 @@
   - type: StorageFill
     contents:
     - id: CMHealthAnalyzer
-      # splint
+    - id: CMUSplintItem # CMU ADD
     - id: CMBurnKit10
     - id: CMTraumaKit10
+    - id: CCMTramadolAutoInjector # CCM-CMU ADD
+    - id: CMTricordrazineAutoInjector # CCM-CMU ADD
 
 - type: entity
   parent: RMCPouchMedical
@@ -58,10 +60,12 @@
   components:
   - type: StorageFill
     contents:
-    # TODO RMC14 pill bottle tramadol
+    - id: CCMPillCanisterTramadol #CMU-CCM ADD
     - id: CMPillCanisterBicaridine
     - id: CMPillCanisterKelotane
     - id: CMPillCanisterDexalin
+    - id: CMPillCanisterDylovene #CMU-CCM ADD
+    - id: CMPillCanisterTricordrazine #CMU-CCM ADD
 
 - type: entity
   parent: RMCPouchMedical
@@ -74,6 +78,8 @@
     - id: CMSynthGraft
     - id: CMHealthAnalyzer
     - id: CMHyposprayFilledTricord
+    - id: CCMPillCanisterTramadol #CMU-CCM ADD
+    - id: CMPillCanisterTricordrazine #CMU-CCM ADD
 
 - type: entity
   parent: RMCPouchMedical
@@ -86,3 +92,6 @@
     - id: CMSynthGraft
     - id: RMCHyposprayFilledEpi
     - id: RMCBottleEpinephrine
+    - id: CCMPillCanisterTramadol #CMU-CCM ADD
+    - id: CMPillCanisterTricordrazine #CMU-CCM ADD
+    

@@ -1,0 +1,27 @@
+- type: npcFaction
+  id: Petrishev
+  hostile:
+  - UNMC
+  - RMCXeno
+  - SPP
+  - Halcyon
+  - WeYa
+  - TSE
+
+- type: npcFaction
+  id: Serene
+  hostile:
+  - RMCXeno
+  - WeYa
+
+- type: npcFaction
+  id: GIOR
+  hostile:
+  - RMCXeno
+
+- type: npcFaction
+  id: SpecOps
+  hostile:
+  - RMCXeno
+  - CLF
+  - Petrishev

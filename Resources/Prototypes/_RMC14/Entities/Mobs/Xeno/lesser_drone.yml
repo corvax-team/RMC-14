@@ -95,6 +95,7 @@
       - XenoParasite
       - XenoEgg
       - XenoFruit
+      - CCMXenoRoyalParasite # CCM add
   - type: TunnelRenamer
   - type: MultiHandedHolder
     items:
