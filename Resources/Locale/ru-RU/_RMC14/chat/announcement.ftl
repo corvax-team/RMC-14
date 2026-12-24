@@ -1,6 +1,6 @@
 rmc-announcement-author = Командования
 rmc-announcement-author-shipside = Корабельного командования
-rmc-announcement-author-highcommand = Верховного командования ККМП ООН
+rmc-announcement-author-highcommand = Верховного командования КМП ООН
 rmc-announcement-author-queen-mother = Императрицы
 rmc-announcement-message = [font size=16][bold][color=#CECECE]Объявление { $author }[/color][/bold][/font][font size=16][color=red]
     

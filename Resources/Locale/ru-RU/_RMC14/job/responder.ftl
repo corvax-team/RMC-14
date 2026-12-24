@@ -12,14 +12,14 @@ rmc-ghost-role-information-responder-rules =
     Не при каких обстоятельствах НЕ ИСПОЛЬЗУЙТЕ ОВЕРВАТЧ КОНСОЛЬ ДЛЯ ОТПРАВКИ СООБЩЕНИЙ И ВЗАИМОДЕЙСТВИЯ С МОРПЕХАМИ. Она только для наблюдения.
     НЕ ЗЛОУПОТРЕБЛЯЙТЕ полномочиями своей роли. Неправильное использование дарованной вам власти приведёт к увольнению. или хуже.
 #UNMC fax responder
-rmc-job-name-unmc-responder = Офицер-Связист ККМП
-rmc-job-description-unmc-responder = "Вы действуете от имени Оперативного Штаба ККМП и отвечаете на факсы, отправленные верховному командованию."
+rmc-job-name-unmc-responder = Офицер-Связист КМП
+rmc-job-description-unmc-responder = "Вы действуете от имени Оперативного Штаба КМП и отвечаете на факсы, отправленные верховному командованию."
 #We-Ya fax responder
 rmc-job-name-weya-responder = Связист Weston-Yamada
 rmc-job-description-weya-responder = "Вы действуете от имени Оперативной Базы Weston-Yamada и отвечаете на факсы, предназначенные высшему командованию ЧВК."
 #Provost fax responder
-rmc-job-name-provost-responder = Офицер-Связист Военного Приставолитета
-rmc-job-description-provost-responder = "Вы действуете от имени Секториального Приставолитета и отвечаете на факсы, предназначенные Секториальному Офису Военного Приставолитета."
+rmc-job-name-provost-responder = Офицер-Связист провост
+rmc-job-description-provost-responder = "Вы действуете от имени Секториального провост и отвечаете на факсы, предназначенные Секториальному Офису провост."
 #Free Press fax responder
 rmc-job-name-free-press-responder = Свободная Пресса
 rmc-job-description-free-press-responder = "Вы - региональный редактор, член свободной прессы."

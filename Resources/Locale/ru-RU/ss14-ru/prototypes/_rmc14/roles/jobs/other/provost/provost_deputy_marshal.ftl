@@ -1,3 +1,3 @@
-ent-RMCRandomHumanoidProvostDeputyMarshal = помощник маршала военного приставолитета роль призрака
+ent-RMCRandomHumanoidProvostDeputyMarshal = помощник маршала провост роль призрака
     .suffix = Роль, Вайтлист КО
     .desc = { "" }

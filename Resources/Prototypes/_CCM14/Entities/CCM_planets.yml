@@ -1,10 +1,10 @@
 - type: entity
-  id: RMCPlanetChancesPolyphemus
+  id: CCMPlanetPolyphemus
   name: Polyphemus
   components:
   - type: RMCPlanetMapPrototype
     map: /Maps/_CCM14/Planets/polyphemus.yml
-    camouflage: Classic
+    camouflage: Urban
     smallHostVariants:
     - RMCMobSmallHostFarwa
     - CMMobSmallHostMonkey
@@ -22,7 +22,7 @@
     - text: ccm-announcement-planet-polyphemus
 
 - type: entity
-  id: RMCPlanetChancesNova
+  id: CCMPlanetNova
   name: Nova Outpost
   components:
   - type: RMCPlanetMapPrototype
@@ -45,7 +45,7 @@
     - text: ccm-announcement-planet-nova
 
 - type: entity
-  id: RMCPlanetChancesWesternForest
+  id: CCMPlanetWesternForest
   name: Western forest
   components:
   - type: RMCPlanetMapPrototype
@@ -97,7 +97,7 @@
   components:
   - type: RMCPlanetMapPrototype
     map: /Maps/_CCM14/Planets/nemezida.yml
-    camouflage: Classic
+    camouflage: Urban
     smallHostVariants:
     - RMCMobSmallHostFarwa
     - CMMobSmallHostMonkey

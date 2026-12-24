@@ -1,5 +1,5 @@
 - type: gameMapPool
   id: CCMMapPool
   maps:
-  - David
+  # - David # вне пула пока не будет ремаппа
   - CMCAlmayer

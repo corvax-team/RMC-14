@@ -1,29 +1,31 @@
-﻿<Document>
-  # RMC-14 Guidebook
+<Document>
+  # Путеводитель по CMC-14
 
-  Welcome to RMC-14.
+  Добро пожаловать на CMC-14.
 
-  This is a MRP asymmetric game!
+  Это асимметричная игра в жанре MRP (Medium Role Play)!
 
-  The guidebook, roadmap and rules for the game can be found on the lobby screen, and at any point in the escape menu.
+  Руководство, дорожную карту и правила игры можно найти на экране лобби, а также в любой момент — в меню выхода из игры.
 
-  Click any of the tabs on the left to learn about RMC14, and it's unique content.
+  Нажмите на любую из вкладок слева, чтобы узнать об CMC14 и уникальных материалах, которые в нём представлены.
 
-  Be sure to read the rules if you haven't already.
-  - [textlink="The rules" link="RMCOverview"]
+  Обязательно ознакомьтесь с правилами, если вы этого ещё не сделали.
+  - [textlink="Правила" link="CCMOverview"]
 
-  New to RMC-14, or SS14-style games? Be careful! A lot of mechanics and values are not the same as these games.
+  Впервые в CMC-14 или играх в стиле SS14? Будьте осторожны! Многие игровые механики и числовые значения здесь отличаются от тех, что встречаются в подобных проектах.
   - [textlink="New player guide!" link="RMCGuideNewPlayer"]
   - [textlink="Your first day as a rifleman!" link="RMCGuideRoleRifleman"]
   - [textlink="So you've just been born into the hive! Now what?" link="RMCGuideRoleDrone"]
 
-  ## Have some experience? Check out these guidebook pages!
+  Просим вас не ориентироваться только на страницы с вики CMC-14 и уточнять у знающих людей, т.к. большая часть инофрмации на вики устарела или требует переработки. Вы так же можете подать заявку на редактора вики в нашем Discord.
 
-  Anyone is free to add guides to this page, either through the discord or GitHub.
+  ## Уже есть опыт? Загляните на эти страницы путеводителя!
 
-  Many of these guides are also accessible by examining the role or item they're related to!
+  Любой желающий может добавить руководства на эту страницу — через Discord или GitHub.
 
-  ### Marines and Related
+  Многие из этих руководств также можно найти, открыв описание соответствующей роли или предмета!
+
+  ### Морпехи и связанные с ними вопросы
 
   [bold]Roles[/bold]
   - [textlink="Survivor" link="RMCSurvivor"]
@@ -38,27 +40,27 @@
   - [textlink="Corporate Liaison" link="RMCGuideCorporateLiaison"]
   - [textlink="Squad Leader" link="RMCGuideSquadLeader"]
 
-  [bold]General[/bold]
+  [bold]Общее[/bold]
   - [textlink="Who is in Command?" link="RMCGuideCommandRoles"]
   - [textlink="Dropships and CAS" link="RMCGuideRoleCAS"]
   - [textlink="Marine Communications" link="RMCGuideMarineCommunications"]
   - [textlink="Drink Recipes" link="RMCGuideDrinks"]
   - [textlink="Cooking Recipes" link="RMCGuideFood"]
 
-  [bold]Structures[/bold]
+  [bold]Структуры[/bold]
   - [textlink="Communications towers and sensor towers" link="RMCGuideCommunicationsTowers"]
   - [textlink="Mortar" link="RMCGuideRoleMortar"]
 
-  ### Xenonids
+  ### Ксеноморфы
 
-  [bold]Roles[/bold]
+  [bold]Роли[/bold]
   - [textlink="Caste List" link="RMCGuideXenonidRoles"]
 
-  [bold]Structures[/bold]
+  [bold]Структуры[/bold]
   - [textlink="Hive Structures" link="RMCGuideHiveStructures"]
   - [textlink="Resin Holes" link="RMCGuideResinHoles"]
 
-  [bold]General[/bold]
+  [bold]Общее[/bold]
   - [textlink="Xenonid Map Icons" link="RMCGuideXenonidMap"]
 
 </Document>

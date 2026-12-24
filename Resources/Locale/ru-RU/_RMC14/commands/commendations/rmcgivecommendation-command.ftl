@@ -12,9 +12,9 @@ cmd-rmcgivecommendation-help =
     ID_раунда: номер раунда, по умолчанию — текущий (необязательно)
     
     Примеры:
-      rmcgivecommendation "Верховное командование ККМП" PlayerName "John Doe" medal 1 "За исключительную храбрость"
+      rmcgivecommendation "Верховное командование КМП" PlayerName "John Doe" medal 1 "За исключительную храбрость"
       rmcgivecommendation "Королева-Мать" XenoPlayer "XX-Alpha" jelly 2 "За защиту улья"
-      rmcgivecommendation "Верховное командование ККМП" PlayerName "John Doe" medal 1 "За исключительную храбрость" 42
+      rmcgivecommendation "Верховное командование КМП" PlayerName "John Doe" medal 1 "За исключительную храбрость" 42
 # Errors
 cmd-rmcgivecommendation-invalid-arguments = Неверное количество аргументов!
 cmd-rmcgivecommendation-invalid-type = Неверный тип! Должно быть 'medal' или 'jelly'.

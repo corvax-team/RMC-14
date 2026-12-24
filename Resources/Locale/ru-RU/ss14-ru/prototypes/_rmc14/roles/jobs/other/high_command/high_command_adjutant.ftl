@@ -1,2 +1,2 @@
-ent-RMCIDCardUNMCAdjutant = ID-карта адъютанта ККМП
+ent-RMCIDCardUNMCAdjutant = ID-карта адъютанта КМП
     .desc = Изысканное удостоверение личности. Выдаётся адъютантам высшего командования.

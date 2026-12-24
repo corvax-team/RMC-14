@@ -1,2 +1,2 @@
-ent-RMCEncryptionKeyProvost = ключ шифрования радио военного приставолитета
+ent-RMCEncryptionKeyProvost = ключ шифрования радио провост
     .desc = { ent-CMEncryptionKey.desc }

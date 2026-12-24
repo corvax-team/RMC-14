@@ -1,4 +1,4 @@
-ent-RMCBoonie = армейская панама ККМП
+ent-RMCBoonie = армейская панама КМП
     .desc = Небрежная панама. Защищает только от солнца и дождя, но очень удобная.
 ent-RMCBoonieTan = { ent-RMCBoonie }
     .suffix = Коричневый

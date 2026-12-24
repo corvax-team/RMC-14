@@ -1,9 +1,9 @@
 # command
 department-CMCommand = Командование
-cm-department-Command-description = Командование - это мозг корабля ККМП, руководящий и координирующий действия отрядов и прочего вспомогательного персонала корабля для борьбы и победы над Ксеноморфами.
+cm-department-Command-description = Командование - это мозг корабля КМП, руководящий и координирующий действия отрядов и прочего вспомогательного персонала корабля для борьбы и победы над Ксеноморфами.
 # military police
 department-CMMilitaryPolice = Военная полиция
-cm-department-MilitaryPolice-description = Обеспечьте соблюдение Закона ККМП. Задерживайте нарушителей. Следите за безопасностью корабельного персонала.
+cm-department-MilitaryPolice-description = Обеспечьте соблюдение Закона КМП. Задерживайте нарушителей. Следите за безопасностью корабельного персонала.
 # requisitions
 department-CMRequisitions = Снабжение
 cm-department-Requisitions-description = Выдавайте припасы морским пехотинцам.

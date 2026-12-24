@@ -1,5 +1,5 @@
 rmc-armor-not-intel-jumpsuit = Вы не можете носить это без униформы офицера разведки.
-rmc-armor-not-marine-jumpsuit = Вы не можете носить это без униформы ККМП.
+rmc-armor-not-marine-jumpsuit = Вы не можете носить это без униформы КМП.
 rmc-armor-not-un-security-jumpsuit = Вы не можете носить это без униформы службы безопасности ООН.
 rmc-armor-not-mp-jumpsuit = Вы не можете носить это без комбинезона военной полиции.
 rmc-armor-not-warden-jumpsuit = Вы не можете носить это без униформы военного надзирателя.

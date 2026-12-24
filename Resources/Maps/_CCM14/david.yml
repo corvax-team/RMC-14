@@ -22790,7 +22790,7 @@ entities:
       pos: -9.5,95.5
       parent: 1
     - type: FaxMachine
-      name: 'Офицер ВКС '
+      name: 'ОВП '
   - uid: 12357
     components:
     - type: Transform
@@ -86378,7 +86378,7 @@ entities:
   - uid: 4094
     components:
     - type: MetaData
-      name: рабочее места командующего от ВКС
+      name: рабочее места командующего от ОВП
     - type: Transform
       pos: -9.181629,95.105606
       parent: 1

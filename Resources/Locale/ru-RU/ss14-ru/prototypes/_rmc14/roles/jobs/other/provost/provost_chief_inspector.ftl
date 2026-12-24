@@ -1,3 +1,3 @@
-ent-RMCRandomHumanoidProvostChiefInspector = старший инспектор военного приставолитета роль призрака
+ent-RMCRandomHumanoidProvostChiefInspector = старший инспектор провост роль призрака
     .suffix = Роль, Игрок, Хорошее понимание закона
     .desc = { "" }

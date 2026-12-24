@@ -1,2 +1,2 @@
-ent-RMCSpawnPointProvostInspector = точка появления инспектора военного приставолитета
+ent-RMCSpawnPointProvostInspector = точка появления инспектора провост
     .desc = { ent-CMSpawnPointJobBase.desc }
