@@ -1,4 +1,4 @@
-﻿# CM14 rework: non-RMC edit marker.
+# CM14 rework: non-RMC edit marker.
 [net]
 tickrate = 30
 max_connections = 1024
@@ -118,11 +118,5 @@ screen_shake_intensity = 1
 [events]
 enabled = false
 
-[build]
-engine_version = "264.0.2-fix-physics"
-
 [movement]
 mob_pushing = true
-
-[mc.z_levels]
-enabled = false
