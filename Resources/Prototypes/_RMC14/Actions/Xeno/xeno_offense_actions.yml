@@ -1259,7 +1259,7 @@
       state: shift_spit_neurotoxin
     iconOn:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: shift_spit_xeno_acid
+      state: shift_spit_xeno_acid_normal
   - type: InstantAction
     event: !type:XenoSpitToggleActionEvent
   - type: RMCInContainerAction
@@ -1684,7 +1684,7 @@
   - type: XenoAcidMine
     actionIconEmpowered:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: acid_mine_empowered
+      state: acid_mine
   - type: TargetAction
     deselectOnMiss: false
     checkCanAccess: false
@@ -1738,7 +1738,7 @@
   - type: XenoDeployTraps
     actionIconEmpowered:
       sprite: _CCM14/Actions/xeno_actions.rsi
-      state: gas_mine_empowered
+      state: gas_mine
   - type: TargetAction
     checkCanAccess: false
     deselectOnMiss: false

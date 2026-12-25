@@ -57,8 +57,6 @@
     healPerHit: 20
     speedMultiplier: 1.5
     maxTiles: 10
-    hitSound:
-      path: /Audio/_MC/Effects/alien_tail_attack.ogg
     attackEffect: RMCEffectExtraSlash
     healEffect: RMCEffectHealFlurry
     emote: XenoRoar

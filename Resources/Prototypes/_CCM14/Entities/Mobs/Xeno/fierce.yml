@@ -41,18 +41,15 @@
     - ActionXenoBulwarkOfTheHive
     - ActionXenoSoak
     - ActionXenoCharge
-    - ActionXenoPsychicWhisper
-    - ActionXenoPsychicRadiance
-    - ActionXenoGiveOrder
     - ActionXenoGut
     - ActionXenoPlantWeeds
     - ActionXenoGrowOvipositor
     - ActionXenoManageHive
 #    - ActionXenoRoyalJelly
-  - type: XenoStrain
-    name: ccm-xeno-fierce-name
-    description: ccm-xeno-fierce-description
-    popup: ccm-xeno-fierce-popup
+ # - type: XenoStrain
+ #   name: ccm-xeno-fierce-name
+ #   description: ccm-xeno-fierce-description
+ #   popup: ccm-xeno-fierce-popup
   - type: MovementSpeedModifier
     baseWalkSpeed: 1.7
     baseSprintSpeed: 3.3

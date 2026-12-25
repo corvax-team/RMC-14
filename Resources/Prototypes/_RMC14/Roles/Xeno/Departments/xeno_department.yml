@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMXeno
   name: department-CMXeno
@@ -27,5 +27,7 @@
   - CMXenoSpitter
   - CMXenoWarrior
   - CMXenoSelectableXeno
+  - CCMXenoSwarmer # CCM14
+  - CCMXenoRouny # CCM14
   departmentRadio: Hivemind # Unlikely to ever be used, just for completeness
   headOfDepartment: CMXenoQueen # Unlikely to ever be used, just for completeness

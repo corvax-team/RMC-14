@@ -25,6 +25,8 @@
     - CMXenoSentinel
     - CMXenoSpitter
     - CMXenoWarrior
+    - CCMXenoSwarmer # CCM14
+    - CCMXenoRouny # CCM14
 
 - type: entity
   id: CMJobsXenoDrones
@@ -54,3 +56,5 @@
     - RMCXenoDespoiler
     - CMXenoPraetorian
     - CMXenoRavager
+    - CCMXenoSwarmer # CCM14
+    - CCMXenoRouny # CCM14

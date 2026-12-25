@@ -14,8 +14,6 @@
 #  - type: GuideHelp
 #    guides:
 #    - CCMGuideRoleSwarmer
-  - type: GhostRole
-    name: ccm-job-name-xeno-swarmer
   - type: MovementSpeedModifier
     baseWalkSpeed: 1.85
     baseSprintSpeed: 3.25
@@ -52,7 +50,7 @@
     - ActionXenoDevolve
     tier: 3
     hudOffset: -0.15,0.25
-    unlockAt: 900 # 15 minutes
+    unlockAt: 780 # 13 minutes
   - type: MeleeDamageMultiplier
     multiplier: 4
     whitelist:
@@ -148,7 +146,7 @@
     prefix: hivelord
   - type: TacticalMapIcon
     icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
+      sprite: /Textures/_CCM14/Interface/map_blips.rsi
       state: swarmer
   - type: IntelRecoverCorpseObjectiveOnDeath
     value: 0.7
@@ -158,5 +156,7 @@
     name: ccm-job-name-xeno-swarmer
   - type: RMCSurgeryXenoHeart
     item: RMCOrganXenoHeartT3
+  - type: XenoFishing
+    failChance: 0.5 # They are not stabbing fish
   - type: RMCActionOrder
     id: CCMXenoSwarmer
