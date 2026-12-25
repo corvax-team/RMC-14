@@ -10,7 +10,7 @@ ui-tactical-map-background-button = Фон
 
 ui-tactical-map-feed-live = В ПРЯМОМ ЭФИРЕ
 ui-tactical-map-feed-none = ОБНОВЛЕНИЙ НЕТ
-ui-tactical-map-feed-updated = ОБНОВЛЕНО {$минут} НАЗАД
+ui-tactical-map-feed-updated = ОБНОВЛЕНО {$minutes} НАЗАД
 
 ui-tactical-map-mode-drawing = РИСУНОК НА {$layer}
 ui-tactical-map-mode-point = НАЖМИТЕ ДЛЯ ПЕРЕМЕЩЕНИЯ
@@ -85,8 +85,8 @@ ui-tactical-map-context-area-label = Зона: {$label}
 ui-tactical-map-context-linked-lz = Основная ЗП: {$lz}
 
 ui-tactical-map-tooltip-dead = Смерть
-ui-tactical-map-tooltip-unrevivable = Невозможно воскресить
-ui-tactical-map-tooltip-revivable = Можно оживить: {$time}
+ui-tactical-map-tooltip-unrevivable = Не оживить
+ui-tactical-map-tooltip-revivable = Можно оживить {$time}
 ui-tactical-map-context-allowed-title = Разрешено
 ui-tactical-map-context-blocked-title = Заблокированно
 ui-tactical-map-action-ob = ОБ
