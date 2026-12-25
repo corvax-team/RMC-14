@@ -93,20 +93,20 @@ can_create_vacuum = false
 preload = false
 
 [rmc]
-late_joins_per_burrowed_larva = 7
-late_joins_per_burrowed_larva_early = 7.5
-late_joins_per_burrowed_larva_early_threshold_minutes = 15
+# late_joins_per_burrowed_larva = 7
+# late_joins_per_burrowed_larva_early = 7.5
+# late_joins_per_burrowed_larva_early_threshold_minutes = 15
 marines_per_xeno = 6
 auto_balance_step = 0.25
 auto_balance_min = 5
 auto_balance_max = 6.5
 distress_xenos_minimum = 1
-discord_oauth_base_url = "http://127.0.0.1:2424"
-discord_oauth_state_secret = "replace-me"
-discord_oauth_state_lifetime_seconds = 300
+# discord_oauth_base_url = "http://127.0.0.1:2424"
+# discord_oauth_state_secret = "replace-me"
+# discord_oauth_state_lifetime_seconds = 300
 emote_cooldown_seconds = 1
-chat_translate_api = "http://127.0.0.1:5500/translate"
-chat_translate_source = "auto"
+# chat_translate_api = "http://127.0.0.1:5500/translate"
+# chat_translate_source = "auto"
 enable_suicide = false
 
 [gateway]
