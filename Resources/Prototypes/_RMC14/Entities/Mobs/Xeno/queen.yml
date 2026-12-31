@@ -308,8 +308,9 @@
   # XenoMaturing moves this ordering onto CMXenoQueen once they mature
   - type: RMCActionOrder
     id: CMXenoQueenImmature
-    #  - type: XenoEvolution #can be enabled for events like april fools.
-    #    strains:
+  - type: XenoEvolution #can be enabled for events like april fools.
+    strains:
+    - CCMXenoFierceQueen
     #    - RMCXenoQueenMaid
     #    - RMCXenoQueenMagical
     #    - RMCXenoQueenChristmas

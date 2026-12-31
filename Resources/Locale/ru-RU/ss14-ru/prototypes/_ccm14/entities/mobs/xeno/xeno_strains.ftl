@@ -30,3 +30,6 @@ ent-CCMBurrowerBurrowedJaunt = Бурильщик
 ent-CCMXenoLurkerScorpion = Охотник
     .suffix = CCM-Scorpion
     .desc = Быстрый, мускулистый пришелец с массивным хвостом, увенчанным острым жалом.
+ent-CCMXenoFierceQueen = Королева
+    .suffix = Яростная
+    .desc = Самое большая в улье. Рвёт и кромсает пока не иссякнут.

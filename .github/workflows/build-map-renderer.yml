@@ -1,21 +1,30 @@
-﻿name: Build & Test Map Renderer
+name: Build & Test Map Renderer
 
 on:
   push:
     branches: [ master, staging, stable ]
   merge_group:
   pull_request:
-    types: [ opened, reopened, synchronize, ready_for_review ]
+    types: [ opened, reopened, synchronize, ready_for_review, labeled ]
     branches: [ master, staging, stable ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
-    if: github.actor != 'PJBot' && github.event.pull_request.draft == false
+    if: |
+      github.actor != 'PJBot' && 
+      (
+        github.event_name == 'push' || 
+        (github.event.pull_request.draft == false && contains(github.event.pull_request.labels.*.name, 'Ok-To-Test'))
+      )
     strategy:
       matrix:
         os: [ubuntu-latest]
 
-    runs-on: ${{ matrix.os }}
+    runs-on: self-hosted
 
     steps:
       - name: Checkout Master
@@ -37,6 +46,13 @@ jobs:
         uses: actions/setup-dotnet@v4.1.0
         with:
           dotnet-version: 10.0.x
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.temp }}/.dotnet
+
+      - name: Set DOTNET_ROOT and PATH
+        run: |
+          echo "DOTNET_ROOT=${{ runner.temp }}/.dotnet" >> $GITHUB_ENV
+          echo "${{ runner.temp }}/.dotnet" >> $GITHUB_PATH
 
       - name: Install dependencies
         run: dotnet restore

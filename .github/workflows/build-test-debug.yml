@@ -1,30 +1,37 @@
 name: Build & Test Debug
 
 on:
+  pull_request:
+    types: [ opened, reopened, synchronize, ready_for_review, labeled ]
+    branches: [ master, staging, stable ]
   push:
     branches: [ master, staging, stable ]
-  merge_group:
-  pull_request:
-    types: [ opened, reopened, synchronize, ready_for_review ]
-    branches: [ master, staging, stable ]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
-    if: github.actor != 'RounyBot' && github.event.pull_request.draft == false
-    strategy:
-      fail-fast: true
-      matrix:
-        os: [ubuntu-latest]
-
-    runs-on: ${{ matrix.os }}
+    name: Build and Test
+    if: |
+      github.actor != 'RounyBot' && 
+      (
+        github.event_name == 'push' || 
+        (github.event.pull_request.draft == false && contains(github.event.pull_request.labels.*.name, 'Ok-To-Test'))
+      )
+    runs-on: ubuntu-latest
+    env:
+      PUBLISHTRIMMED: "false"
+      DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
+      DOTNET_gcServer: 1
 
     steps:
     - name: Checkout Master
       uses: actions/checkout@v4.2.2
 
     - name: Setup Submodule
-      run: |
-        git submodule update --init --recursive
+      run: git submodule update --init --recursive
 
     - name: Pull engine updates
       uses: space-wizards/submodule-dependency@v0.1.5
@@ -38,6 +45,13 @@ jobs:
       uses: actions/setup-dotnet@v4.1.0
       with:
         dotnet-version: 10.0.x
+      env:
+        DOTNET_INSTALL_DIR: ${{ runner.temp }}/.dotnet
+
+    - name: Set DOTNET_ROOT and PATH
+      run: |
+        echo "DOTNET_ROOT=${{ runner.temp }}/.dotnet" >> $GITHUB_ENV
+        echo "${{ runner.temp }}/.dotnet" >> $GITHUB_PATH
 
     - name: Install dependencies
       run: dotnet restore
@@ -49,15 +63,12 @@ jobs:
       run: dotnet test --no-build --configuration DebugOpt Content.Tests/Content.Tests.csproj -- NUnit.ConsoleOut=0
 
     - name: Run Content.IntegrationTests
-      shell: pwsh
-      run: |
-        $env:DOTNET_gcServer=1
-        dotnet test --no-build --configuration DebugOpt Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
+      run: dotnet test --no-build --configuration DebugOpt Content.IntegrationTests/Content.IntegrationTests.csproj -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
+
   ci-success:
     name: Build & Test Debug
-    needs:
-      - build
+    needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: CI succeeded
-        run: exit 0
+    - name: CI succeeded
+      run: exit 0

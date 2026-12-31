@@ -24,8 +24,8 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      1500: Critical
-      1600: Dead
+      1000: Critical
+      1100: Dead
   - type: Xeno
     role: CMXenoQueen
     spawnAtLeaderPoint: true
@@ -46,10 +46,10 @@
     - ActionXenoGrowOvipositor
     - ActionXenoManageHive
 #    - ActionXenoRoyalJelly
- # - type: XenoStrain
- #   name: ccm-xeno-fierce-name
- #   description: ccm-xeno-fierce-description
- #   popup: ccm-xeno-fierce-popup
+  - type: XenoStrain
+    name: ccm-xeno-fierce-name
+    description: ccm-xeno-fierce-description
+    popup: ccm-xeno-fierce-popup
   - type: MovementSpeedModifier
     baseWalkSpeed: 1.7
     baseSprintSpeed: 3.3
@@ -57,10 +57,12 @@
     damage:
       groups:
         Brute: 55
+        Structural: 35
   - type: XenoTailStab
     tailDamage:
       groups:
         Brute: 60
+        Structural: 40
   - type: XenoBrutalize
     damage:
       types:
@@ -85,3 +87,8 @@
     plasmaRegenOnWeeds: 5
     plasmaTransferDelay: 0
   - type: XenoSoak
+  - type: XenoMaturing
+    critThreshold: 1500
+    deadThreshold: 1600
+  - type: XenoDestrain
+    destrainTo: CMXenoQueen
