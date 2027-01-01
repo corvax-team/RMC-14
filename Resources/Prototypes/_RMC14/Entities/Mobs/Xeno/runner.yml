@@ -233,8 +233,8 @@
     color: "#22FF22"
   - type: XenoAcidSlash
   - type: ForTheHive
-    baseSprite: _RMC14/Mobs/Xenonids/Runner/acider_runner.rsi
-    activeSprite: _RMC14/Mobs/Xenonids/Runner/acider_runner_primed.rsi
+    baseSprite: _CCM14/Mobs/Xenonids/Runner/acider_runner.rsi
+    activeSprite: _CCM14/Mobs/Xenonids/Runner/acider_runner_primed.rsi
     baseDamage:
       types:
         Heat: 1
