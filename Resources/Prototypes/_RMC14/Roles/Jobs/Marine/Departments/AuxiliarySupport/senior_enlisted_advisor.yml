@@ -49,6 +49,7 @@
     path: /Audio/_RMC14/Announcements/ARES/attention_jingle.ogg
   marineAuthorityLevel: 5
   supervisors: rmc-job-supervisors-commander
+  allowLowestRank: true
   whitelisted: false # CCM
   accessGroups:
   - MarineMain
