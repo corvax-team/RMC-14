@@ -5,7 +5,6 @@ using Content.Shared._RMC14.Actions;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
 using Content.Shared.Charges.Systems;
-using Content.Shared.GameTicking;
 using Content.Shared.Mapping;
 using Content.Shared.Maps;
 using JetBrains.Annotations;
@@ -13,8 +12,6 @@ using Robust.Client.Player;
 using Robust.Shared.ContentPack;
 using Robust.Shared.GameStates;
 using Robust.Shared.Input.Binding;
-using Robust.Shared.Map;
-using Robust.Shared.Physics.Systems;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
@@ -29,15 +26,15 @@ using YamlDotNet.RepresentationModel;
 namespace Content.Client.Actions
 {
     [UsedImplicitly]
-    public sealed partial class ActionsSystem : SharedActionsSystem
+    public sealed class ActionsSystem : SharedActionsSystem
     {
         public delegate void OnActionReplaced(EntityUid actionId);
 
-        [Dependency] private SharedChargesSystem _sharedCharges = default!;
-        [Dependency] private IPlayerManager _playerManager = default!;
-        [Dependency] private IPrototypeManager _proto = default!;
-        [Dependency] private IResourceManager _resources = default!;
-        [Dependency] private MetaDataSystem _metaData = default!;
+        [Dependency] private readonly SharedChargesSystem _sharedCharges = default!;
+        [Dependency] private readonly IPlayerManager _playerManager = default!;
+        [Dependency] private readonly IPrototypeManager _proto = default!;
+        [Dependency] private readonly IResourceManager _resources = default!;
+        [Dependency] private readonly MetaDataSystem _metaData = default!;
 
         public event Action<EntityUid>? OnActionAdded;
         public event Action<EntityUid>? OnActionRemoved;
@@ -53,8 +50,7 @@ namespace Content.Client.Actions
         public static readonly EntProtoId MappingEntityAction = "BaseMappingEntityAction";
 
         // RMC14
-        [Dependency] private RMCLagCompensationSystem _rmcLagCompensation = default!;
-        private readonly Queue<ActionRequest> _requested = new();
+        [Dependency] private readonly RMCLagCompensationSystem _rmcLagCompensation = default!;
 
         public override void Initialize()
         {
@@ -68,48 +64,7 @@ namespace Content.Client.Actions
 
             SubscribeLocalEvent<EntityTargetActionComponent, ActionTargetAttemptEvent>(OnEntityTargetAttempt);
             SubscribeLocalEvent<WorldTargetActionComponent, ActionTargetAttemptEvent>(OnWorldTargetAttempt);
-
-            // RMC14
-            SubscribeLocalEvent<RoundRestartCleanupEvent>(OnCleanup);
-            UpdatesOutsidePrediction = true;
-            UpdatesBefore.Add(typeof(SharedPhysicsSystem));
         }
-
-        // RMC14 start
-        public override void Update(float frameTime)
-        {
-            base.Update(frameTime);
-
-            if (!GameTiming.IsFirstTimePredicted)
-                return;
-
-            RequestPerformActionEvent ev;
-            while (_requested.TryDequeue(out var request))
-            {
-                switch (request)
-                {
-                    case (var actionId, var targetId, { } coords):
-                        // World target case
-                        ev = new RequestPerformActionEvent(actionId, targetId, coords, _rmcLagCompensation.GetLastRealTick(null));
-                        break;
-                    case (var actionId, { } targetId, null):
-                        // Entity target case
-                        ev = new RequestPerformActionEvent(actionId, targetId, _rmcLagCompensation.GetLastRealTick(null));
-                        break;
-                    case (var actionId, null, null):
-                        // Trigger case
-                        ev = new RequestPerformActionEvent(actionId, _rmcLagCompensation.GetLastRealTick(null));
-                        break;
-                }
-                RaisePredictiveEvent(ev);
-            }
-        }
-
-        private void OnCleanup(RoundRestartCleanupEvent ev)
-        {
-            _requested.Clear();
-        }
-        // RMC14 end
 
 
         private void OnActionAutoHandleState(Entity<ActionComponent> ent, ref AfterAutoHandleStateEvent args)
@@ -121,12 +76,6 @@ namespace Content.Client.Actions
         {
             // TODO: Decouple this.
             ent.Comp.IconColor = _sharedCharges.GetCurrentCharges(ent.Owner) == 0 ? ent.Comp.DisabledIconColor : ent.Comp.OriginalIconColor;
-
-            //RMC14
-            if (!ent.Comp.Enabled)
-                ent.Comp.IconColor = ent.Comp.DisabledIconColor;
-            //RMC14
-
             base.UpdateAction(ent);
             if (_playerManager.LocalEntity != ent.Comp.AttachedEntity)
                 return;
@@ -223,7 +172,7 @@ namespace Content.Client.Actions
             LinkAllActions(component);
         }
 
-        private void OnPlayerDetached(EntityUid uid, ActionsComponent component, LocalPlayerDetachedEvent args)
+        private void OnPlayerDetached(EntityUid uid, ActionsComponent component, LocalPlayerDetachedEvent? args = null)
         {
             UnlinkAllActions();
         }
@@ -264,12 +213,6 @@ namespace Content.Client.Actions
             {
                 PerformAction(user, action);
             }
-            // RMC14 start
-            else if (!GameTiming.InSimulation && action.Comp.InSimulationOnly)
-            {
-                _requested.Enqueue(new(GetNetEntity(action), null, null));
-            }
-            // RMC14 end
             else
             {
                 var request = new RequestPerformActionEvent(GetNetEntity(action), _rmcLagCompensation.GetLastRealTick(null));
@@ -388,12 +331,6 @@ namespace Content.Client.Actions
 
                 PerformAction((user, user.Comp), (uid, action));
             }
-            // RMC14 start
-            else if (!GameTiming.InSimulation && action.InSimulationOnly)
-            {
-                _requested.Enqueue(new(GetNetEntity(uid), GetNetEntity(targetEnt), GetNetCoordinates(coords)));
-            }
-            // RMC14 end
             else
                 RaisePredictiveEvent(new RequestPerformActionEvent(GetNetEntity(uid), GetNetEntity(targetEnt), GetNetCoordinates(coords), _rmcLagCompensation.GetLastRealTick(null)));
 
@@ -405,18 +342,18 @@ namespace Content.Client.Actions
             if (args.Handled)
                 return;
 
+            if (args.Input.EntityUid is not { Valid: true } entity)
+            {
+                EntityManager.RaisePredictiveEvent(new RMCMissedTargetActionEvent(EntityManager.GetNetEntity(ent))); // RMC14
+                args.Handled = true; // RMC14
+                return;
+            }
+
             // let world target component handle it
             var (uid, comp) = ent;
             if (comp.Event is not {} ev)
             {
                 DebugTools.Assert(HasComp<WorldTargetActionComponent>(ent), $"Action {ToPrettyString(ent)} requires WorldTargetActionComponent for entity-world targeting");
-                return;
-            }
-
-            if (args.Input.EntityUid is not { Valid: true } entity)
-            {
-                EntityManager.RaisePredictiveEvent(new RMCMissedTargetActionEvent(EntityManager.GetNetEntity(ent))); // RMC14
-                args.Handled = true; // RMC14
                 return;
             }
 
@@ -434,12 +371,6 @@ namespace Content.Client.Actions
 
                 PerformAction((user, user.Comp), (uid, action));
             }
-            // RMC14 start
-            else if (!GameTiming.InSimulation && action.InSimulationOnly)
-            {
-                _requested.Enqueue(new(GetNetEntity(uid), GetNetEntity(entity), null));
-            }
-            // RMC14 end
             else
             {
                 RaisePredictiveEvent(new RequestPerformActionEvent(GetNetEntity(uid), GetNetEntity(entity), _rmcLagCompensation.GetLastRealTick(null)));
@@ -455,8 +386,5 @@ namespace Content.Client.Actions
         }
 
         public record struct SlotAssignment(byte Hotbar, byte Slot, EntityUid ActionId);
-
-        // RMC14
-        readonly record struct ActionRequest(NetEntity ActionId, NetEntity? TargetId, NetCoordinates? TargetCoords);
     }
 }
