@@ -1,4 +1,3 @@
-﻿// CM14 rework: non-RMC edit marker.
 using System.Linq;
 using Content.Client.Gameplay;
 using Content.Shared.Audio;
@@ -24,17 +23,14 @@ namespace Content.Client.Audio;
 
 public sealed partial class ContentAudioSystem
 {
-    // CCM 22 > 23: temporarily disable ambient music playback.
-    private const bool CcmDisableAmbientMusic = true;
-
-    [Dependency] private readonly IConfigurationManager _configManager = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IPlayerManager _player = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly IStateManager _state = default!;
-    [Dependency] private readonly RulesSystem _rules = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
+    [Dependency] private IConfigurationManager _configManager = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private IPlayerManager _player = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private IStateManager _state = default!;
+    [Dependency] private RulesSystem _rules = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
 
     private readonly TimeSpan _minAmbienceTime = TimeSpan.FromSeconds(30);
     private readonly TimeSpan _maxAmbienceTime = TimeSpan.FromSeconds(60);
@@ -79,12 +75,11 @@ public sealed partial class ContentAudioSystem
 
     private void AmbienceCVarChanged(float obj)
     {
-        _volumeSlider = AudioHelpers.SafeGainToVolume(obj, CCVars.AmbientMusicVolume.DefaultValue);
+        _volumeSlider = SharedAudioSystem.GainToVolume(obj);
 
         if (_ambientMusicStream != null && _musicProto != null)
         {
-            _audio.SetVolume(_ambientMusicStream,
-                AudioHelpers.SanitizeVolume(_musicProto.Sound.Params.Volume + _volumeSlider, _musicProto.Sound.Params.Volume));
+            _audio.SetVolume(_ambientMusicStream, _musicProto.Sound.Params.Volume + _volumeSlider);
         }
     }
 
@@ -154,13 +149,6 @@ public sealed partial class ContentAudioSystem
 
     private void UpdateAmbientMusic()
     {
-        if (CcmDisableAmbientMusic)
-        {
-            _ambientMusicStream = Audio.Stop(_ambientMusicStream);
-            _musicProto = null;
-            return;
-        }
-
         // Update still runs in lobby so just ignore it.
         if (_state.CurrentState is not GameplayState)
         {
@@ -223,8 +211,7 @@ public sealed partial class ContentAudioSystem
             track.ToString(),
             Filter.Local(),
             false,
-            AudioParams.Default.WithVolume(
-                AudioHelpers.SanitizeVolume(_musicProto.Sound.Params.Volume + _volumeSlider, _musicProto.Sound.Params.Volume)));
+            AudioParams.Default.WithVolume(_musicProto.Sound.Params.Volume + _volumeSlider));
 
         _ambientMusicStream = strim?.Entity;
 
