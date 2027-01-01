@@ -9,7 +9,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.Administration.UI
 {
     [GenerateTypedNameReferences]
-    public sealed partial class AdminAnnounceWindow : DefaultCMWindow
+    public sealed partial class AdminAnnounceWindow : DefaultWindow
     {
         [Dependency] private readonly ILocalizationManager _localization = default!;
         
